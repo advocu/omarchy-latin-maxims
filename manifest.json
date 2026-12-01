@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "io.github.advocu.latin-maxims",
+  "name": "Latin Maxims",
+  "version": "0.1.0",
+  "author": "Suyash Verma",
+  "description": "Offline dictionary of Latin legal maxims in the bar. Search in Latin or English and read the literal sense, meaning, related maxims, and sources. A historical and linguistic reference, not legal advice.",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "Latin Maxims",
+    "category": "Info",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}
