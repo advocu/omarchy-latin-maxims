@@ -9,7 +9,7 @@ Latin Maxims is a historical and linguistic reference. It is not legal advice.
 ## What it does
 
 - Search as you type. Latin matches the start of a maxim, a known variant spelling, or any word in it. English words match the literal translation and the meaning, so `burden of proof` finds the Latin for it.
-- Long marks and ligatures do not matter: `aequitas`, `æquitas`, and `nisi` without macrons all work. Where a source records another spelling, such as `equitas`, that spelling is searchable too.
+- Long marks and ligatures make no difference: `aequitas`, `æquitas`, and `nisi` without macrons all work. Where a source records another spelling, such as `equitas`, that spelling is searchable too.
 - Small typos are forgiven when nothing else matches.
 - Open a result to see the Latin, a literal translation, the meaning, related and contrary maxims where the sources support them, examples, and the source.
 
