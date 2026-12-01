@@ -4,6 +4,7 @@
   "name": "Latin Maxims",
   "version": "0.1.0",
   "author": "Suyash Verma",
+  "license": "MIT",
   "description": "Offline dictionary of Latin legal maxims in the bar. Search in Latin or English and read the literal sense, meaning, related maxims, and sources. A historical and linguistic reference, not legal advice.",
   "kinds": [
     "bar-widget"

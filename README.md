@@ -45,4 +45,4 @@ This disables the plugin and deletes its folder under `~/.config/omarchy/plugins
 
 ## Sources and license
 
-See [DATA-CREDITS.md](DATA-CREDITS.md) for the dictionary sources and [LICENSE](LICENSE) for the code license.
+The plugin code is MIT licensed; see [LICENSE](LICENSE). The dictionary data is licensed separately, and its sources and license are listed in [DATA-CREDITS.md](DATA-CREDITS.md). The data license is still pending.
