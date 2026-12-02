@@ -59,12 +59,13 @@ Panel {
     readonly property bool browsing: root.query.trim() === "" && !root.detail && root.lookupWord === ""
     readonly property bool showThemesTab: root.ready && Search.hasThemes(root.store.entries)
     readonly property bool showFamousTab: root.ready && Search.hasFamous(root.store.entries, root.store.bundle)
+    readonly property bool showPlayTab: root.ready && Search.playAvailable(root.store.entries)
     readonly property var tabNames: {
         var t = ["home"]
         if (root.showThemesTab) t.push("themes")
         if (root.showFamousTab) t.push("famous")
         t.push("az")
-        t.push("play")
+        if (root.showPlayTab) t.push("play")
         return t
     }
 
@@ -627,21 +628,38 @@ Panel {
 
                     Repeater {
                         model: root.playQ ? root.playQ.choices : []
-                        delegate: Button {
+                        delegate: Rectangle {
                             id: choiceBtn
                             required property var modelData
                             required property int index
                             width: playCol.width
-                            text: choiceBtn.modelData ? String(choiceBtn.modelData.text || "") : ""
-                            bordered: true
-                            foreground: {
-                                if (root.playPicked < 0) return root.textColor
-                                if (choiceBtn.modelData && choiceBtn.modelData.correct) return root.accentColor
-                                if (choiceBtn.index === root.playPicked) return root.warnColor
-                                return root.secondaryText
+                            implicitHeight: choiceText.implicitHeight + Style.space(8)
+                            color: "transparent"
+                            border.width: 1
+                            border.color: choiceText.color
+                            radius: Style.cornerRadius
+                            Text {
+                                id: choiceText
+                                anchors.left: parent.left
+                                anchors.right: parent.right
+                                anchors.top: parent.top
+                                anchors.margins: Style.space(4)
+                                textFormat: Text.PlainText
+                                wrapMode: Text.WordWrap
+                                text: choiceBtn.modelData ? String(choiceBtn.modelData.text || "") : ""
+                                color: {
+                                    if (root.playPicked < 0) return root.textColor
+                                    if (choiceBtn.modelData && choiceBtn.modelData.correct) return root.accentColor
+                                    if (choiceBtn.index === root.playPicked) return root.warnColor
+                                    return root.secondaryText
+                                }
+                                font.family: root.fontFamily
+                                font.pixelSize: Style.font.body
                             }
-                            fontFamily: root.fontFamily
-                            onClicked: root.pickPlay(choiceBtn.index)
+                            MouseArea {
+                                anchors.fill: parent
+                                onClicked: root.pickPlay(choiceBtn.index)
+                            }
                         }
                     }
 

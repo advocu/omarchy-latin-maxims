@@ -436,32 +436,69 @@ function entriesContainingWord(entries, word) {
     return out
 }
 
-// { entry, choices: [{ text, correct, id }, ...] } with 3 distinct meanings
-// and exactly one correct. rng is a Math.random-like function. Null if the
-// pool is too small.
+// Play choices use a real entry's `short` line when enough distinct short
+// lines exist; otherwise they fall back to real `meaning` text. Never invents
+// a distractor. Null (and Play should be hidden) if fewer than 3 distinct
+// usable lines exist in either field.
+function playLine(entry, field) {
+    if (!entry) return ""
+    if (field === "short") return String(entry.short || "").trim()
+    return String(entry.meaning || "").trim()
+}
+
+function playDistinctCount(entries, field) {
+    var seen = {}
+    var n = 0
+    var list = entries || []
+    for (var i = 0; i < list.length; i++) {
+        var t = playLine(list[i], field)
+        if (t && !seen[t]) {
+            seen[t] = true
+            n++
+        }
+    }
+    return n
+}
+
+function playField(entries) {
+    if (playDistinctCount(entries, "short") >= 3) return "short"
+    if (playDistinctCount(entries, "meaning") >= 3) return "meaning"
+    return ""
+}
+
+function playAvailable(entries) {
+    return playField(entries) !== ""
+}
+
+// { entry, field, choices: [{ text, correct, id }, ...] }. Exactly one
+// correct, three distinct real lines, rng injectable. Null if the pool is
+// too small.
 function playQuestion(entries, rng) {
+    var field = playField(entries)
+    if (!field) return null
     var list = entries || []
     var pool = []
     for (var i = 0; i < list.length; i++) {
-        if (String(list[i].meaning || "").trim()) pool.push(list[i])
+        if (playLine(list[i], field)) pool.push(list[i])
     }
     if (pool.length < 3) return null
     var prompt = pickRandom(pool, rng)
     if (!prompt) return null
-    var want = String(prompt.meaning).trim()
-    var choices = [{ text: prompt.meaning, correct: true, id: prompt.id }]
+    var want = playLine(prompt, field)
+    if (!want) return null
+    var choices = [{ text: want, correct: true, id: prompt.id }]
     var order = _shuffle(pool, rng)
     for (var j = 0; j < order.length && choices.length < 3; j++) {
         if (order[j].id === prompt.id) continue
-        var t = String(order[j].meaning || "").trim()
+        var t = playLine(order[j], field)
         if (!t || t === want) continue
         var dup = false
         for (var c = 0; c < choices.length; c++) {
-            if (String(choices[c].text).trim() === t) dup = true
+            if (choices[c].text === t) dup = true
         }
         if (dup) continue
-        choices.push({ text: order[j].meaning, correct: false, id: order[j].id })
+        choices.push({ text: t, correct: false, id: order[j].id })
     }
     if (choices.length < 3) return null
-    return { entry: prompt, choices: _shuffle(choices, rng) }
+    return { entry: prompt, field: field, choices: _shuffle(choices, rng) }
 }

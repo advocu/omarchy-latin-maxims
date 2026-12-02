@@ -20,7 +20,7 @@ The widget goes to the right side of the bar.
 - The search box stays at the top. Under it, tabs: Home, A-Z, and Play, and, when the dictionary includes them, Themes and Famous.
 - Home shows a short how-to, the maxim of the day (from the local date; the same maxim stays all day), and a Shuffle button for another maxim at random.
 - Themes lists topic chips; A-Z lists by first letter; Famous is a shelf of well-known maxims. Those three only appear when the dictionary carries the matching fields.
-- Play is a short offline quiz: guess the meaning from three choices, then Next. The score lasts only for the session.
+- Play is a short offline quiz: the maxim is shown, and you pick the right short line from three choices taken from the dictionary (the meaning, if the dictionary has no short lines). Next goes to another question. The score lasts only for the session. Play is hidden if the dictionary has too few distinct lines to make a question.
 - Open a result to see the Latin, its meaning, and, when present, an "in short" line. Tap a Latin word in the maxim to list other entries that contain it. Copy puts the maxim on the clipboard.
 - Ctrl+Left or Ctrl+Right moves between tabs. Plain Tab still moves to the next bar panel.
 
