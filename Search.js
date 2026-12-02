@@ -269,3 +269,17 @@ function sourceLine(entry) {
     }
     return parts.join("; ")
 }
+
+// One entry for a local calendar day. dayNumber is the civil-date day
+// count taken from the date's local year, month, and day fields (not the
+// UTC clock), so the same calendar day always yields the same index.
+// Entry order is the array order as stored; nothing is filtered or reordered.
+function maximOfTheDay(entries, date) {
+    if (!entries || entries.length === 0) return null
+    var d = date || new Date()
+    if (typeof d.getFullYear !== "function") d = new Date(d)
+    var dayNumber = Math.floor(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / 86400000)
+    if (!isFinite(dayNumber)) return null
+    var n = entries.length
+    return entries[((dayNumber % n) + n) % n]
+}

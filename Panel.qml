@@ -27,9 +27,15 @@ Panel {
     readonly property color warnColor: Commons.Color.warning
     readonly property string fontFamily: root.bar ? root.bar.fontFamily : Style.font.family
 
-    readonly property var store: storeLoader.item
+    property var store: null
+    property var dataImporter: null
+    property bool storeFailed: false
+    // When set (tests), used instead of the current local date for the maxim of the day.
+    property var clock: null
+    property var todayMaxim: null
+
     readonly property bool ready: !!(root.store && root.store.index)
-    readonly property string loadError: storeLoader.status === Loader.Error
+    readonly property string loadError: root.storeFailed
         ? "The dictionary file (MaximsData.js) is missing from this install."
         : (root.store && root.store.error ? root.store.error : "")
 
@@ -40,12 +46,18 @@ Panel {
     property int detailFromIndex: -1
 
     onOpenedChanged: {
-        if (root.opened) storeLoader.active = true
-        else root.selectedIndex = -1
+        if (root.opened) {
+            root.requestStore()
+            root.refreshTodayMaxim()
+        } else {
+            root.selectedIndex = -1
+        }
     }
 
+    onClockChanged: root.refreshTodayMaxim()
+
     function open() {
-        storeLoader.active = true
+        root.requestStore()
         root.controller.show()
     }
 
@@ -63,6 +75,52 @@ Panel {
     function runSearch() {
         root.selectedIndex = -1
         root.results = root.ready ? Search.search(root.store.index, root.query) : []
+        root.refreshTodayMaxim()
+    }
+
+    function dateNow() {
+        return root.clock ? root.clock : new Date()
+    }
+
+    function refreshTodayMaxim() {
+        root.todayMaxim = (root.ready && root.store && root.store.entries && root.query.trim() === "")
+            ? Search.maximOfTheDay(root.store.entries, root.dateNow())
+            : null
+    }
+
+    function requestStore() {
+        if (root.store || root.storeFailed) return
+        var importer = null
+        try {
+            importer = Qt.createQmlObject(
+                'import QtQuick; import "MaximsData.js" as MD; QtObject { readonly property var data: MD.DATA }',
+                root,
+                Qt.resolvedUrl("Panel.qml").toString()
+            )
+        } catch (e) {
+            root.storeFailed = true
+            return
+        }
+        if (!importer) {
+            root.storeFailed = true
+            return
+        }
+        root.dataImporter = importer
+        var started = Date.now()
+        var data = importer.data
+        if (!data || data.schemaVersion !== 1 || !data.entries || data.entries.length === 0) {
+            storeHolder.error = "The dictionary data is missing or has an unknown format."
+            root.store = storeHolder
+            return
+        }
+        storeHolder.entries = data.entries
+        storeHolder.index = Search.buildIndex(data.entries)
+        storeHolder.entryCount = data.entries.length
+        storeHolder.loadMs = Date.now() - started
+        console.info("latin-maxims: indexed " + storeHolder.entryCount + " entries in " + storeHolder.loadMs + " ms")
+        root.store = storeHolder
+        root.runSearch()
+        root.refreshTodayMaxim()
     }
 
     function select(index) {
@@ -113,64 +171,14 @@ Panel {
         detailFlick.contentY = Math.max(0, Math.min(maxY, detailFlick.contentY + dy * step))
     }
 
-    Loader {
-        id: storeLoader
-        active: false
-        source: Qt.resolvedUrl("MaximsStore.qml")
+    Item {
+        id: storeHolder
         visible: false
-        onLoaded: root.runSearch()
-    }
-
-    component SectionLabel: Text {
-        width: parent ? parent.width : 0
-        textFormat: Text.PlainText
-        color: root.secondaryText
-        font.family: root.fontFamily
-        font.pixelSize: Style.font.caption
-        font.bold: true
-    }
-
-    component Body: Text {
-        width: parent ? parent.width : 0
-        textFormat: Text.PlainText
-        wrapMode: Text.WordWrap
-        color: root.bodyText
-        font.family: root.fontFamily
-        font.pixelSize: Style.font.body
-    }
-
-    component LinkList: Column {
-        id: linkList
-        property var items: []
-        width: parent ? parent.width : 0
-        spacing: Style.space(2)
-
-        Repeater {
-            model: linkList.items
-            delegate: Text {
-                id: link
-                required property var modelData
-                width: linkList.width
-                textFormat: Text.PlainText
-                wrapMode: Text.WordWrap
-                text: link.modelData.note ? link.modelData.lemma + " \u2014 " + link.modelData.note : link.modelData.lemma
-                color: linkMouse.containsMouse ? root.accentColor : root.bodyText
-                font.family: root.fontFamily
-                font.pixelSize: Style.font.body
-                font.italic: true
-
-                MouseArea {
-                    id: linkMouse
-                    anchors.fill: parent
-                    hoverEnabled: true
-                    cursorShape: Qt.PointingHandCursor
-                    onClicked: {
-                        var target = root.store.index.byId[link.modelData.id]
-                        if (target) root.openDetail(target, root.detailFromIndex)
-                    }
-                }
-            }
-        }
+        property var index: null
+        property var entries: null
+        property int entryCount: 0
+        property real loadMs: 0
+        property string error: ""
     }
 
     KeyboardPanel {
@@ -226,6 +234,7 @@ Panel {
                             event.accepted = true
                         } else if (event.key === Qt.Key_Return || event.key === Qt.Key_Enter) {
                             if (root.results.length > 0) root.openDetail(root.results[0].entry, 0)
+                            else if (root.todayMaxim) root.openDetail(root.todayMaxim, -1)
                             event.accepted = true
                         } else if (event.key === Qt.Key_Tab || event.key === Qt.Key_Backtab) {
                             root.switchPanel(event.key === Qt.Key_Backtab ? -1 : 1)
@@ -247,6 +256,62 @@ Panel {
                     color: root.loadError !== "" ? root.warnColor : root.secondaryText
                     font.family: root.fontFamily
                     font.pixelSize: Style.font.body
+                }
+
+                // ---- Maxim of the day (empty search only)
+                Item {
+                    id: motd
+                    width: parent.width
+                    height: visible ? motdColumn.implicitHeight : 0
+                    visible: !root.detail && root.query.trim() === "" && !!root.todayMaxim
+
+                    Column {
+                        id: motdColumn
+                        width: parent.width
+                        spacing: Style.space(4)
+
+                        Text {
+                            width: parent.width
+                            textFormat: Text.PlainText
+                            text: "Maxim of the day"
+                            color: root.secondaryText
+                            font.family: root.fontFamily
+                            font.pixelSize: Style.font.caption
+                            font.bold: true
+                        }
+
+                        Text {
+                            width: parent.width
+                            textFormat: Text.PlainText
+                            wrapMode: Text.WordWrap
+                            maximumLineCount: 2
+                            elide: Text.ElideRight
+                            text: root.todayMaxim ? (root.todayMaxim.lemma || "") : ""
+                            color: root.textColor
+                            font.family: root.fontFamily
+                            font.pixelSize: Style.font.body
+                            font.bold: true
+                            font.italic: true
+                        }
+
+                        Text {
+                            width: parent.width
+                            textFormat: Text.PlainText
+                            wrapMode: Text.WordWrap
+                            maximumLineCount: 4
+                            elide: Text.ElideRight
+                            text: root.todayMaxim ? (root.todayMaxim.meaning || "") : ""
+                            color: root.bodyText
+                            font.family: root.fontFamily
+                            font.pixelSize: Style.font.body
+                        }
+                    }
+
+                    MouseArea {
+                        anchors.fill: parent
+                        cursorShape: Qt.PointingHandCursor
+                        onClicked: root.openDetail(root.todayMaxim, -1)
+                    }
                 }
 
                 // ---- Results
@@ -358,9 +423,6 @@ Panel {
                         spacing: Style.space(6)
 
                         readonly property var entry: root.detail || ({})
-                        readonly property var related: root.detail && root.ready ? Search.links(root.store.index, root.detail.related) : []
-                        readonly property var contrary: root.detail && root.ready ? Search.links(root.store.index, root.detail.contrary) : []
-                        readonly property var examples: root.detail && root.detail.examples ? root.detail.examples : []
 
                         Row {
                             width: parent.width
@@ -389,37 +451,15 @@ Panel {
                             }
                         }
 
-                        SectionLabel { text: "Literal"; visible: !!detailColumn.entry.literal }
-                        Body { text: detailColumn.entry.literal || ""; visible: !!detailColumn.entry.literal }
-
-                        SectionLabel { text: "Meaning"; visible: !!detailColumn.entry.meaning }
-                        Body { text: detailColumn.entry.meaning || ""; visible: !!detailColumn.entry.meaning }
-
-                        SectionLabel { text: "Related"; visible: detailColumn.related.length > 0 }
-                        LinkList { items: detailColumn.related; visible: detailColumn.related.length > 0 }
-
-                        SectionLabel { text: "Contrary or limiting"; visible: detailColumn.contrary.length > 0 }
-                        LinkList { items: detailColumn.contrary; visible: detailColumn.contrary.length > 0 }
-
-                        SectionLabel { text: "Examples"; visible: detailColumn.examples.length > 0 }
-                        Repeater {
-                            model: detailColumn.examples
-                            delegate: Body {
-                                id: example
-                                required property var modelData
-                                text: "\u2022 " + (example.modelData.text || "")
-                            }
-                        }
-
                         Text {
                             width: parent.width
+                            visible: !!(detailColumn.entry.meaning)
                             textFormat: Text.PlainText
                             wrapMode: Text.WordWrap
-                            text: "Source: " + Search.sourceLine(root.detail)
-                            visible: Search.sourceLine(root.detail) !== ""
-                            color: root.secondaryText
+                            text: detailColumn.entry.meaning || ""
+                            color: root.bodyText
                             font.family: root.fontFamily
-                            font.pixelSize: Style.font.caption
+                            font.pixelSize: Style.font.body
                         }
                     }
                 }
