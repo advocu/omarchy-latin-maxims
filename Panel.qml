@@ -298,7 +298,6 @@ Panel {
     function copyDetail() {
         if (!root.detail) return
         var parts = [root.detail.lemma || ""]
-        if (root.detail.short) parts.push(root.detail.short)
         if (root.detail.meaning) parts.push(root.detail.meaning)
         clipper.text = parts.join("\n")
         clipper.selectAll()
@@ -342,7 +341,7 @@ Panel {
         wrapMode: Text.WordWrap
         color: root.secondaryText
         font.family: root.fontFamily
-        font.pixelSize: Style.font.caption
+        font.pixelSize: Style.font.body
     }
 
     component BodyText: Text {
@@ -351,8 +350,33 @@ Panel {
         wrapMode: Text.WordWrap
         color: root.bodyText
         font.family: root.fontFamily
-        font.pixelSize: Style.font.body
+        font.pixelSize: Style.font.title
     }
+
+    // Desired panel size (about double the earlier 560×~400 body). The
+    // KeyboardPanel fittedContent* helpers clamp to the screen area the
+    // shell exposes (availableCardWidth / availableCardHeight).
+    readonly property int desiredWidth: Style.space(1120)
+    readonly property int desiredInnerHeight: Style.space(880)
+    readonly property int desiredBodyHeight: Style.space(800)
+    readonly property int bodyMaxHeight: {
+        var avail = panel.availableCardHeight
+        var inset = panel.verticalContentInset || 0
+        var pad = Style.space(20) * 2
+        var chrome = (searchField.implicitHeight || 0) + (tabRow.visible ? tabRow.implicitHeight : 0) + (creditLine.implicitHeight || 0) + Style.space(12) * 3
+        var want = root.desiredBodyHeight
+        var inner = avail > 0 ? (avail - inset - pad - chrome) : want
+        return Math.max(Style.space(160), Math.min(want, Math.floor(inner)))
+    }
+    readonly property int browseChromeHeight: {
+        var h = 0
+        if (themeFlow.visible) h += themeFlow.height + Style.space(12)
+        if (azFlow.visible) h += azFlow.height + Style.space(12)
+        return h
+    }
+    readonly property int listHeight: Math.max(0, root.bodyMaxHeight - root.browseChromeHeight)
+    readonly property int panelContentWidth: panel.contentWidth
+    readonly property int panelContentHeight: panel.contentHeight
 
     KeyboardPanel {
         id: panel
@@ -361,8 +385,8 @@ Panel {
         bar: root.bar
         open: root.opened
         focusTarget: searchField
-        contentWidth: panel.fittedContentWidth(Style.space(560))
-        contentHeight: panel.fittedContentHeight(mainColumn.implicitHeight)
+        contentWidth: panel.fittedContentWidth(root.desiredWidth)
+        contentHeight: panel.fittedContentHeight(root.desiredInnerHeight)
 
         PanelKeyCatcher {
             id: keyCatcher
@@ -385,12 +409,12 @@ Panel {
 
         Item {
             anchors.fill: parent
-            anchors.margins: Style.space(16)
+            anchors.margins: Style.space(20)
 
             Column {
                 id: mainColumn
                 width: parent.width
-                spacing: Style.space(8)
+                spacing: Style.space(12)
 
                 TextField {
                     id: searchField
@@ -398,6 +422,7 @@ Panel {
                     placeholderText: "Search Latin or English"
                     foreground: root.textColor
                     font.family: root.fontFamily
+                    font.pixelSize: Style.font.title
                     maximumLength: 120
                     onTextChanged: {
                         root.query = text
@@ -427,7 +452,7 @@ Panel {
                 Row {
                     id: tabRow
                     width: parent.width
-                    spacing: Style.space(4)
+                    spacing: Style.space(8)
                     visible: root.ready && root.loadError === ""
 
                     Repeater {
@@ -439,6 +464,7 @@ Panel {
                             bordered: root.tab === tabBtn.modelData
                             foreground: root.tab === tabBtn.modelData ? root.accentColor : root.textColor
                             fontFamily: root.fontFamily
+                            fontSize: Style.font.title
                             onClicked: root.selectTab(tabBtn.modelData)
                         }
                     }
@@ -462,7 +488,7 @@ Panel {
                 Column {
                     id: homeCol
                     width: parent.width
-                    spacing: Style.space(6)
+                    spacing: Style.space(10)
                     visible: root.ready && root.browsing && root.tab === "home"
 
                     QuietLabel {
@@ -485,7 +511,7 @@ Panel {
                         text: root.todayMaxim ? (root.todayMaxim.lemma || "") : ""
                         color: root.textColor
                         font.family: root.fontFamily
-                        font.pixelSize: Style.font.body
+                        font.pixelSize: Style.font.heading
                         font.bold: true
                         font.italic: true
                     }
@@ -510,6 +536,7 @@ Panel {
                             bordered: true
                             foreground: root.textColor
                             fontFamily: root.fontFamily
+                            fontSize: Style.font.title
                             onClicked: root.shuffleMaxim()
                         }
                     }
@@ -522,7 +549,7 @@ Panel {
                         text: root.shuffled ? (root.shuffled.lemma || "") : ""
                         color: root.textColor
                         font.family: root.fontFamily
-                        font.pixelSize: Style.font.body
+                        font.pixelSize: Style.font.heading
                         font.bold: true
                         font.italic: true
                     }
@@ -545,7 +572,7 @@ Panel {
                 Flow {
                     id: themeFlow
                     width: parent.width
-                    spacing: Style.space(4)
+                    spacing: Style.space(8)
                     visible: root.ready && root.browsing && root.tab === "themes"
 
                     Repeater {
@@ -557,6 +584,7 @@ Panel {
                             bordered: true
                             foreground: root.themeFilter === themeBtn.modelData ? root.accentColor : root.textColor
                             fontFamily: root.fontFamily
+                            fontSize: Style.font.title
                             onClicked: {
                                 root.themeFilter = themeBtn.modelData
                                 root.refreshBrowse()
@@ -572,8 +600,9 @@ Panel {
 
                 // ---- A-Z
                 Flow {
+                    id: azFlow
                     width: parent.width
-                    spacing: Style.space(2)
+                    spacing: Style.space(8)
                     visible: root.ready && root.browsing && root.tab === "az"
 
                     Repeater {
@@ -586,6 +615,7 @@ Panel {
                             bordered: root.azLetter === letterBtn.modelData
                             foreground: letterBtn.has ? (root.azLetter === letterBtn.modelData ? root.accentColor : root.textColor) : root.secondaryText
                             fontFamily: root.fontFamily
+                            fontSize: Style.font.title
                             onClicked: {
                                 if (!letterBtn.has) return
                                 root.azLetter = letterBtn.modelData
@@ -601,11 +631,19 @@ Panel {
                 }
 
                 // ---- Play
-                Column {
+                Flickable {
+                    id: playFlick
+                    width: parent.width
+                    visible: root.ready && root.browsing && root.tab === "play"
+                    height: visible ? Math.min(playCol.implicitHeight, root.bodyMaxHeight) : 0
+                    contentHeight: playCol.implicitHeight
+                    clip: true
+                    boundsBehavior: Flickable.StopAtBounds
+                    interactive: contentHeight > height
+                    Column {
                     id: playCol
                     width: parent.width
-                    spacing: Style.space(6)
-                    visible: root.ready && root.browsing && root.tab === "play"
+                    spacing: Style.space(10)
 
                     QuietLabel {
                         text: root.playQ
@@ -621,7 +659,7 @@ Panel {
                         text: root.playQ && root.playQ.entry ? (root.playQ.entry.lemma || "") : ""
                         color: root.textColor
                         font.family: root.fontFamily
-                        font.pixelSize: Style.font.body
+                        font.pixelSize: Style.font.heading
                         font.bold: true
                         font.italic: true
                     }
@@ -633,7 +671,7 @@ Panel {
                             required property var modelData
                             required property int index
                             width: playCol.width
-                            implicitHeight: choiceText.implicitHeight + Style.space(8)
+                            implicitHeight: choiceText.implicitHeight + Style.space(16)
                             color: "transparent"
                             border.width: 1
                             border.color: choiceText.color
@@ -643,7 +681,7 @@ Panel {
                                 anchors.left: parent.left
                                 anchors.right: parent.right
                                 anchors.top: parent.top
-                                anchors.margins: Style.space(4)
+                                anchors.margins: Style.space(8)
                                 textFormat: Text.PlainText
                                 wrapMode: Text.WordWrap
                                 text: choiceBtn.modelData ? String(choiceBtn.modelData.text || "") : ""
@@ -654,7 +692,7 @@ Panel {
                                     return root.secondaryText
                                 }
                                 font.family: root.fontFamily
-                                font.pixelSize: Style.font.body
+                                font.pixelSize: Style.font.title
                             }
                             MouseArea {
                                 anchors.fill: parent
@@ -676,7 +714,9 @@ Panel {
                         bordered: true
                         foreground: root.textColor
                         fontFamily: root.fontFamily
+                        fontSize: Style.font.title
                         onClicked: root.startPlay()
+                    }
                     }
                 }
 
@@ -685,11 +725,12 @@ Panel {
                     id: resultsView
                     width: parent.width
                     visible: !root.detail && root.results.length > 0 && (root.query.trim() !== "" || root.lookupWord !== "" || root.tab === "famous" || root.themeFilter !== "" || root.azLetter !== "")
-                    height: visible ? Math.min(contentHeight, Style.space(400)) : 0
+                    height: visible ? Math.min(contentHeight, root.listHeight) : 0
                     clip: true
+                    cacheBuffer: Style.space(800)
                     boundsBehavior: Flickable.StopAtBounds
                     interactive: contentHeight > height
-                    spacing: Style.space(2)
+                    spacing: Style.space(8)
                     model: root.results
                     keyNavigationEnabled: false
                     highlightFollowsCurrentItem: false
@@ -723,7 +764,7 @@ Panel {
                         required property var modelData
                         required property int index
                         width: resultsView.width
-                        height: rowCol.implicitHeight + Style.space(8)
+                        height: rowCol.implicitHeight + Style.space(16)
                         property bool selected: resultsView.activeFocus && root.selectedIndex === row.index
 
                         Rectangle {
@@ -734,10 +775,10 @@ Panel {
 
                         Column {
                             id: rowCol
-                            x: Style.space(6)
-                            y: Style.space(4)
-                            width: parent.width - Style.space(12)
-                            spacing: Style.space(1)
+                            x: Style.space(10)
+                            y: Style.space(8)
+                            width: parent.width - Style.space(20)
+                            spacing: Style.space(4)
 
                             Text {
                                 width: parent.width
@@ -746,7 +787,7 @@ Panel {
                                 text: row.modelData.entry.lemma || ""
                                 color: row.selected ? root.accentColor : root.textColor
                                 font.family: root.fontFamily
-                                font.pixelSize: Style.font.body
+                                font.pixelSize: Style.font.heading
                                 font.bold: true
                                 font.italic: true
                             }
@@ -759,7 +800,7 @@ Panel {
                                 text: row.modelData.line || ""
                                 color: root.secondaryText
                                 font.family: root.fontFamily
-                                font.pixelSize: Style.font.bodySmall
+                                font.pixelSize: Style.font.body
                             }
                         }
 
@@ -776,7 +817,7 @@ Panel {
                     id: detailFlick
                     width: parent.width
                     visible: !!root.detail
-                    height: visible ? Math.min(detailColumn.implicitHeight, Style.space(420)) : 0
+                    height: visible ? Math.min(detailColumn.implicitHeight, root.bodyMaxHeight) : 0
                     contentWidth: width
                     contentHeight: detailColumn.implicitHeight
                     clip: true
@@ -800,6 +841,7 @@ Panel {
                                 bordered: true
                                 foreground: root.textColor
                                 fontFamily: root.fontFamily
+                                fontSize: Style.font.title
                                 onClicked: root.closeDetail()
                             }
 
@@ -808,6 +850,7 @@ Panel {
                                 bordered: true
                                 foreground: root.textColor
                                 fontFamily: root.fontFamily
+                                fontSize: Style.font.title
                                 onClicked: root.copyDetail()
                             }
                         }
@@ -820,7 +863,7 @@ Panel {
                             textFormat: TextEdit.PlainText
                             color: root.textColor
                             font.family: root.fontFamily
-                            font.pixelSize: Style.font.title
+                            font.pixelSize: Style.font.heading
                             font.bold: true
                             font.italic: true
                             text: detailColumn.entry.lemma || ""
@@ -839,17 +882,6 @@ Panel {
                             }
                         }
 
-                        QuietLabel {
-                            visible: !!(detailColumn.entry.short)
-                            text: "In short"
-                            font.bold: true
-                        }
-
-                        BodyText {
-                            visible: !!(detailColumn.entry.short)
-                            text: detailColumn.entry.short || ""
-                        }
-
                         BodyText {
                             visible: !!(detailColumn.entry.meaning)
                             text: detailColumn.entry.meaning || ""
@@ -858,6 +890,7 @@ Panel {
                 }
 
                 Text {
+                    id: creditLine
                     width: parent.width
                     textFormat: Text.PlainText
                     wrapMode: Text.WordWrap
@@ -865,7 +898,7 @@ Panel {
                         + "A historical and linguistic reference, not legal advice."
                     color: root.secondaryText
                     font.family: root.fontFamily
-                    font.pixelSize: Style.font.caption
+                    font.pixelSize: Style.font.bodySmall
                     font.italic: true
                 }
             }

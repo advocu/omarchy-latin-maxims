@@ -4,7 +4,7 @@
  */
 var DATA = {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T20:07:08+05:30",
+  "generatedAt": "2026-12-02T22:41:50+05:30",
   "entryCount": 3348,
   "license": "Option A",
   "entries": [
@@ -42,7 +42,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "a-verbis-legis-non-est-recedendum",
@@ -72,7 +76,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "absentia-ejus-qui-reipublicae-causa-abest-neque-ei-neque-alii-damnosa-esse-debet",
@@ -102,7 +110,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "absoluta-sententia-expositore-non-indiget",
@@ -132,7 +144,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "abundans-cautela-non-nocet",
@@ -170,7 +186,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "accessorius-sequitur-naturam-sui-principalis",
@@ -208,7 +228,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt",
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "accessorium-non-ducit-sed-sequitur-suum-principale",
@@ -244,7 +269,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "actio-non-datur-non-damnificato",
@@ -274,7 +303,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "actio-personalis-moritur-cum-persona",
@@ -304,7 +337,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "actor-qui-contra-regulam-quid-adduxit-non-est-audiendus",
@@ -334,7 +371,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Power",
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "actor-sequitur-forum-rei",
@@ -375,7 +417,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "actore-non-probante-reus-absolvitur",
@@ -417,7 +463,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "actus-dei-nemini-facit-injuriam",
@@ -453,7 +503,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "actus-inceptus-cujus-perfectio-pendet-ex-voluntate-partium-revocari-potest-si-autem-pendet-ex-voluntate-tertia-personae-vel-ex-contingenti-revocari-non-potest",
@@ -484,7 +538,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "actus-me-invito-factus-non-est-meus-actus",
@@ -514,7 +572,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "actus-legitimi-non-recipiunt-modum",
@@ -544,7 +606,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "actus-legis-nemini-facit-injuriam",
@@ -580,7 +646,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ad-proximum-antecedens-fiat-relatio-nisi-impediatur-sententia",
@@ -610,7 +680,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "aestimatio-praeteriti-delicti-ex-postremo-facto-nunquam-crescit",
@@ -646,7 +720,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "ambiguitas-verborum-latens-verificatione-suppletur-nam-quod-ex-facto-oritur-ambiguum-verificatione-facti-tollitur",
@@ -676,7 +754,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence",
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "aqua-cedit-solo",
@@ -714,7 +797,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "aequitas-agit-in-personam",
@@ -744,7 +831,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Fairness"
+      ],
+      "famous": false
     },
     {
       "id": "aequitas-sequitur-legem",
@@ -774,7 +865,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Fairness"
+      ],
+      "famous": false
     },
     {
       "id": "aequum-et-bonum-est-lex-legum",
@@ -804,7 +899,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Fairness"
+      ],
+      "famous": false
     },
     {
       "id": "affirmati-non-neganti-incumbit-probatio",
@@ -846,7 +945,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "aliud-est-celare-aliud-tacere",
@@ -876,7 +979,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "alternatica-petitio-non-est-audienda",
@@ -907,7 +1014,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "animus-ad-se-omne-jus-ducit",
@@ -937,7 +1048,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "animus-hominis-est-anima-scripti",
@@ -967,7 +1082,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "apices-juris-non-sunt-jura",
@@ -998,7 +1117,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "argumentum-a-majori-ad-minus-negative-non-valet-valet-e-converso",
@@ -1028,7 +1151,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "argumentum-a-divisione-est-fortissimum-in-jure",
@@ -1058,7 +1185,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "argumentum-ab-inconvenienti-est-validum-in-lege-quia-lex-non-permittit-aliquod-inconveniens",
@@ -1102,7 +1233,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts",
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "argumentum-ab-impossibili-plurimum-valet-in-lege",
@@ -1132,7 +1268,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "argumentum-ab-authoritate-est-fortissimum-in-lege",
@@ -1162,7 +1302,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Power"
+      ],
+      "famous": false
     },
     {
       "id": "argumentum-a-simili-valet-in-lege",
@@ -1192,7 +1336,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "aucupia-verborum-sunt-judice-indigna",
@@ -1222,7 +1370,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "boni-judicis-est-ampliare-jurisdictionem",
@@ -1258,7 +1410,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Power",
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "boni-judicis-est-causas-litium-derimere",
@@ -1283,7 +1440,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure",
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "bonum-defendentis-ex-integra-causa-malum-ex-quolibet-defectu",
@@ -1313,7 +1475,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "bonum-judex-secundum-aequum-et-bonum-judicat-et-aequitatem-stricto-juri-praefert",
@@ -1343,7 +1509,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Fairness",
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "bonum-necessarium-extra-terminos-necessitatis-non-est-bonum",
@@ -1373,7 +1544,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "casus-fortuitus-non-est-sperandus-et-nemo-tenetur-divinare",
@@ -1403,7 +1578,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "casus-omissus-et-oblivione-datus-dispositioni-communis-juris-relinquitur",
@@ -1433,7 +1612,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "catalla-juste-possessa-amitti-non-possunt",
@@ -1463,7 +1646,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "catalla-reputantur-inter-minima-in-lege",
@@ -1493,7 +1680,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "cavendum-est-a-fragmentis",
@@ -1523,7 +1714,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "cessante-causa-cessat-effectus",
@@ -1553,7 +1748,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "charta-de-non-ente-non-valet",
@@ -1576,7 +1775,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "chirographum-apud-debitorem-repertum-praesumitur-solutum",
@@ -1611,7 +1814,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "circuitus-est-evitandus",
@@ -1634,7 +1841,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "clausulae-inconsuetae-semper-indicunt-suspicionem",
@@ -1664,7 +1875,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "clausula-quae-abrogationem-excludit-ab-initio-non-valet",
@@ -1694,7 +1909,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "clausula-vel-dispositio-inutilis-per-praesumptionem-remotam-vel-causam-ex-post-facto-non-fulcitur",
@@ -1724,7 +1943,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence",
+        "Time"
+      ],
+      "famous": false
     },
     {
       "id": "cogitationis-poenam-nemo-patitur",
@@ -1765,7 +1989,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "communis-error-facit-jus",
@@ -1795,7 +2023,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Mistakes"
+      ],
+      "famous": false
     },
     {
       "id": "communis-error-non-facit-jus",
@@ -1825,7 +2057,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Mistakes"
+      ],
+      "famous": false
     },
     {
       "id": "confessio-facta-in-judicio-omni-probatione-major-est",
@@ -1855,7 +2091,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "confirmare-nemo-potest-priusquam-jus-ei-acciderit",
@@ -1885,7 +2125,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "confirmatio-est-nulla-ubi-donum-praecedens-est-invalidum",
@@ -1915,7 +2159,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "conjunctio-mariti-et-feminae-est-de-jure-naturae",
@@ -1952,7 +2200,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "consensus-facit-legem",
@@ -1982,7 +2234,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "consentientes-et-agentes-pari-poena-plectentur",
@@ -2012,7 +2268,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "consequentiae-non-est-consequentia",
@@ -2042,7 +2302,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "consilii-non-fraudulenti-nulla-est-obligatio",
@@ -2065,7 +2329,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "constructio-legis-non-facit-injuriam",
@@ -2105,7 +2373,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "consuetudo-est-altera-lex",
@@ -2133,7 +2405,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "consuetudo-praescripta-et-legitima-vincit-legem",
@@ -2161,7 +2437,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Time",
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "consuetudo-semel-reprobata-non-potest-amplius-induci",
@@ -2189,7 +2470,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "contestatio-litis-eget-terminos-contradictarios",
@@ -2217,7 +2502,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "contemporanea-expositio-est-optima-et-fortissima-in-lege",
@@ -2253,7 +2542,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "contra-negantem-principia-non-est-disputandum",
@@ -2293,7 +2586,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "contra-non-volentem-agere-nulla-currit-praescriptio",
@@ -2316,7 +2613,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Time"
+      ],
+      "famous": false
     },
     {
       "id": "contra-veritatem-lex-nunquam-aliquid-permittit",
@@ -2344,7 +2645,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence",
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "contractus-legem-ex-conventione-accipiunt",
@@ -2372,7 +2678,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "contractus-ex-turpi-causa-vel-contra-bonos-mores-nullus-est",
@@ -2402,7 +2712,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Fairness",
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "conventio-vincit-legem",
@@ -2430,7 +2745,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "copulatio-verborum-indicat-acceptionem-in-eodem-sensu",
@@ -2460,7 +2779,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "corporalis-injuria-non-recipit-aestimationem-de-futuro",
@@ -2488,7 +2811,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "cujus-est-commodum-ejus-debet-esse-incommodum",
@@ -2523,7 +2850,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Fairness"
+      ],
+      "famous": false
     },
     {
       "id": "cujus-est-dare-ejus-est-disponere",
@@ -2553,7 +2884,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "cujus-per-errorem-dati-repetitio-est-ejus-consulto-dati-donatio-est",
@@ -2581,7 +2916,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Mistakes",
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "cujus-est-divisio-alterius-est-electio",
@@ -2611,7 +2951,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "cui-pater-est-populus-non-habet-ille-patrem",
@@ -2639,7 +2983,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "cum-confitente-sponte-mitius-est-agendum",
@@ -2667,7 +3015,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "cum-legitimae-nuptiae-factae-sunt-patrem-liberi-sequuntur",
@@ -2695,7 +3047,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "cum-adsunt-testimonia-rerum-quid-opus-est-verbis",
@@ -2725,7 +3081,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "curiosa-et-captiosa-interpretatio-in-lege-reprobatur",
@@ -2753,7 +3113,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "currit-tempus-contra-desides-et-sui-juris-contemptores",
@@ -2781,7 +3145,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "cursus-curiae-est-lex-curiae",
@@ -2809,7 +3177,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "de-minimis-non-curat-lex",
@@ -2849,7 +3221,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": true
     },
     {
       "id": "de-morte-hominis-nulla-est-cunctatio-longa",
@@ -2877,7 +3253,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Time"
+      ],
+      "famous": false
     },
     {
       "id": "de-non-apparentibus-et-non-existentibus-eadem-est-ratio",
@@ -2907,7 +3287,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "de-similibus-ad-similia-eadem-ratione-procedendum-est",
@@ -2935,7 +3319,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "debet-esse-finis-litium",
@@ -2963,7 +3351,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "debet-quis-juri-subjacere-ubi-delinquit",
@@ -2991,7 +3383,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "debile-fundamentum-fallit-opus",
@@ -3021,7 +3417,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "debita-sequuntur-personam-debitoris",
@@ -3049,7 +3449,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "debitor-non-praesumitur-donare",
@@ -3082,7 +3486,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "debitum-et-contractus-non-sunt-nullius-loci",
@@ -3105,7 +3513,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "delegatus-non-potest-delegare",
@@ -3145,7 +3557,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Power"
+      ],
+      "famous": true
     },
     {
       "id": "derativa-potestas-non-potest-esse-major-primitiva",
@@ -3175,7 +3591,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Power"
+      ],
+      "famous": false
     },
     {
       "id": "derogatur-legi-cum-pars-detrahitur-abrogatur-legi-cum-prorsus-tollitur",
@@ -3203,7 +3623,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "designatio-unius-est-exclusio-alterius-et-expressum-facit-cessare-tacitum",
@@ -3231,7 +3655,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "dies-dominicus-non-est-juridicus",
@@ -3259,7 +3687,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "dies-inceptus-pro-completo-habetur",
@@ -3292,7 +3724,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Time"
+      ],
+      "famous": false
     },
     {
       "id": "dies-incertus-pro-conditione-habetur",
@@ -3325,7 +3761,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Time"
+      ],
+      "famous": false
     },
     {
       "id": "dilationes-in-lege-sunt-odiosae",
@@ -3353,7 +3793,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Time"
+      ],
+      "famous": false
     },
     {
       "id": "disparata-non-debent-jungi",
@@ -3381,7 +3825,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "dispensatio-est-vulnus-quod-vulnerat-jus-commune",
@@ -3409,7 +3857,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "dissimilum-dissimilis-est-ratio",
@@ -3439,7 +3891,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "dirinatio-non-interpretatio-est-quae-omnino-recedit-a-litera",
@@ -3470,7 +3926,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "dolus-auctoris-non-nocet-successori",
@@ -3505,7 +3965,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "dolus-circuitu-non-purgator",
@@ -3535,7 +3999,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "domus-sua-cuique-est-tutissimum-refugium",
@@ -3563,7 +4031,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "donatio-perficitur-possessione-accipientis",
@@ -3591,7 +4063,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "donatio-non-praesumitur",
@@ -3624,7 +4100,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "donatur-nunquam-desinit-possidere-antequam-donatarius-incipiat-possidere",
@@ -3654,7 +4134,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "dormiunt-aliquando-leges-nunquam-moriuntur",
@@ -3682,7 +4166,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "dos-de-dote-peti-non-debet",
@@ -3710,7 +4198,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "duas-uxores-eodem-tempore-habere-non-potest",
@@ -3740,7 +4232,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "duplicationem-possibililitatis-lex-non-patitur",
@@ -3770,7 +4266,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ei-nihil-turpe-cui-nihil-satis",
@@ -3798,7 +4298,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ejus-est-non-nolle-qui-potest-velle",
@@ -3821,7 +4325,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "ejus-est-periculum-cujus-est-dominium-aut-commodum",
@@ -3861,7 +4369,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "electa-una-via-non-datur-recursus-ad-alteram",
@@ -3889,7 +4401,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "electio-semel-facta-et-placitum-testatum-non-patitur-regressum",
@@ -3919,7 +4435,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "electiones-fiant-rite-et-libere-sine-interruptione-aliqua",
@@ -3947,7 +4467,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "enumeratio-infirmat-regulam-in-casibus-non-enumeratis",
@@ -3975,7 +4499,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "error-fucatus-nuda-veritate-in-multis-est-probabilior-et-saepenumero-rationibus-vincit-veritatem-error",
@@ -4003,7 +4531,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Mistakes"
+      ],
+      "famous": false
     },
     {
       "id": "error-juris-nocet",
@@ -4031,7 +4563,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Mistakes"
+      ],
+      "famous": false
     },
     {
       "id": "error-qui-non-resistitur-approbatur",
@@ -4061,7 +4597,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Mistakes"
+      ],
+      "famous": false
     },
     {
       "id": "error-scribentis-nocere-non-debet",
@@ -4084,7 +4624,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Mistakes"
+      ],
+      "famous": false
     },
     {
       "id": "errores-ad-sua-principia-referre-est-refellere",
@@ -4112,7 +4656,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Mistakes"
+      ],
+      "famous": false
     },
     {
       "id": "est-autem-vis-legem-simulans",
@@ -4140,7 +4688,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ex-diuturnitate-temporis-omnia-praesumuntur-solemniter-esse-acta",
@@ -4168,7 +4720,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence",
+        "Time"
+      ],
+      "famous": false
     },
     {
       "id": "ex-dolo-malo-non-oritur-actio",
@@ -4203,7 +4760,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "ex-malificio-non-oritur-contractus",
@@ -4233,7 +4794,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "ex-multitudine-signorum-colligitur-identitas-vera",
@@ -4273,7 +4838,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "ex-tota-materia-emergat-resolutio",
@@ -4301,7 +4870,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ex-uno-disces-omnes",
@@ -4331,7 +4904,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "exceptio-falsi-omnium-ultima",
@@ -4359,7 +4936,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "exceptio-firmat-regulam-in-casibus-non-exceptis",
@@ -4389,7 +4970,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "exceptio-nulla-est-versus-actionem-quae-exceptionem-perimit",
@@ -4417,7 +5002,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "exceptio-probat-regulam-de-rebus-non-exceptio",
@@ -4448,7 +5037,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "exceptio-quoque-regulam-declarat",
@@ -4471,7 +5064,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "exceptio-semper-ultima-ponenda-est",
@@ -4501,7 +5098,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "executio-est-finis-et-fructus-legis",
@@ -4529,7 +5130,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "executio-juris-non-habet-injuriam",
@@ -4557,7 +5162,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "exempla-illustrant-non-restringunt-legem",
@@ -4585,7 +5194,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "expressa-nocent-non-expressa-non-nocent",
@@ -4613,7 +5226,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "expressio-eorum-quae-tacite-insunt-nihil-operatur",
@@ -4641,7 +5258,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "expressum-facit-cessare-tacitum",
@@ -4669,7 +5290,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "extra-legem-positus-est-civiliter-mortuus",
@@ -4697,7 +5322,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "facta-sunt-potentiora-verbis",
@@ -4725,7 +5354,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "factum-a-judice-quod-ad-ejus-officium-non-spectat-non-ratum-est",
@@ -4755,7 +5388,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "factum-non-dicitur-quod-non-perseverat",
@@ -4785,7 +5422,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "factum-unius-alteri-nocere-non-debet",
@@ -4815,7 +5456,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "facultas-probationum-non-est-angustanda",
@@ -4843,7 +5488,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "falsus-in-uno-falsus-in-omnibus",
@@ -4871,7 +5520,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "fiat-justitia-ruat-caelum",
@@ -4902,7 +5555,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": true
     },
     {
       "id": "festinatio-justitiae-est-noverca-infortunii",
@@ -4930,7 +5587,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "fiat-prout-fieri-consuerit-nil-temere-norandum",
@@ -4961,7 +5622,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "fictio-est-contra-veritatem-sed-pro-veritate-habetur",
@@ -4989,7 +5654,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "finis-rei-attendendus-est",
@@ -5017,7 +5686,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "finis-finem-litibus-imponit",
@@ -5045,7 +5718,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "finis-unius-diei-est-principium-alterius",
@@ -5075,7 +5752,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "firmior-et-potentior-est-operatio-legis-quam-dispositio-hominis",
@@ -5115,7 +5796,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "flumina-et-portus-publica-sunt-ideoque-jus-piscandi-omnibus-commune-est",
@@ -5143,7 +5828,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "famina-ab-omnibus-officiis-civilibus-vel-publicis-remote-sunt",
@@ -5175,7 +5864,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Power"
+      ],
+      "famous": false
     },
     {
       "id": "forma-legalis-forma-essentialis",
@@ -5203,7 +5896,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "forma-non-observata-infertur-adnullatio-actus",
@@ -5245,7 +5942,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "forstellarius-est-pauperum-depressor-et-totius-communitatis-et-patriae-publicus-inimicus",
@@ -5276,7 +5977,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "fortior-est-custodia-legis-quam-hominis",
@@ -5304,7 +6009,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "fraus-est-celare-fraudem",
@@ -5332,7 +6041,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "fraus-est-odiosa-et-non-praesumenda",
@@ -5360,7 +6073,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence",
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "fraus-et-jus-nunquam-cohabitant",
@@ -5401,7 +6119,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt",
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "fraus-latet-in-generalibus",
@@ -5429,7 +6152,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "fraus-meretur-fraudem",
@@ -5457,7 +6184,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "fructus-pendentes-pars-fundi-videntur",
@@ -5485,7 +6216,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "fructus-perceptos-villae-non-esse-constat",
@@ -5513,7 +6248,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "frustra-petis-quod-statim-alteri-reddere-cogeris",
@@ -5554,7 +6293,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "frustra-probatur-quod-probatum-non-relevat",
@@ -5587,7 +6330,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "furiosus-absentis-loco-est",
@@ -5615,7 +6362,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "furiosus-solo-furore-punitur",
@@ -5643,7 +6394,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "furtum-non-est-ubi-initium-habet-detentionis-per-dominum-rei",
@@ -5671,7 +6426,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property",
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "generale-nihil-certum-implicat",
@@ -5699,7 +6459,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "generalia-sunt-praeponenda-singularibus",
@@ -5727,7 +6491,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "generalia-verba-sunt-generaliter-intelligenda",
@@ -5779,7 +6547,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "generalis-clausula-non-porrigitur-ad-ea-quae-antea-specialiter-sunt-comprehensa",
@@ -5807,7 +6579,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "haeres-est-aut-jure-proprietatis-aut-jure-representationis",
@@ -5835,7 +6611,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "haeres-est-alter-ipse-et-filius-est-pars-patris",
@@ -5863,7 +6643,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "haeres-est-eadem-persona-cum-antecessore",
@@ -5891,7 +6675,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "haeres-haeredis-mei-est-meus-haeres",
@@ -5926,7 +6714,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "haeres-legitimus-est-quem-nuptiae-demonstrant",
@@ -5954,7 +6746,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "hominum-causa-jus-constitutum-est",
@@ -5982,7 +6778,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "id-quod-nostrum-est-sine-facto-nostro-ad-alium-transferri-non-potest",
@@ -6012,7 +6812,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "idem-agens-et-patiens-esse-non-potest",
@@ -6040,7 +6844,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Power"
+      ],
+      "famous": false
     },
     {
       "id": "idem-est-non-probari-et-non-esse-non-deficit-jus-sed-probatio",
@@ -6068,7 +6876,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "idem-est-nihil-dicere-et-insufficienter-dicere",
@@ -6098,7 +6910,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "idem-semper-antecedenti-proximo-refertur",
@@ -6126,7 +6942,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "id-perfectum-est-quod-ex-omnibus-suis-partibus-constat",
@@ -6154,7 +6974,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ignorantia-legis-neminem-excusat",
@@ -6182,7 +7006,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Mistakes"
+      ],
+      "famous": true
     },
     {
       "id": "ignorantia-facti-excusat-ignorantia-juris-non-excusat",
@@ -6218,7 +7046,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Mistakes"
+      ],
+      "famous": false
     },
     {
       "id": "ignorantia-judicis-est-calamitas-innocentis",
@@ -6241,7 +7073,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Mistakes"
+      ],
+      "famous": false
     },
     {
       "id": "imperitia-culpae-annumeratur",
@@ -6271,7 +7107,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Mistakes"
+      ],
+      "famous": false
     },
     {
       "id": "impersonalitas-non-concludit-nec-ligat",
@@ -6294,7 +7134,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "impotentia-excusat-legem",
@@ -6317,7 +7161,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "in-alternativis-electio-est-debitoris",
@@ -6340,7 +7188,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "in-aedificiis-lapis-male-positus-non-est-removendus",
@@ -6368,7 +7220,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "in-aequali-jure-melior-est-conditio-possidentis",
@@ -6396,7 +7252,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property",
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "in-commodo-haec-pactio-ne-dolus-praestetur-rata-non-est",
@@ -6426,7 +7287,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts",
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "in-conjunctivis-oportet-utramque-partem-esse-veram",
@@ -6449,7 +7315,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "in-consimili-casu-consimile-debet-esse-remedium",
@@ -6479,7 +7349,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "in-contractibus-benigna-in-testamentis-benignior-in-restitutionibus-benignissima-interpretatio-facienda-est",
@@ -6507,7 +7381,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Fairness",
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "in-criminalibus-probationes-debent-esse-luce-clariores",
@@ -6535,7 +7414,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence",
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "in-criminalibus-sufficit-generalis-malitia-intentionis-cum-facto-paris-gradus",
@@ -6565,7 +7449,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "in-disjunctivis-sufficit-alteram-partem-esse-veram",
@@ -6593,7 +7481,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "in-dubiis-magis-dignum-est-accipiendum",
@@ -6623,7 +7515,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "in-dubiis-non-praesumitur-pro-testamento",
@@ -6653,7 +7549,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "in-dubio-haec-legis-constructio-quam-verba-ostendunt",
@@ -6683,7 +7583,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "in-dubio-pars-melior-est-sequenda",
@@ -6706,7 +7610,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "in-dubio-sequendum-quod-tutius-est",
@@ -6734,7 +7642,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "in-eo-quod-plus-sit-semper-inest-et-minus",
@@ -6762,7 +7674,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "in-facto-quod-se-habet-ad-bonum-et-malum-magis-de-bono-quam-de-malo-lex-intendit",
@@ -6798,7 +7714,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "in-favorabilibus-magis-attenditur-quod-prodest-quam-quod-nocet",
@@ -6826,7 +7746,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "in-fictione-juris-semper-subsistit-aequitas",
@@ -6856,7 +7780,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Fairness"
+      ],
+      "famous": false
     },
     {
       "id": "in-judiciis-minori-aetati-succuritur",
@@ -6886,7 +7814,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "in-judicio-non-creditur-nisi-juratis",
@@ -6926,7 +7858,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "in-jure-non-remota-causa-sed-proxima-spectatur",
@@ -6968,7 +7904,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "in-majore-summa-continetur-minor",
@@ -6996,7 +7936,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "in-maleficio-ratihabitio-mandato-comparatur",
@@ -7026,7 +7970,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "in-mercibus-illicitis-non-sit-commercium",
@@ -7054,7 +8002,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "in-maxima-potentia-minima-licentia",
@@ -7082,7 +8034,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "in-odium-spoliatoris-omnia-praesumuntur",
@@ -7117,7 +8073,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "in-omni-re-nascitur-res-quae-ipsam-rem-exterminat",
@@ -7140,7 +8100,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "in-omnibus-contractibus-sive-nominatis-sive-innominatis-permutatio-continetur",
@@ -7168,7 +8132,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "in-omnibus-quidem-maxime-tamen-in-jure-aequitas-spectanda-sit",
@@ -7196,7 +8164,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Fairness"
+      ],
+      "famous": false
     },
     {
       "id": "in-omnibus-obligationibus-in-quibus-dies-non-ponitur-praesenti-die-debetur",
@@ -7226,7 +8198,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "in-praesentia-majoris-potestatis-minor-potestas-cessat",
@@ -7254,7 +8230,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Power"
+      ],
+      "famous": false
     },
     {
       "id": "in-pari-causa-possessor-potior-haberi-debet",
@@ -7290,7 +8270,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "in-quo-quis-delinquit-in-eo-de-jure-est-puniendus",
@@ -7318,7 +8302,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "in-re-propria-iniquum-admodum-est-alicui-licentiam-tribuere-sententiae",
@@ -7346,7 +8334,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "in-re-dubia-magis-inficiatio-quam-affirmatio-intelligenda",
@@ -7377,7 +8369,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "in-republica-maxime-conservanda-sunt-jura-belli",
@@ -7400,7 +8396,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "in-restitutionem-non-in-poenam-haeres-succedit",
@@ -7423,7 +8423,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "in-restitutionibus-benignissima-interpretatio-facienda-est",
@@ -7446,7 +8450,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "in-suo-quisque-negotio-hebetior-est-quam-in-alieno",
@@ -7474,7 +8482,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "in-toto-et-pars-continetur",
@@ -7497,7 +8509,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "in-traditionibus-scriptorum-non-quod-dictum-est-sed-quod-gestum-est-inspicitur",
@@ -7527,7 +8543,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "incerta-pro-nullius-habentur",
@@ -7550,7 +8570,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "incerta-quantitas-vitiat-actum",
@@ -7573,7 +8597,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "in-civile-est-nisi-tota-sententia-inspectu-de-aliqua-parte-judicare",
@@ -7604,7 +8632,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "inclusio-unius-est-exclusio-alterius",
@@ -7632,7 +8664,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "incommodum-non-solvit-argumentum",
@@ -7662,7 +8698,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "indefinitum-supplet-locum-universalis",
@@ -7687,7 +8727,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "independenter-se-habet-assecuratio-a-viaggio-navis",
@@ -7710,7 +8754,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "inesse-potest-donationi-modus-conditio-sive-causa-ut-modus-est-si-conditio-quia-causa",
@@ -7738,7 +8786,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "infinitum-in-jure-reprobatur",
@@ -7761,7 +8813,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "iniquum-est-alios-permittere-alios-inhibere-mercaturam",
@@ -7789,7 +8845,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "iniquum-est-aliquem-rei-sui-esse-judicem",
@@ -7817,7 +8877,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "iniquum-est-ingenuis-hominibus-non-esse-liberam-rerum-suarum-alienationem",
@@ -7840,7 +8904,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "injuria-non-praesumitur",
@@ -7863,7 +8931,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "injuria-propria-non-cadet-in-beneficium-facientis",
@@ -7888,7 +8960,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Fairness"
+      ],
+      "famous": false
     },
     {
       "id": "injuria-fit-ei-cui-convicium-dictum-est-vel-de-eo-factum-carmen-famosum",
@@ -7916,7 +8992,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "intentio-caeca-mala",
@@ -7939,7 +9019,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "intentio-inservire-debet-legibus-non-leges-intentioni",
@@ -7962,7 +9046,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "intentio-mea-imponit-nomen-operi-meo",
@@ -7985,7 +9073,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "interest-reipublicae-ne-maleficia-remaneant-impunita",
@@ -8013,7 +9105,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "interest-reipublicae-res-judicatas-non-rescindi",
@@ -8041,7 +9137,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "interest-reipublicae-quod-homines-conserventur",
@@ -8069,7 +9169,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "interest-reipublicae-ut-carceres-sint-in-tuto",
@@ -8097,7 +9201,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "interest-reipublicae-suprema-hominum-testamenta-rata-haberi",
@@ -8125,7 +9233,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "interest-reipublicae-ut-sit-finis-litium",
@@ -8171,7 +9283,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "interpretatio-fienda-est-ut-res-magis-valeat-quam-pereat",
@@ -8199,7 +9315,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "interruptio-multiplex-non-tollit-praescriptionem-semel-obtentam",
@@ -8227,7 +9347,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Time"
+      ],
+      "famous": false
     },
     {
       "id": "inutilis-labor-et-sine-fructu-non-est-effectus-legis",
@@ -8257,7 +9381,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "invito-beneficium-non-datur",
@@ -8285,7 +9413,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "judex-ante-occulos-aequitatem-semper-habere-debet",
@@ -8321,7 +9453,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Fairness",
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "judex-debet-judicare-secundum-allegata-et-probata",
@@ -8356,7 +9493,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence",
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "judex-est-lex-loquens",
@@ -8384,7 +9526,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "judex-non-potest-esse-testis-in-propria-causa",
@@ -8412,7 +9558,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence",
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "judex-damnatur-cum-nocens-absolvitur",
@@ -8440,7 +9591,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "judici-officium-suum-excedenti-non-paretur",
@@ -8468,7 +9623,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "judici-satis-poena-est-quod-deum-habet-ultorem",
@@ -8498,7 +9657,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt",
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "judicia-in-deliberationibus-crebro-maturescunt-in-accelerato-processu-nunquam",
@@ -8526,7 +9690,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "judicia-posteriora-sunt-in-lege-fortiora",
@@ -8554,7 +9722,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "judicia-sunt-tanquam-juris-dicta-et-pro-veritate-accipiuntur",
@@ -8582,7 +9754,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "judiciis-posterioribus-fides-est-adhibenda",
@@ -8610,7 +9786,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "judicis-est-in-pronuntiando-sequi-regulam-exceptione-non-probata",
@@ -8638,7 +9818,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "judicium-a-non-suo-judice-datum-nullius-est-momenti",
@@ -8666,7 +9850,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "judicium-non-debet-esse-illusorium-suum-effectum-habere-debet",
@@ -8696,7 +9884,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "judicium-redditur-in-invitum-in-praesumptione-legis",
@@ -8726,7 +9918,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "judicium-semper-pro-veritate-accipitur",
@@ -8756,7 +9952,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "jura-sanguinis-nullo-jure-civili-dirimi-possunt",
@@ -8784,7 +9984,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family",
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "jura-naturae-sunt-immutabilia",
@@ -8812,7 +10017,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "juramentum-est-indivisibile-et-non-est-admittendum-in-parte-verum-et-in-parte-falsum",
@@ -8842,7 +10051,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "jurare-est-deum-in-testum-vocare-et-est-actus-divini-cultus",
@@ -8872,7 +10085,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "juratores-sunt-judices-facti",
@@ -8900,7 +10117,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "juris-effectus-in-executione-consistit",
@@ -8930,7 +10151,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "jus-accrescendi-praefertur-oneribus",
@@ -8958,7 +10183,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "jus-accrescendi-praefertur-ultimae-voluntati",
@@ -8986,7 +10215,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "jus-descendit-et-non-terra",
@@ -9009,7 +10242,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property",
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "jus-est-ars-boni-et-aequi",
@@ -9037,7 +10275,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "jus-ex-injuria-non-oritur",
@@ -9065,7 +10307,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "jus-publicum-privatorum-pactis-mutari-non-potest",
@@ -9093,7 +10339,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts",
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "jus-respicit-aequitatem",
@@ -9128,7 +10379,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Fairness"
+      ],
+      "famous": false
     },
     {
       "id": "jus-superveniens-auctori-accressit-successori",
@@ -9163,7 +10418,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property",
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "justicia-est-virtus-excellens-et-altissimo-complacens",
@@ -9193,7 +10453,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "justitia-non-est-neganda-non-differenda",
@@ -9230,7 +10494,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Time",
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "legatos-violare-contra-jus-gentium-est",
@@ -9258,7 +10527,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "legatum-morte-testatoris-tantum-confirmatur-sicut-donatio-inter-vivos-traditione-sola",
@@ -9286,7 +10559,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "leges-posteriores-priores-contrarias-abrogant",
@@ -9321,7 +10598,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "leges-humanae-nascuntur-vivunt-et-moriuntur",
@@ -9351,7 +10632,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "leges-non-verbis-sed-rebus-sunt-impositae",
@@ -9387,7 +10672,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "legibus-sumptis-disinentibus-lege-naturae-utendum-est",
@@ -9418,7 +10707,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "legis-figendi-et-refigendi-consuetudo-periculosissima-est",
@@ -9448,7 +10741,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "legis-interpretatio-legis-vim-obtinet",
@@ -9476,7 +10773,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "legislatorum-est-viva-vox-rebus-et-non-verbis-legem-imponere",
@@ -9506,7 +10807,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "legis-minister-non-tenetur-in-executione-officii-sui-fugere-aut-retrocedere",
@@ -9536,7 +10841,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure",
+        "Power"
+      ],
+      "famous": false
     },
     {
       "id": "legitime-imperanti-parere-necesse-est",
@@ -9564,7 +10874,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "lex-aliquando-sequitur-aequitatem",
@@ -9592,7 +10906,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Fairness"
+      ],
+      "famous": false
     },
     {
       "id": "lex-aequitate-gaudet-appetit-perfectum-est-norma-recti",
@@ -9622,7 +10940,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Fairness",
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "lex-beneficialis-rei-consimili-remedium-praestat",
@@ -9650,7 +10973,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "lex-citius-tolerare-vult-privatum-damnum-quam-publicum-malum",
@@ -9678,7 +11005,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "lex-de-futuro-judex-de-praeterito",
@@ -9706,7 +11037,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "lex-deficere-non-potest-in-justitia-exhibenda",
@@ -9741,7 +11076,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts",
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "lex-dilationes-semper-exhorret",
@@ -9771,7 +11111,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Time",
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "lex-est-ab-aeterno",
@@ -9799,7 +11144,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "lex-est-dictamen-rationis",
@@ -9827,7 +11176,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "lex-est-norma-recti",
@@ -9855,7 +11208,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "lex-est-ratio-summa-quae-jubet-quae-sunt-utilia-et-necessaria-et-contraria-prohibet",
@@ -9883,7 +11240,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "lex-est-sanctio-sancta-jubens-honesta-et-prohibens-contraria",
@@ -9911,7 +11272,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "lex-fingit-ubi-subsistit-aequitas",
@@ -9939,7 +11304,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Fairness"
+      ],
+      "famous": false
     },
     {
       "id": "lex-intendit-vicinum-vicini-facta-scire",
@@ -9967,7 +11336,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence",
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "lex-judicat-de-rebus-necessario-faciendis-quasire-ipsa-factis",
@@ -9997,7 +11371,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "lex-necessitatis-est-lex-temporis-i-e-instantis",
@@ -10027,7 +11405,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "lex-neminem-cogit-ad-vana-seu-inutilia-peragenda",
@@ -10055,7 +11437,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "lex-nemini-operatur-iniquum-nemini-facit-injuriam",
@@ -10091,7 +11477,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "lex-nil-facit-frustra-nil-jubet-frustra",
@@ -10127,7 +11517,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "lex-non-cogit-ad-impossibilia",
@@ -10163,7 +11557,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "lex-non-praecipit-inutilia-quia-inutilis-labor-stultus",
@@ -10191,7 +11589,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "lex-non-deficit-in-justitia-exibenda",
@@ -10216,7 +11618,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts",
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "lex-non-requirit-verificare-quod-apparet-curiae",
@@ -10246,7 +11653,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts",
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "lex-plus-laudatur-quando-ratione-probatur",
@@ -10274,7 +11686,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "lex-prospicit-non-respicit",
@@ -10302,7 +11718,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "lex-punit-mendacium",
@@ -10330,7 +11750,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt",
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "lex-rejicit-superflua-pugnantia-incongrua",
@@ -10358,7 +11783,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "lex-reprobat-moram",
@@ -10386,7 +11815,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Time",
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "lex-semper-dabit-remedium",
@@ -10414,7 +11848,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure",
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "lex-spectat-naturae-ordinem",
@@ -10442,7 +11881,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "lex-succurit-ignoranti",
@@ -10472,7 +11915,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Mistakes",
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "lex-uno-ore-omnes-alloquitur",
@@ -10500,7 +11948,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "libertas-inaestimabilis-res-est",
@@ -10528,7 +11980,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "licita-bene-miscentur-formula-nisi-juris-obstet",
@@ -10556,7 +12012,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Power"
+      ],
+      "famous": false
     },
     {
       "id": "linea-recta-semper-praefertur-transversali",
@@ -10584,7 +12044,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "locus-contractus-regit-actum",
@@ -10607,7 +12071,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "longa-possessio-est-pacis-jus",
@@ -10635,7 +12103,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "longa-possessio-parit-jus-possidendi-et-tollit-actionem-vero-domino",
@@ -10670,7 +12142,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "longum-tempus-et-longus-usus-qui-excedit-memoria-hominum-sufficit-pro-jure",
@@ -10700,7 +12176,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "loquendum-ut-vulgus-sentiendum-ut-docti",
@@ -10730,7 +12210,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "magister-rerum-usus-magistra-rerum-experientia",
@@ -10765,7 +12249,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "magna-negligentia-culpa-est-magna-culpa-dolus-est",
@@ -10796,7 +12284,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "maihemium-est-inter-crimina-majora-minimum-et-inter-minora-maximum",
@@ -10824,7 +12316,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "mahemium-est-homicidium-inchoatum",
@@ -10854,7 +12350,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "major-haereditas-venit-unicuique-nostrum-a-jure-et-legibus-quam-a-parentibus",
@@ -10882,7 +12382,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family",
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "major-numerus-in-se-continet-minorem",
@@ -10917,7 +12422,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "majore-poena-affectus-quam-legibus-statuta-est-non-est-infamis",
@@ -10945,7 +12454,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "majus-est-delictum-seipsum-occidare-quam-alium",
@@ -10970,7 +12483,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "mala-grammatica-non-vitiat-chartam-sed-in-expositione-instrumentorum-mala-grammatica-quoad-fieri-posssit-evitanda-est",
@@ -11036,7 +12553,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "maledicta-est-expositio-quae-corrumpit-textum",
@@ -11064,7 +12585,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "maleficia-non-debent-remanere-impunita-et-impunitas-continuum-affectum-tribuit-delinquenti",
@@ -11094,7 +12619,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "malificia-propositus-distinguuntur",
@@ -11124,7 +12653,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "malitia-est-acida-est-mali-animi-affectus",
@@ -11147,7 +12680,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "malum-hominum-est-obviandum",
@@ -11170,7 +12707,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "malum-non-praesumitur",
@@ -11198,7 +12739,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "malum-quo-communius-eo-pejus",
@@ -11226,7 +12771,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "mandata-licita-recipiunt-strictam-interpretationem-sed-illicita-latam-et-extensam",
@@ -11254,7 +12803,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "mandatarius-terminos-sibi-positos-transgredi-non-potest",
@@ -11282,7 +12835,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "mandatum-nisi-gratuitum-nullum-est",
@@ -11305,7 +12862,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Power"
+      ],
+      "famous": false
     },
     {
       "id": "manifesta-probatione-non-indigent",
@@ -11333,7 +12894,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "matrimonia-debent-esse-libera",
@@ -11366,7 +12931,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "matrimonium-subsequens-tollit-peccatum-praecedens",
@@ -11401,7 +12970,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "maxime-ita-dicta-quia-maxima-ejus-dignitas-et-certissima-auctoritas-atque-quod-maxime-omnibus-probetur",
@@ -11424,7 +12997,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Power"
+      ],
+      "famous": false
     },
     {
       "id": "maxime-paci-sunt-contraria-vis-et-injuria",
@@ -11466,7 +13043,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "melior-est-justitia-vere-praeveniens-quam-severe-puniens",
@@ -11494,7 +13075,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "melior-est-conditio-possidentis-et-rei-quam-actoris",
@@ -11536,7 +13121,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "melior-est-causa-possidentis",
@@ -11559,7 +13148,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "melior-est-conditio-possidentis-ubi-neuter-jus-habet",
@@ -11589,7 +13182,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property",
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "melius-est-omnia-mala-pati-quam-malo-consentire",
@@ -11617,7 +13215,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "mens-testatoris-in-testamentis-spectanda-est",
@@ -11645,7 +13247,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "mentiri-est-contra-mentem-ire",
@@ -11668,7 +13274,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "merz-est-quidquid-vendi-potest",
@@ -11693,7 +13303,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "mercis-appellatio-ad-res-mobiles-tantum-pertinet",
@@ -11721,7 +13335,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "minor-minorem-custodire-non-debet-alios-enim-praesumitur-male-regere-qui-seipsum-regere-nescit",
@@ -11749,7 +13367,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence",
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "mobilia-personam-sequuntur-immobilia-situm",
@@ -11785,7 +13408,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "modica-circumstantia-facti-jus-mutat",
@@ -11813,7 +13440,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "modus-et-conventio-vincunt-legem",
@@ -11841,7 +13472,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts",
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "modus-legem-dat-donationi",
@@ -11869,7 +13505,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "moneta-est-justum-medium-et-mensura-rerum-commutabilium-nam-per-medium-monetae-fit-omnium-rerum-conveniens-et-justa-aestimatio",
@@ -11899,7 +13539,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "mora-reprobatur-in-lege",
@@ -11927,7 +13571,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Time"
+      ],
+      "famous": false
     },
     {
       "id": "mors-dicitur-ultimum-supplicium",
@@ -11955,7 +13603,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "mors-omnia-solvit",
@@ -11983,7 +13635,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "mortuus-exitus-non-est-exitus",
@@ -12011,7 +13667,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "multa-conceduntur-per-obliquum-quae-non-conceduntur-de-directo",
@@ -12039,7 +13699,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "multa-in-jure-communi-contra-rationem-disputandi-pro-communi-utilitate-introducta-sunt",
@@ -12069,7 +13733,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "multa-multo-exercitatione-facilius-quam-regulis-percipies",
@@ -12097,7 +13765,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "multa-non-vetat-lex-quae-tamen-tacite-damnavit",
@@ -12125,7 +13797,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "multa-transeunt-cum-universitate-quae-non-per-se-transeunt",
@@ -12153,7 +13829,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "multiplex-et-indistinctum-parit-confusionem-et-quaestiones-quo-simpliciores-eo-lucidiores",
@@ -12183,7 +13863,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "multitudo-errantium-non-parit-errori-patrocinium",
@@ -12211,7 +13895,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Mistakes"
+      ],
+      "famous": false
     },
     {
       "id": "multitudo-imperitorum-perdit-curiam",
@@ -12239,7 +13927,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "natura-appetit-perfectum-ita-et-lex",
@@ -12269,7 +13961,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "natura-non-facit-vacuum-nec-lex-supervacuum",
@@ -12297,7 +13993,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "naturae-vis-maxima-natura-bis-maxima",
@@ -12327,7 +14027,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "necessarium-est-quod-non-potest-aliter-se-habere",
@@ -12355,7 +14059,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "necessitas-est-lex-temporis-et-loci",
@@ -12383,7 +14091,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "necessitas-excusat-aut-extenuat-delictum-in-capitalibus-quod-non-operatur-idem-in-civilibus",
@@ -12424,7 +14136,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "necessitas-inducit-privilegium-quoad-jura-privata",
@@ -12452,7 +14168,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "necessitas-non-habet-legem",
@@ -12480,7 +14200,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "necessitas-publica-major-est-quam-privata",
@@ -12508,7 +14232,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "necessitas-quod-cogit-defendit",
@@ -12548,7 +14276,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "negatio-conclusionis-est-error-in-lege",
@@ -12571,7 +14303,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Mistakes"
+      ],
+      "famous": false
     },
     {
       "id": "negatio-destruit-negationem-et-ambae-faciunt-affirmativum",
@@ -12594,7 +14330,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "negatio-duplex-est-affirmatio",
@@ -12617,7 +14357,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "negligentia-semper-habet-infortuniam-comitem",
@@ -12642,7 +14386,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ncminem-oportet-esse-sapientiorem-legibus",
@@ -12672,7 +14420,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "nemo-admittendus-est-inhabilitare-seipsum",
@@ -12700,7 +14452,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "nemo-agit-in-seipsum",
@@ -12728,7 +14484,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "nemo-allegans-suam-turpitudinem-audiendus-est",
@@ -12764,7 +14524,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "nemo-cogitur-rem-suam-vendere-etiam-justo-pretio",
@@ -12792,7 +14556,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "nemo-contra-factum-suum-venire-potest",
@@ -12820,7 +14588,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "nemo-damnum-facit-nisi-qui-id-fecit-quod-facere-jus-non-habet",
@@ -12843,7 +14615,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "nemo-dat-qui-non-habet",
@@ -12890,7 +14666,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": true
     },
     {
       "id": "nemo-de-domo-sua-extrahi-debet",
@@ -12920,7 +14700,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts",
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "nemo-debet-bis-puniri-pro-uno-delicto",
@@ -12955,7 +14740,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "nemo-debet-esse-judex-in-propria-causa",
@@ -13013,7 +14802,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": true
     },
     {
       "id": "nemo-debet-immiscere-se-rei-alienae-ad-se-nihil-pertinenti",
@@ -13054,7 +14847,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "nemo-debet-rem-suam-sine-facto-aut-defectu-suo-amittere",
@@ -13082,7 +14879,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "nemo-est-haeres-viventes",
@@ -13112,7 +14913,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "nemo-ex-suo-delicto-meliorem-suam-conditionem-facere-potest",
@@ -13140,7 +14945,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "nemo-ex-alterius-facto-praegravari-debet",
@@ -13168,7 +14977,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "nemo-ex-consilio-obligatur",
@@ -13196,7 +15009,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "nemo-inauditus-condemnari-debet-si-non-sit-contumax",
@@ -13226,7 +15043,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "nemo-nascitur-artifex",
@@ -13254,7 +15075,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "nemo-patriam-in-qua-natus-est-exuere-nec-ligeantiae-debitum-ejurare-possit",
@@ -13284,7 +15109,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "nemo-praesens-nisi-intelligat",
@@ -13312,7 +15141,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "nemo-potest-contra-recordum-verificare-per-patriam",
@@ -13340,7 +15173,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "nemo-potest-esse-tenens-et-dominus",
@@ -13368,7 +15205,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "nemo-potest-facere-per-alium-quod-per-se-non-potest",
@@ -13396,7 +15237,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "nemo-potest-sibi-debere",
@@ -13424,7 +15269,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "nemo-praesumitur-alienam-posteritatem-suae-praetulisse",
@@ -13452,7 +15301,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "nemo-praesumitur-donare",
@@ -13480,7 +15333,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "nemo-praesumitur-esse-immemor-suae-aeternae-salutis-et-maxime-in-articulo-mortis",
@@ -13508,7 +15365,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "nemo-praesumitur-malus",
@@ -13541,7 +15402,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "nemo-praesumitur-ludere-in-extremis",
@@ -13569,7 +15434,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "nemo-prohibetur-plures-negotiationes-sive-artes-exercere",
@@ -13597,7 +15466,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "nemo-prohibetur-pluribus-defensionibus-uti",
@@ -13625,7 +15498,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "nemo-prudens-punit-ut-praeterita-revocentur-sed-ut-futura-praeveniantur",
@@ -13653,7 +15530,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "nemo-punitur-pro-alieno-delicto",
@@ -13681,7 +15562,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "nemo-punitur-sine-injuria-facto-seu-defalto",
@@ -13712,7 +15597,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "nemo-qui-condemnare-potest-absolvere-non-potest",
@@ -13742,7 +15631,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "nemo-tenetur-seipsum-accusare",
@@ -13787,7 +15680,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": true
     },
     {
       "id": "nemo-tenetur-ad-impossibile",
@@ -13815,7 +15712,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "nemo-tenetur-armare-adversarum-contra-se",
@@ -13845,7 +15746,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "nemo-tenetur-divinare",
@@ -13873,7 +15778,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "nemo-tenetur-informare-qui-nescit-sed-quisquis-scire-quod-informat",
@@ -13901,7 +15810,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Mistakes"
+      ],
+      "famous": false
     },
     {
       "id": "nemo-tenetur-jurare-in-suam-turpitudinem",
@@ -13934,7 +15847,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "nemo-tenetur-seipsam-infortunis-et-periculis-exponere",
@@ -13965,7 +15882,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "nemo-videtur-fraudare-eos-qui-sciunt-et-consentiunt",
@@ -13995,7 +15916,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "nihil-de-re-accrescit-ei-qui-nihil-in-re-quando-jus-accresceret-habet",
@@ -14023,7 +15948,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "nihil-habet-forum-ex-scena",
@@ -14051,7 +15980,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure",
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "nihil-infra-regnum-subditos-magis-conservat-in-tranquillitate-et-concordia-quam-debita-legum-administratio",
@@ -14079,7 +16013,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "nihil-magis-justum-est-quam-quod-necessarium-est",
@@ -14107,7 +16045,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "nihil-perfectum-est-dum-aliquid-restat-agendum",
@@ -14135,7 +16077,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "nihil-possumus-contra-veritatem",
@@ -14163,7 +16109,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "nihil-quod-est-contra-rationem-est-licitum",
@@ -14191,7 +16141,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "nihil-quod-inconveniens-est-licitum-est",
@@ -14214,7 +16168,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "nihil-simul-inventum-est-et-perfectum",
@@ -14242,7 +16200,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "nihil-tam-conveniens-est-naturali-aequitati-quam-voluntatem-domini-volentis-rem-suam-in-alium-transferre-ratam-haberi",
@@ -14272,7 +16234,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "nil-temere-novandum",
@@ -14300,7 +16266,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "nimia-subtilitas-in-jure-reprobatur",
@@ -14328,7 +16298,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "nimium-altercando-veritas-amittitur",
@@ -14368,7 +16342,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "nobiliores-et-benignores-presumptiones-in-dubiis-sunt-praeferendae",
@@ -14398,7 +16376,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Fairness"
+      ],
+      "famous": false
     },
     {
       "id": "nomen-est-quasi-rei-notamen",
@@ -14426,7 +16408,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "nomen-non-sufficit-si-res-non-sit-de-jure-aut-de-facto",
@@ -14456,7 +16442,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "nomina-sunt-notae-rerum",
@@ -14491,7 +16481,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "nomina-sunt-mutabilia-res-autem-immobiles",
@@ -14521,7 +16515,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "non-accipi-debent-verba-in-demonstrationem-falsam-quae-competunt-in-limitationem-veram",
@@ -14549,7 +16547,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Time"
+      ],
+      "famous": false
     },
     {
       "id": "non-alio-modo-puniatur-aliquis-quam-secundum-quod-se-habet-condemnatio",
@@ -14579,7 +16581,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "non-concedantur-citationes-priusquam-exprimatur-super-qua-re-fieri-debet-citatio",
@@ -14614,7 +16620,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "non-auditur-perire-volens",
@@ -14642,7 +16652,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "non-decipitur-qui-scit-se-decipi",
@@ -14670,7 +16684,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "non-definitur-in-jure-quid-sit-conatus",
@@ -14700,7 +16718,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "non-differunt-quae-concordant-re-tametsi-non-in-verbis-iisdem",
@@ -14740,7 +16762,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "non-efficit-affectus-nisi-sequatur-effectus",
@@ -14775,7 +16801,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "non-est-arctius-vinculum-inter-homines-quam-jusjurandum",
@@ -14803,7 +16833,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "non-est-regula-quin-fallat",
@@ -14833,7 +16867,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "non-est-certandum-de-regulis-juris",
@@ -14861,7 +16899,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "non-faciat-malum-ut-inde-veniat-bonum",
@@ -14891,7 +16933,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "non-impedit-clausula-derogatoria-quo-minus-ab-eadem-potestate-res-dissolvantur-a-quibus-constituuntur",
@@ -14921,7 +16967,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "non-in-legendo-sed-in-intelligendo-leges-consistunt",
@@ -14949,7 +16999,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "non-licet-quod-dispendio-licet",
@@ -14977,7 +17031,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "non-nasci-et-natum-mori-pari-sunt",
@@ -15007,7 +17065,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "non-obligat-lex-nisi-promulgata",
@@ -15035,7 +17097,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "non-omne-quod-licet-honestum-est",
@@ -15070,7 +17136,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "non-omne-damnum-inducit-injuriam",
@@ -15098,7 +17168,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "non-omnium-quae-a-majoribus-nostris-constituta-sunt-ratio-reddi-potest",
@@ -15126,7 +17200,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "non-praestat-impedimentum-quod-de-jure-non-sortitur-effectum",
@@ -15156,7 +17234,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "non-quod-dictum-est-sed-quod-factum-est-inspicitur",
@@ -15186,7 +17268,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "non-refert-an-quis-assensum-suum-praefert-verbis-an-rebus-ipsis-et-factis",
@@ -15216,7 +17302,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "non-refert-quil-ex-aequipolenlibus-fiat",
@@ -15246,7 +17336,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "non-refert-quid-notum-sit-judice-si-notum-non-sit-in-forma-judici",
@@ -15276,7 +17370,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "non-refert-verbis-an-factis-fit-revocatio",
@@ -15304,7 +17402,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "non-sunt-longa-ubi-nihil-est-quod-demere-possis",
@@ -15327,7 +17429,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "non-temere-credere-est-nervus-sapientiae",
@@ -15357,7 +17463,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "non-videtur-quisquam-id-capere-quod-ei-necesse-est-alii-restituere",
@@ -15387,7 +17497,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "non-videntur-qui-errant-consentire",
@@ -15427,7 +17541,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Mistakes"
+      ],
+      "famous": false
     },
     {
       "id": "non-videtur-consensum-retnnisse-si-quis-ex-praescripto-minantis-aliquid-immutavit",
@@ -15457,7 +17575,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "novatio-non-praesumitur",
@@ -15485,7 +17607,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "novitas-non-tam-utilitate-prodest-quam-novitate-perturbat",
@@ -15508,7 +17634,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "nulli-enim-res-sua-servit-jure-servitutis",
@@ -15548,7 +17678,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "nullum-exemplum-est-idem-omnibus",
@@ -15576,7 +17710,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "nullus-commodum-capere-potest-de-injuria-sua-propria",
@@ -15604,7 +17742,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Fairness"
+      ],
+      "famous": false
     },
     {
       "id": "nullus-recedat-e-curia-cancellaria-sine-remedio",
@@ -15632,7 +17774,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure",
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "nunquam-fictio-sine-lege",
@@ -15660,7 +17807,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "obedientia-est-legis-essentia",
@@ -15688,7 +17839,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "obtemperandum-est-consuetudini-rationabili-tanquam-legi",
@@ -15716,7 +17871,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "officia-magistratus-non-debent-esse-venalia",
@@ -15744,7 +17903,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "officia-judicialia-non-concedantur-antequam-vacent",
@@ -15772,7 +17935,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "officit-conatus-si-effectus-sequatur",
@@ -15800,7 +17967,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "officium-nemini-debet-esse-damnosum",
@@ -15833,7 +18004,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Power"
+      ],
+      "famous": false
     },
     {
       "id": "omissio-eorum-quae-tacite-insunt-nihil-operatur",
@@ -15861,7 +18036,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "omne-actum-ab-intentione-agentis-est-judicandum",
@@ -15889,7 +18068,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "omne-crimen-ebrietas-et-incendit-et-detegit",
@@ -15917,7 +18100,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "omne-magnum-exemplum-habet-aliquid-ex-iniquio-quod-publica-utilitate-compensatur",
@@ -15947,7 +18134,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "omne-majus-continet-in-se-minus",
@@ -15994,7 +18185,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "omne-testamentum-morte-consummatum-est",
@@ -16036,7 +18231,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "omne-sacramentum-debet-esse-de-certa-scientia",
@@ -16064,7 +18263,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "omnia-delicta-in-aperto-leviora-sunt",
@@ -16092,7 +18295,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "omnia-quae-sunt-uxoris-sunt-ipsius-viri",
@@ -16120,7 +18327,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "omnis-actio-est-loquela",
@@ -16148,7 +18359,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "omnis-conclusio-boni-et-veri-judicii-sequitur-ex-bonis-et-veris-praemissis-et-dictis-juratorem",
@@ -16178,7 +18393,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence",
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "omnis-consensus-tollit-errorem",
@@ -16219,7 +18439,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Mistakes"
+      ],
+      "famous": false
     },
     {
       "id": "omnis-exceptio-est-ipsa-quoque-regula",
@@ -16247,7 +18471,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "omnis-innovatio-plus-novitate-perturbat-quam-utilitate-prodest",
@@ -16275,7 +18503,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "omnis-interpretatio-si-fieri-potest-ita-fienda-est-in-instrumentis-ut-omnes-contrarietates-amoveantur",
@@ -16303,7 +18535,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "omnis-interpretatio-vel-declarat-vel-extendit-vel-restringit",
@@ -16331,7 +18567,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "omnis-regula-suas-patitur-exceptiones",
@@ -16359,7 +18599,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "omnis-privatio-praesupponit-habitum",
@@ -16394,7 +18638,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "omnis-ratihabitio-retro-trahitur-et-mandato-aequiparatur",
@@ -16435,7 +18683,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Power"
+      ],
+      "famous": false
     },
     {
       "id": "oportet-quod-certa-res-deducatur-in-judicium",
@@ -16463,7 +18715,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "optima-est-lex-quae-minimum-relinquit-arbitrio-judicis",
@@ -16486,7 +18742,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "optimam-esse-legem-quae-minimum-relinquit-arbitrio-judicis-id-quod-certitudo-ejus-praestat",
@@ -16514,7 +18774,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "optimus-judex-qui-minimum-sibi",
@@ -16537,7 +18801,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "optimus-interpretandi-modus-est-sic-legis-interpretare-ut-leges-legibus-accordant",
@@ -16585,7 +18853,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "optimus-interpres-rerum-usus",
@@ -16613,7 +18885,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ordine-placitandi-servato-servatur-et-jus",
@@ -16636,7 +18912,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "origo-rei-inspici-debet",
@@ -16664,7 +18944,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "par-in-parem-imperium-non-habet",
@@ -16702,7 +18986,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Power"
+      ],
+      "famous": false
     },
     {
       "id": "paria-copulantur-paribus",
@@ -16730,7 +19018,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "paribus-sententiis-reus-absolvitur",
@@ -16758,7 +19050,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure",
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "parte-quacumque-integranta-sublata-tollitur-totum",
@@ -16789,7 +19086,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "partus-ex-legitimo-thoro-non-certius-noscit-matrem-quam-genitorem-suam",
@@ -16819,7 +19120,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "partus-sequitur-ventrem",
@@ -16852,7 +19157,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "parum-est-latam-esse-sententiam-nisi-mandetur-executioni",
@@ -16882,7 +19191,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "parum-proficit-scire-quid-fieri-debet-si-non-cognoscas-quomodo-sit-facturum",
@@ -16910,7 +19223,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Mistakes"
+      ],
+      "famous": false
     },
     {
       "id": "patria-potestas-in-pietate-debet-non-in-atrocitate-consistere",
@@ -16940,7 +19257,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "pater-is-est-quem-nuptiae-demonstrant",
@@ -16976,7 +19297,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "peccata-contra-naturam-sunt-gravissima",
@@ -17006,7 +19331,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "peccatum-peccato-addit-qui-culpae-quam-facit-patrocinium-defensionis-adjungit",
@@ -17036,7 +19365,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "perfectum-est-cui-nihil-deest-secundum-suae-perfectionis-vel-naturae-modum",
@@ -17064,7 +19397,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "periculosum-est-res-novas-et-inusitatas-inducere",
@@ -17087,7 +19424,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "periculum-rei-venditae-nondum-traditae-est-emptoris",
@@ -17117,7 +19458,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "persona-conjuncta-aequiparatur-interesse-proprio",
@@ -17140,7 +19485,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "perspicua-vera-non-sunt-probanda",
@@ -17168,7 +19517,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "pirata-est-hostis-humani-generis",
@@ -17196,7 +19549,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "pluralis-numerus-est-duobus-contentus",
@@ -17224,7 +19581,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "plures-cohaeredes-sunt-quasi-unum-corpus-propter-unitatem-juris-quod-habent",
@@ -17266,7 +19627,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property",
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "plus-exempla-quam-peccata-nocent",
@@ -17294,7 +19660,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "plus-peccat-auctor-quam-actor",
@@ -17324,7 +19694,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "plus-valet-unus-oculatus-testis-quam-auriti-decem",
@@ -17365,7 +19739,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "poena-ex-delicto-defuncti-haeres-tenere-non-debet",
@@ -17396,7 +19774,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "poena-non-potest-culpa-perennis-erit",
@@ -17424,7 +19806,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "poenae-potius-molliendae-quam-exasperendae-sunt",
@@ -17454,7 +19840,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "posito-uno-oppositorum-negatur-alterum",
@@ -17477,7 +19867,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "possessio-est-quasi-pedis-positio",
@@ -17500,7 +19894,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "posteriora-derogant-prioribus",
@@ -17528,7 +19926,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "potentia-non-est-nisi-ad-bonum",
@@ -17551,7 +19953,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Power"
+      ],
+      "famous": false
     },
     {
       "id": "potentia-inutilis-frustra-est",
@@ -17574,7 +19980,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Power"
+      ],
+      "famous": false
     },
     {
       "id": "potestas-stricte-interpretatur",
@@ -17602,7 +20012,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "potestas-suprema-seipsum-dissolvare-potest-ligare-non-potest",
@@ -17638,7 +20052,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Power"
+      ],
+      "famous": false
     },
     {
       "id": "potior-est-conditio-defendentis",
@@ -17666,7 +20084,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "potior-est-conditio-possidentis",
@@ -17689,7 +20111,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Fairness",
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "praepropera-consilia-raro-sunt-prospera",
@@ -17719,7 +20146,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "praestat-cautela-quam-medela",
@@ -17747,7 +20178,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "praesumptio-violenta-plena-probatio",
@@ -17777,7 +20212,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "praesumptio-violenta-valet-in-lege",
@@ -17805,7 +20244,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "praetextu-liciti-non-debet-admitti-illicitum",
@@ -17833,7 +20276,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "praxis-judicum-est-interpres-legum",
@@ -17856,7 +20303,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "praesentia-corporis-tollit-errorem-nominis-et-veritas-nominis-tollit-errorem-demonstrationis",
@@ -17886,7 +20337,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Mistakes"
+      ],
+      "famous": false
     },
     {
       "id": "pretium-succedit-in-locum-rei",
@@ -17909,7 +20364,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "prima-pars-aequitatis-aequalitas",
@@ -17932,7 +20391,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Fairness",
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "principia-data-sequuntur-concomitantia",
@@ -17960,7 +20424,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "principia-probant-non-probantur",
@@ -17988,7 +20456,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "principiorum-non-est-ratio",
@@ -18016,7 +20488,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "privatum-commodum-publico-cedit",
@@ -18044,7 +20520,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "privatum-incommodum-publico-bono-pensatur",
@@ -18072,7 +20552,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "privilegium-est-beneficium-personale-et-extinguitur-cum-persona",
@@ -18102,7 +20586,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "privilegium-est-quasi-privata-lex",
@@ -18130,7 +20618,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "probandi-necessitas-incumbit-illi-qui-agit",
@@ -18158,7 +20650,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "probationes-debent-esse-evidentes-id-est-perspicuae-et-faciles-intelligi",
@@ -18181,7 +20677,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "probatis-extremis-praesumitur-media",
@@ -18218,7 +20718,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "processus-legis-est-gravis-vexatio-executio-legis-coronat-opus",
@@ -18248,7 +20752,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "prohibetur-ne-quis-faciat-in-suo-quod-nocere-possit-alieno",
@@ -18271,7 +20779,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "propinquior-excludit-propinquum-propinquus-remotum-et-remotus-remotiorem",
@@ -18299,7 +20811,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "proprietas-verborum-est-salus-proprietatum",
@@ -18327,7 +20843,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "proviso-est-providere-praesentia-et-futura-non-praeterita",
@@ -18350,7 +20870,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "proximus-est-cui-nemo-antecedit-supremus-est-quem-nemo-sequitur",
@@ -18380,7 +20904,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "prudenter-agit-qui-praecepto-legis-obtemperat",
@@ -18403,7 +20931,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "pueri-sunt-de-sanguine-parentum-sed-pater-et-mater-non-sunt-de-sanguine-puerorum",
@@ -18431,7 +20963,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "quae-ab-hostibus-capiuntur-statim-capientium-fiunt",
@@ -18459,7 +20995,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "quae-ad-unum-finem-loquuta-sunt-non-debent-ad-alium-detorqueri",
@@ -18489,7 +21029,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quae-cohaerent-personae-a-persona-separari-nequeunt",
@@ -18517,7 +21061,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quae-communi-legi-derogant-stricte-interpretantur",
@@ -18553,7 +21101,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quae-contra-rationem-juris-introducta-sunt-non-debent-trahi-in-consequentiam",
@@ -18581,7 +21133,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quae-dubitationis-causa-tollendae-inseruntur-communem-legem-non-laedunt",
@@ -18609,7 +21165,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quae-in-partes-dividi-nequeunt-solida-a-singulis-praestantur",
@@ -18639,7 +21199,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "quae-inter-alios-acta-sunt-nemini-nocere-debent-sed-prodesse-possunt",
@@ -18667,7 +21231,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "quae-mala-sunt-inchoata-in-principio-vex-bono-peraguntur-exitu",
@@ -18697,7 +21265,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quae-non-valeant-singula-juncta-juvant",
@@ -18744,7 +21316,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quae-prater-consuetudinem-et-morem-majorum-fiunt-neque-placent-necque-recta-videntur",
@@ -18775,7 +21351,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quae-rerum-natura-prohibentur-nulla-lege-confirmata-sunt",
@@ -18805,7 +21385,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quaecunque-intra-rationem-legis-inveniuntur-intra-legem-ipsam-esse-judicantur",
@@ -18835,7 +21419,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quaelibet-concessio-fortissime-contra-donatorem-interpretanda-est",
@@ -18863,7 +21451,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "quaelibet-jurisdictio-cancellos-suos-habet",
@@ -18891,7 +21483,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts",
+        "Power"
+      ],
+      "famous": false
     },
     {
       "id": "quaelibet-poena-corporalis-quam-vis-minima-major-est-qualibet-poena-pecuniaria",
@@ -18932,7 +21529,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "quaeras-de-dubiis-legem-bene-discere-si-vis",
@@ -18962,7 +21563,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quaerere-dat-sapere-quae-sunt-legitima-vere",
@@ -18990,7 +21595,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "qualitas-quae-inesse-debet-facile-praesumitur",
@@ -19018,7 +21627,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "quam-longum-debet-esse-rationabile-tempus-non-definitur-in-lege-sed-pendet-ex-discretione-justiciariorum",
@@ -19048,7 +21661,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "quamvis-aliquid-per-se-non-sit-malum-tamen-si-sit-mali-exempli-non-est-faciendum",
@@ -19078,7 +21695,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quamvis-lex-generaliter-loquitur-restringenda-tamen-est-ut-cessante-ratione-et-ipsa-cessat",
@@ -19108,7 +21729,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quando-abest-provisio-partis-adest-provisio-legis",
@@ -19136,7 +21761,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quando-aliquid-prohibetur-ex-directo-prohibetur-et-per-obliquum",
@@ -19164,7 +21793,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quando-charta-continet-generalem-clausulam-posteaque-descendit-ad-verba-specialia-quae-clausulae-generali-sunt-consentanea-interpretanda-est-charta-secundum-verba-specialia",
@@ -19194,7 +21827,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "quando-de-una-et-eadem-re-duo-onerabiles-existunt-unus-pro-insufficientia-alterius-de-integro-onerabitur",
@@ -19224,7 +21861,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quando-dispositio-referri-potest-ad-duas-res-ita-quod-secundum-relationem-unam-vitiatur-et-secundum-alteram-utilis-sit-tum-facienda-est-relatio-ad-illam-ut-valeat-dispositio",
@@ -19254,7 +21895,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quando-diversi-considerantur-actus-ad-aliquem-statum-perficiendum-plus-respicit-lex-actum-originalem",
@@ -19284,7 +21929,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "quando-duo-juro-concurrunt-in-una-persona-aequum-est-ac-si-essent-in-diversis",
@@ -19315,7 +21964,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quando-lex-aliquid-alicui-concedit-omnia-incidentia-tacite-conceduntur",
@@ -19343,7 +21996,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quando-lex-est-specialis-ratio-autem-generalis-generaliter-lex-est-intelligenda",
@@ -19371,7 +22028,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quando-plus-fit-quam-fieri-debet-videtur-etiam-illud-fieri-quod-faciendum-est",
@@ -19407,7 +22068,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "quando-verba-et-mens-congruunt-non-est-interpretationi-locus",
@@ -19435,7 +22100,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quem-admodum-ad-quaestionem-facti-non-respondent-judices-ita-ad-quaestionem-juris-non-respondent-juratores",
@@ -19483,7 +22152,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence",
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "qui-accusat-integrae-famae-sit-et-non-criminosus",
@@ -19513,7 +22187,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "qui-adimit-medium-dirimit-finem",
@@ -19550,7 +22228,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "qui-aliquid-statuerit-parte-inaudita-altera-aequum-licet-dixerit-haud-aequum-fecerit",
@@ -19580,7 +22262,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts",
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "qui-bene-interrogat-bene-docet",
@@ -19610,7 +22297,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "qui-bene-distinguit-bene-docet",
@@ -19640,7 +22331,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "qui-concedit-aliquid-concedere-videtur-et-id-sine-quo-concessio-est-irrita-sine-quo-res-ipsa-esse-non-potuit",
@@ -19675,7 +22370,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "qui-confirmat-nihil-dat",
@@ -19703,7 +22402,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "qui-contemnit-praeceptum-contemnit-praecipientem",
@@ -19733,7 +22436,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "qui-ex-damnato-coitu-nascuntur-inter-liberos-non-computantur",
@@ -19763,7 +22470,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "qui-evertit-causam-evertit-causatum-futurum",
@@ -19791,7 +22502,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "qui-habet-jurisdictionem-absolvendi-habet-jurisdictionem-ligandi",
@@ -19819,7 +22534,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts",
+        "Power"
+      ],
+      "famous": false
     },
     {
       "id": "qui-haeret-in-litera-haeret-in-cortice",
@@ -19849,7 +22569,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "qui-ignorat-quantum-solvere-debeat-non-potest-improbus-videre",
@@ -19879,7 +22603,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Mistakes"
+      ],
+      "famous": false
     },
     {
       "id": "qui-in-utero-est-pro-jam-nato-habetur-quoties-de-ejus-commodo-quaeritur",
@@ -19915,7 +22643,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "qui-jure-suo-utitur-nemini-facit-injuriam",
@@ -19943,7 +22675,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "qui-male-agit-odit-lucem",
@@ -19973,7 +22709,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "qui-melius-probat-melius-habet",
@@ -20003,7 +22743,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "qui-molitur-insidias-in-patriam-id-facit-quod-insanus-nauta-perforans-navem-in-qua-vehitur",
@@ -20033,7 +22777,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "qui-nascitur-sine-legitimo-matrimonio-matrem-sequitur",
@@ -20056,7 +22804,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "qui-non-habet-in-aere-luat-in-corpore-ne-quis-peccatur-impune",
@@ -20087,7 +22839,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "qui-non-improbat-approbat",
@@ -20115,7 +22871,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "qui-non-libere-veritatem-pronunciat-proditor-est-veritatis",
@@ -20157,7 +22917,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "qui-non-obstat-quod-obstare-potest-facere-videtur",
@@ -20187,7 +22951,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "qui-non-propulsat-injuriam-quando-potest-infert",
@@ -20215,7 +22983,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "qui-obstruit-aditum-destruit-commodum",
@@ -20243,7 +23015,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "qui-omne-dicit-nihil-excludit",
@@ -20273,7 +23049,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "qui-peccat-ebrius-luat-sobrius",
@@ -20303,7 +23083,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "qui-per-alium-facit-per-seipsum-facere-videtur",
@@ -20348,7 +23132,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Power"
+      ],
+      "famous": true
     },
     {
       "id": "qui-per-fraudem-agit-frustra-agit",
@@ -20378,7 +23166,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "qui-potest-et-debet-vetare-jubet",
@@ -20406,7 +23198,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "qui-primum-peccat-ille-facit-rixam",
@@ -20434,7 +23230,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "qui-prior-est-tempore-potior-est-jure",
@@ -20476,7 +23276,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Fairness",
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "qui-providet-sibi-providet-haeredibus",
@@ -20506,7 +23311,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "qui-rationem-in-omnibus-quaerunt-rationem-subvertunt",
@@ -20536,7 +23345,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "qui-semel-actionem-renunciaverit-amplius-repetere-non-potest",
@@ -20566,7 +23379,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "qui-sentit-commodum-sentire-debet-et-onus",
@@ -20608,7 +23425,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "qui-tardius-solvit-minus-solvit",
@@ -20643,7 +23464,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "qui-timent-cavent-et-vitant",
@@ -20673,7 +23498,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "qui-vult-decipi-decipiatur",
@@ -20701,7 +23530,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quicquid-acquiritur-servo-acquiritur-domino",
@@ -20731,7 +23564,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quicquid-plantatur-solo-solo-cedit",
@@ -20759,7 +23596,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "quicquid-in-excessu-actum-est-lege-prohibitur",
@@ -20789,7 +23630,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quicquid-judicis-auctoritati-subjicitur-novitati-non-subjicitur",
@@ -20819,7 +23664,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Power",
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "quod-ad-jus-naturale-attinet-omnes-homines-aequales-sunt",
@@ -20849,7 +23699,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quod-alias-bonum-et-justum-est-si-per-vim-vel-fraudem-petatur-malum-et-injustum-efficitur",
@@ -20877,7 +23731,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "quod-constat-clare-non-debet-verificari",
@@ -20907,7 +23765,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "quod-constat-curiae-opere-testium-non-indiget",
@@ -20935,7 +23797,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence",
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "quod-contra-legem-fit-pro-infecto-habetur",
@@ -20965,7 +23832,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quod-contra-juris-rationem-receptum-est-non-est-producendum-ad-consequentias",
@@ -20995,7 +23866,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quod-demonstrandi-causa-additur-rei-satis-demonstratae-frusta-fit",
@@ -21025,7 +23900,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quod-dubitas-ne-feceris",
@@ -21053,7 +23932,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quod-est-ex-necessitate-nunquam-introducitur-nisi-quando-necessarium",
@@ -21081,7 +23964,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quod-est-inconveniens-aut-contra-rationem-non-permissum-est-in-lege",
@@ -21111,7 +23998,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quod-est-necessarium-est-licitum",
@@ -21139,7 +24030,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quod-factum-est-cum-in-obscuro-sit-ex-affectione-cujusque-capit-interpretationem",
@@ -21167,7 +24062,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quod-fieri-non-debet-factum-valet",
@@ -21202,7 +24101,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quod-inconsulto-fecimus-consultius-revocemus",
@@ -21230,7 +24133,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "quod-in-minori-valet-valebit-in-majori-et-quod-in-majori-non-valet-nec-valebit-in-minori",
@@ -21260,7 +24167,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quod-in-uno-similium-valet-valebit-in-altere",
@@ -21291,7 +24202,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quod-initio-vitiosum-est-non-potest-tractu-temporis-convalescere",
@@ -21321,7 +24236,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Time"
+      ],
+      "famous": false
     },
     {
       "id": "quod-meum-est-sine-me-auferri-non-potest",
@@ -21349,7 +24268,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "quod-necessarie-intelligitur-id-non-deest",
@@ -21379,7 +24302,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quod-non-apparet-non-est-et-non-apparet-judicialiter-ante-judicium",
@@ -21409,7 +24336,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "quod-non-habet-principium-non-habet-finum",
@@ -21439,7 +24370,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quod-non-legitur-non-creditur",
@@ -21467,7 +24402,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quod-nullius-est-id-ratione-naturali-occupanti-conceditur",
@@ -21503,7 +24442,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "quod-nullius-esse-potest-id-ut-alicujus-fieret-nulla-obligatio-valet-efficere",
@@ -21533,7 +24476,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "quod-pendet-non-est-pro-eo-quasi-sit",
@@ -21563,7 +24510,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quod-per-me-non-possum-nec-per-alium",
@@ -21591,7 +24542,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quod-per-recordum-probatum-non-debet-esse-negatum",
@@ -21619,7 +24574,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "quod-populus-postremum-jussit-id-jus-ratum-esto",
@@ -21647,7 +24606,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quod-prius-est-verius-est-et-quod-prius-est-tempore-potius-est-jure",
@@ -21675,7 +24638,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quod-pro-minore-licitum-est-et-pro-majore-licitum-est",
@@ -21705,7 +24672,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quod-quis-ex-culpa-sua-damnum-sentit-non-intelligitur-damnum-sentire",
@@ -21735,7 +24706,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quod-remedio-destituitur-ipsa-re-valet-si-culpa-absit",
@@ -21763,7 +24738,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "quod-sub-certa-forma-concessum-vel-reservatum-est-non-trahitur-ad-valorem-vel-compensationem",
@@ -21793,7 +24772,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quod-vanum-et-inutile-est-lex-non-requirit",
@@ -21821,7 +24804,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quotiens-dubia-interpretatio-libertatis-est-secundum-libertatem-respondendum-erit",
@@ -21851,7 +24838,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quoties-in-verbis-nulla-est-ambiguitas-ibi-nulla-expositio-contra-verba-fienda-est",
@@ -21881,7 +24872,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ratio-est-formalis-causa-consuetudinis",
@@ -21909,7 +24904,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ratio-est-legis-anima-mutata-legis-ratione-mutatur-et-lex",
@@ -21945,7 +24944,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ratio-est-radius-divini-luminis",
@@ -21973,7 +24976,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ratio-et-auctoritas-duo-clarissima-mundi-lumina",
@@ -22003,7 +25010,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Power"
+      ],
+      "famous": false
     },
     {
       "id": "ratio-in-jure-aequitas-integra",
@@ -22026,7 +25037,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Fairness"
+      ],
+      "famous": false
     },
     {
       "id": "ratio-non-clauditur-loco",
@@ -22049,7 +25064,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "re-verbis-scripto-consensu-traditione-junctura-vestes-sumere-pacta-solent",
@@ -22079,7 +25098,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "receditur-a-placitis-juris-potius-quam-injuriae-et-delicta-maneant-impunita",
@@ -22107,7 +25130,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "recurrendum-est-ad-extraordinarium-quando-non-valet-ordinarium",
@@ -22154,7 +25181,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "regula-pro-lege-si-deficit-lex",
@@ -22177,7 +25208,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "rei-turpis-nullum-mandatum-est",
@@ -22205,7 +25240,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Power"
+      ],
+      "famous": false
     },
     {
       "id": "reipublicae-interest-voluntates-defunctorum-effectum-sortiri",
@@ -22240,7 +25279,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "relatio-est-fictio-juris-et-intenta-ad-unum",
@@ -22268,7 +25311,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "relatiorum-cognito-uno-cognoscitur-et-alterum",
@@ -22299,7 +25346,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "remoto-impedimento-emergit-actio",
@@ -22327,7 +25378,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "repellitur-a-sacramento-infamis",
@@ -22355,7 +25410,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "reprobata-pecunia-liberat-solventem",
@@ -22383,7 +25442,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "reputatio-est-vulgaris-opinio-ubi-non-est-veritas",
@@ -22406,7 +25469,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "rerum-ordo-confunditur-si-unicuique-jurisdictio-non-servetur",
@@ -22436,7 +25503,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts",
+        "Power"
+      ],
+      "famous": false
     },
     {
       "id": "rerum-progressus-ostendunt-multa-quae-in-initio-praecaveri-seu-praevideri-non-possunt",
@@ -22464,7 +25536,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "rerum-suarum-quilibet-est-moderator-et-arbiter",
@@ -22499,7 +25575,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "res-generalem-habet-significationem-quia-tam-corporea-quam-incorporea-cujuscunque-sunt-generis-naturae-sive-speciei-comprehendit",
@@ -22529,7 +25609,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "res-inter-alios-acta-alteri-nocere-non-debet",
@@ -22564,7 +25648,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "res-judicata-pro-veritate-accipitur",
@@ -22599,7 +25687,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "res-judicata-facit-ex-albo-nigrum-ex-nigro-album-ex-curvo-rectum-ex-recto-curvum",
@@ -22629,7 +25721,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "res-perit-domino-suo",
@@ -22659,7 +25755,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "resignatio-est-juris-proprii-spontanea-refutatio",
@@ -22687,7 +25787,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "respondeat-superior",
@@ -22727,7 +25831,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": true
     },
     {
       "id": "responsio-unius-non-omnino-auditur",
@@ -22764,7 +25872,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "reus-laesae-majestatis-punitur-ut-pereat-unus-ne-pereant-omnes",
@@ -22794,7 +25906,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "sacramentum-habet-in-se-tres-comites-veritatem-justitiam-et-judicium-veritas-habenda-est-in-jurato-justitia-et-justicium-in-judice",
@@ -22826,7 +25942,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts",
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "sacramentum-si-fatuum-fuerit-licet-falsum-tamen-non-committit-perjurium",
@@ -22854,7 +25975,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "saepe-viatorem-nova-non-vetus-orbita-fallit",
@@ -22884,7 +26009,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "saepenumero-ubi-proprietas-verborem-attenditur-sensus-veritatis-amittitur",
@@ -22914,7 +26043,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "salus-populi-est-suprema-lex",
@@ -22950,7 +26083,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": true
     },
     {
       "id": "salus-ubi-multi-consiliarii",
@@ -22978,7 +26115,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "sapiens-incipit-a-fine-et-quod-primum-est-in-intentione-ultimum-est-in-executione",
@@ -23006,7 +26147,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "sapiens-omnia-agit-cum-consilio",
@@ -23034,7 +26179,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "sapientia-legis-nummario-pretio-non-est-aestemanda",
@@ -23064,7 +26213,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "sapientis-judicis-est-cogitare-tantum-sibi-esse-permissum-quantum-commissum-et-creditum",
@@ -23092,7 +26245,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "satius-est-petere-fontes-quam-sectari-rivulos",
@@ -23127,7 +26284,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "scientia-sciolorum-est-mixta-ignorantia",
@@ -23155,7 +26316,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Mistakes"
+      ],
+      "famous": false
     },
     {
       "id": "scientia-utrimque-per-pares-contrahentes-facit",
@@ -23185,7 +26350,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "scire-proprie-est-rem-ratione-et-per-causam-cognoscere",
@@ -23215,7 +26384,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "scribere-est-agere",
@@ -23238,7 +26411,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "scriptae-obligationes-scriptis-tolluntur-et-nudi-consensus-obligatio-contrario-consensu-dissolvitur",
@@ -23268,7 +26445,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "securius-expediuntur-negotia-commissa-pluribus-et-plus-vident-oculi-quam-oculus",
@@ -23291,7 +26472,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "semper-ita-fiat-relatio-ut-valeat-dispositio",
@@ -23337,7 +26522,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "semper-praesumitur-pro-legitimatione-puerorem-et-filiatio-non-potest-probari",
@@ -23362,7 +26551,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "semper-praesumitur-pro-sententia",
@@ -23390,7 +26583,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "semper-specialia-generalibus-insunt",
@@ -23418,7 +26615,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "sensus-verborum-est-anima-legis",
@@ -23446,7 +26647,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "sensus-verborum-ex-causa-dicendi-accipiendus-est-et-sermones-semper-accipiendi-sunt-secundum-subjectam-materiam",
@@ -23476,7 +26681,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "sententia-facit-jus-et-legis-interpretatio-legis-vim-obtinet",
@@ -23504,7 +26713,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "sententia-interlocutoria-revocari-potest-difinitiva-non-potest",
@@ -23534,7 +26747,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "sententia-non-fertur-de-rebus-non-liquidis",
@@ -23562,7 +26779,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "sequi-debet-potentia-justitiam-non-praecedere",
@@ -23598,7 +26819,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "sermo-index-animi",
@@ -23633,7 +26858,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "si-a-jure-discedas-vagus-eris-et-erunt-omnia-omnibus-incerta",
@@ -23663,7 +26892,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "si-assuetis-mederi-possis-nova-non-sunt-tentanda",
@@ -23693,7 +26926,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "si-judicas-cognosce",
@@ -23716,7 +26953,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "si-meliores-sunt-quos-ducit-amor-plures-sunt-quos-corrigit-timor",
@@ -23744,7 +26985,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "si-quis-custos-fraudem-pupillo-fecerit-a-tutela-removendus-est",
@@ -23772,7 +27017,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "si-quis-praegnantem-uxorem-reliquit-non-videtur-sine-liberis-decessisse",
@@ -23802,7 +27051,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "si-suggestio-non-sit-vera-literae-patentes-vacuae-sunt",
@@ -23830,7 +27083,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "sic-interpretandum-est-ut-verba-accipiantur-cum-effectu",
@@ -23858,7 +27115,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "sic-utere-tuo-ut-alienum-non-laedas",
@@ -23898,7 +27159,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Fairness",
+        "Property"
+      ],
+      "famous": true
     },
     {
       "id": "sicut-natura-nil-facit-per-saltum-ita-nec-lex",
@@ -23939,7 +27205,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "silent-leges-inter-arma",
@@ -23967,7 +27237,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "simplicitas-est-legibus-amica",
@@ -23990,7 +27264,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "sine-possessione-usucapio-procedere-non-potest",
@@ -24021,7 +27299,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "solemnitas-juris-sunt-observandae",
@@ -24046,7 +27328,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "solo-cedit-quod-solo-implantatur",
@@ -24069,7 +27355,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "spes-est-vigilantis-somnium",
@@ -24097,7 +27387,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "spes-impunitatis-continuum-affectum-tribuit-delinquendi",
@@ -24132,7 +27426,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "spoliatus-debet-ante-omnia-restitui",
@@ -24167,7 +27465,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "stabit-praesumptio-donec-probetur-in-contrarium",
@@ -24195,7 +27497,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "statuta-pro-publico-commodo-late-interpretantur",
@@ -24223,7 +27529,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "statutum-affirmativum-non-derogat-communi-legi",
@@ -24251,7 +27561,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "statutum-generaliter-est-intelligendum-quando-verba-statuti-sunt-specialia-ratio-autem-generalis",
@@ -24286,7 +27600,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "statutum-speciale-statuto-speciali-non-derogat",
@@ -24314,7 +27632,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "sublata-causa-tollitur-effectus",
@@ -24337,7 +27659,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "sublata-veneratione-magistratuum-respublica-ruit",
@@ -24365,7 +27691,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "sublato-fundamento-cadit-opus",
@@ -24393,7 +27723,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "sublato-principali-tollitur-adjunctum",
@@ -24423,7 +27757,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "superflua-non-nocent",
@@ -24451,7 +27789,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "surplusagium-non-nocet",
@@ -24479,7 +27821,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "tacita-quaedam-habentur-pro-expressis",
@@ -24507,7 +27853,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "talis-non-est-eadem-nam-nullum-simile-est-idem",
@@ -24543,7 +27893,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "tantum-bona-valent-quantum-vendi-possunt",
@@ -24571,7 +27925,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "terminus-annorum-certus-debet-esse-et-determinatus",
@@ -24599,7 +27957,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Time"
+      ],
+      "famous": false
     },
     {
       "id": "terra-transit-cum-onere",
@@ -24629,7 +27991,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "testamenta-latissimam-interpretationem-habere-debent",
@@ -24657,7 +28023,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "testibus-deponentibus-in-pari-numero-dignioribus-est-credendum",
@@ -24687,7 +28057,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "testis-de-visu-praeponderat-aliis",
@@ -24715,7 +28089,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "testis-nemo-in-sua-causa-esse-potest",
@@ -24755,7 +28133,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "timores-vani-sunt-aestimandi-qui-non-cadunt-in-constantem-virum",
@@ -24808,7 +28190,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "tractent-fabrilia-fabri",
@@ -24831,7 +28217,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "traditio-loqui-facit-chartam",
@@ -24859,7 +28249,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "triatio-ibi-semper-debet-fieri-ubi-juratores-meliorem-possunt-habere-notitiam",
@@ -24894,7 +28288,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "turpis-est-pars-quae-non-convenit-cum-suo-toto",
@@ -24922,7 +28320,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "tuta-est-custodia-quae-sibimet-creditur",
@@ -24950,7 +28352,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "tutius-erratur-ex-parte-mittioro",
@@ -24980,7 +28386,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ubi-aliquid-impeditur-propter-unum-eo-remoto-tollitur-impedimentum",
@@ -25008,7 +28418,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ubi-culpa-est-ibi-poena-subesse-debet",
@@ -25038,7 +28452,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "ubi-damna-dantur-victus-victori-in-expensis-condemnari-debet",
@@ -25066,7 +28484,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ubi-factum-nullum-ibi-sortia-nulla",
@@ -25096,7 +28518,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "ubi-jus-ibi-remedium",
@@ -25124,7 +28550,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": true
     },
     {
       "id": "ubi-jus-incertum-ibi-jus-nullum",
@@ -25152,7 +28582,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ubi-lex-aliquem-cogit-ostendere-causam-necesse-est-quod-causa-sit-justa-et-legitima",
@@ -25180,7 +28614,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ubi-lex-est-specialis-et-ratio-ejus-generalis-generaliter-accipienda-est",
@@ -25210,7 +28648,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ubi-lex-non-distinguit-nec-nos-distinguere-debemus",
@@ -25238,7 +28680,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ubi-major-pars-est-ibi-totum",
@@ -25266,7 +28712,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ubi-non-adest-norma-legis-omnia-quasi-pro-suspectis-habenda-sunt",
@@ -25294,7 +28744,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ubi-non-est-condendi-auctoritas-ibi-non-est-parendi-necessitas",
@@ -25322,7 +28776,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Power"
+      ],
+      "famous": false
     },
     {
       "id": "ubi-non-est-directa-lex-standum-est-arbitrio-judicis-vel-procedendum-ad-similia",
@@ -25350,7 +28808,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "ubi-non-est-principalis-non-potest-esse-accessorius",
@@ -25380,7 +28842,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "ubi-nullum-matrimonium-ibi-nullum-dos",
@@ -25417,7 +28883,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "ubi-periculum-ibi-et-lucrum-collocatur",
@@ -25445,7 +28915,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ubi-quid-generaliter-conceditur-in-est-haec-exceptio-si-non-aliquid-sit-contra-jus-fasque",
@@ -25476,7 +28950,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ubi-quis-delinquit-ibi-punietur",
@@ -25506,7 +28984,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "ubicunque-est-injuria-ibi-damnum-sequitur",
@@ -25529,7 +29011,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ultima-voluntas-testatoris-est-perimplenda-secundum-veram-intentionem-suam",
@@ -25575,7 +29061,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "una-persona-vix-potest-supplere-vices-duorum",
@@ -25605,7 +29095,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "universalia-sunt-notoria-singularibus",
@@ -25635,7 +29129,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "universitas-vel-corporatio-non-dicitur-aliquid-facere-nisi-id-sit-collegialiter-deliberatum-etiamsi-major-pars-id-faciat",
@@ -25658,7 +29156,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Time"
+      ],
+      "famous": false
     },
     {
       "id": "uno-absurdo-dato-infineta-sequuntur",
@@ -25683,7 +29185,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "unumquodque-eodem-modo-quo-colligatum-est-dissolvitur",
@@ -25726,7 +29232,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "unumquodque-est-id-quod-est-principalius-in-ipso",
@@ -25754,7 +29264,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ut-poena-ad-paucos-metus-ad-omnes-perveniat",
@@ -25790,7 +29304,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "ut-res-magis-valeat-quam-pereat",
@@ -25813,7 +29331,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "utile-per-inutile-non-vitiatur",
@@ -25841,7 +29363,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "valeat-quantum-valere-potest",
@@ -25869,7 +29395,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "vendens-eandem-rem-duobus-falsarius-est",
@@ -25897,7 +29427,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "veniae-facilitas-incentivum-est-delinquendi",
@@ -25927,7 +29461,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "verba-aliquid-operari-debent-verba-cum-effectu-sunt-accipienda",
@@ -25950,7 +29488,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "verba-aequivoca-ac-in-dubio-sensu-posita-intelliguntur-dignori-et-potentiori-sensu",
@@ -25981,7 +29523,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "verba-currentis-monetae-tempus-solutionis-designat",
@@ -26011,7 +29557,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "verba-dicta-de-persona-intelligi-debent-de-conditione-personae",
@@ -26053,7 +29603,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "verba-generalia-restringuntur-ad-habilitatem-rei-vel-aptitudinem-personae",
@@ -26084,7 +29638,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "verba-intentioni-non-e-contra-debent-inservire",
@@ -26112,7 +29670,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "verba-ita-sunt-intelligenda-ut-res-magis-valeat-quam-pereat",
@@ -26140,7 +29702,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "verba-posteriora-propter-certitudinem-addita-ad-priora-quae-certitudine-indigent-sunt-referenda",
@@ -26168,7 +29734,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "veredictum-quasi-dictum-veritas-ut-judicium-quasi-juris-dictum",
@@ -26193,7 +29763,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "veritas-demonstrationis-tollit-errorem-nominis",
@@ -26221,7 +29795,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Mistakes"
+      ],
+      "famous": false
     },
     {
       "id": "veritas-nihil-veretur-nisi-abscondi",
@@ -26249,7 +29827,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "vicarius-non-habet-vicaruim",
@@ -26279,7 +29861,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Power"
+      ],
+      "famous": false
     },
     {
       "id": "vir-et-uxor-consentur-in-lege-una-persona",
@@ -26309,7 +29895,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "vis-legibus-est-inimica",
@@ -26337,7 +29927,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "vitium-clerici-nocere-non-debet",
@@ -26365,7 +29959,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Mistakes"
+      ],
+      "famous": false
     },
     {
       "id": "voluit-sed-non-dixit",
@@ -26401,7 +29999,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "voluntas-testatoris-ambulatoria-est-usque-ad-mortem",
@@ -26424,7 +30026,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "voluntas-in-delictis-non-exitus-spectatur",
@@ -26460,7 +30066,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "a-coelo-usque-ad-centrum",
@@ -26488,7 +30098,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "a-digniori-fieri-debet-denominatio-et-resolutio",
@@ -26524,7 +30138,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "a-non-posse-ad-non-esse-sequitur-argumentum-necessarie-negative",
@@ -26547,7 +30165,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "a-piratis-aut-latronibus-capti-liberi-permanent",
@@ -26570,7 +30192,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "a-piratis-et-latronibus-capta-dominium-non-mutant",
@@ -26593,7 +30219,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property",
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "a-rescriptis-valet-argumentum",
@@ -26616,7 +30247,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "a-summo-remedio-ad-inferiorem-actionem-non-habetur-regressus-neque-auxilium",
@@ -26639,7 +30274,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "a-tempore-cujus-contrarii-memoria-non-existet",
@@ -26662,7 +30301,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ab-abusu-ad-usum-non-valet-consequentia",
@@ -26685,7 +30328,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ab-assuetis-non-fit-injuria",
@@ -26708,7 +30355,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "abbreviationum-ille-numerus-et-sensus-accipiendus-est-ut-concessio-non-sit-inanis",
@@ -26731,7 +30382,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "absentem-accipere-debemus-eum-qui-non-est-eo-loci-in-quo-petitur",
@@ -26754,7 +30409,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "accipere-quid-ut-justitiam-facias-non-est-tam-accipere-quam-extorquere",
@@ -26777,7 +30436,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "accusare-nemo-se-debet-nisi-coram-deo",
@@ -26807,7 +30470,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "accusator-post-rationabile-tempus-non-est-audiendus-nisi-se-bene-de-omissione-excusaverit",
@@ -26830,7 +30497,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Time"
+      ],
+      "famous": false
     },
     {
       "id": "acta-exteriora-indicant-interiora-secreta",
@@ -26861,7 +30532,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "acta-in-uno-judicio-non-probant-in-alio-nisi-inter-easdem-personas",
@@ -26884,7 +30559,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "actio-poenalis-in-haeredem-non-datur-nisi-forte-ex-damno-locupletior-haeres-factus-sit",
@@ -26907,7 +30586,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt",
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "actio-quaelibet-it-sua-via",
@@ -26932,7 +30616,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "actori-incumbit-onus-probandi",
@@ -26955,7 +30643,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "actus-curiae-neminem-gravabit",
@@ -26986,7 +30678,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "actus-non-facit-reum-nisi-mens-sit-rea",
@@ -27022,7 +30718,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": true
     },
     {
       "id": "actus-servi-in-iis-quibus-opera-ejus-communiter-adhibita-est-actus-domini-habetur",
@@ -27045,7 +30745,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "actus-judiciarius-coram-non-judice-irritus-habetur-de-ministeriali-autem-a-quocunque-provenit-ratum-esto",
@@ -27068,7 +30772,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "actus-repugnus-non-potest-in-esse-produci",
@@ -27093,7 +30801,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ad-ea-quae-frequentius-accidunt-jura-adaptantur",
@@ -27116,7 +30828,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ad-officium-justiciariorum-spectat-unicuique-coram-eis-placitanti-justitiam-exhibere",
@@ -27139,7 +30855,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "ad-recte-docendum-oportet-primum-inquirere-nomina-quia-rerum-cognitio-a-nominibus-rerum-dependet",
@@ -27162,7 +30882,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ad-tristem-partem-strenua-est-suspicio",
@@ -27185,7 +30909,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ad-vim-majorem-vel-casus-fortuitus-non-tenetur-quis-nisi-sua-culpa-intervenerit",
@@ -27208,7 +30936,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "adjournamentum-est-ad-diem-dicere-seu-diem-dare",
@@ -27231,7 +30963,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "advocatus-est-ad-quem-pertinet-jus-advocationis-alicujus-ecclesiae-ut-ad-ecclesiam-nomine-proprio-non-alieno-possit-praesentare",
@@ -27254,7 +30990,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "aedificatum-solo-solo-cedit",
@@ -27284,7 +31024,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "aedificia-solo-cedunt",
@@ -27307,7 +31051,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "aequior-est-dispositio-legis-quam-hominis",
@@ -27330,7 +31078,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Fairness"
+      ],
+      "famous": false
     },
     {
       "id": "aequitas-est-correctio-legis-generaliter-latae-qua-parte-deficit",
@@ -27353,7 +31105,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Fairness"
+      ],
+      "famous": false
     },
     {
       "id": "aequitas-est-perfecta-quaedam-ratio-quae-jus-scriptum-interpretatur-et-emendat-nulla-scriptura-comprehensa-sed-solum-in-vera-ratione-consistens",
@@ -27376,7 +31132,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights",
+        "Fairness"
+      ],
+      "famous": false
     },
     {
       "id": "aequitas-est-quasi-aequalitas",
@@ -27399,7 +31160,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Fairness"
+      ],
+      "famous": false
     },
     {
       "id": "aequitas-ignorantiae-opitulatur-oscitantiae-non-item",
@@ -27422,7 +31187,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Fairness"
+      ],
+      "famous": false
     },
     {
       "id": "aequitas-non-facit-jus-sed-juri-auxiliatur",
@@ -27445,7 +31214,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Fairness"
+      ],
+      "famous": false
     },
     {
       "id": "aequitas-nunquam-contravenit-leges",
@@ -27468,7 +31241,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Fairness"
+      ],
+      "famous": false
     },
     {
       "id": "aequitas-supervacua-odit",
@@ -27491,7 +31268,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Fairness"
+      ],
+      "famous": false
     },
     {
       "id": "aequitas-uxoribus-liberis-creditoribus-maxime-favet",
@@ -27514,7 +31295,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Fairness",
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "aequitas-est-correctio-quaedam-legi-adhibita-quia-ab-ea-abest-aliquid-propter-generalem-sine-exceptione-comprehensionem",
@@ -27537,7 +31323,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Fairness"
+      ],
+      "famous": false
     },
     {
       "id": "affectio-tua-nomen-imponit-operi-tuo",
@@ -27560,7 +31350,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "affectus-punitur-licet-non-sequatur-effectus",
@@ -27583,7 +31377,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "affinis-mei-affinis-non-est-mihi-affinis",
@@ -27606,7 +31404,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "alienatio-licet-prohibeatur-consensu-tamen-omnium-in-quorum-favorem-prohibita-est-potest-fieri-et-quilibet-potest-renunciare-juri-pro-se-introducto",
@@ -27629,7 +31431,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "alienatio-rei-praefertur-juri-accrescendi",
@@ -27652,7 +31458,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "aliquid-conceditur-ne-injuria-remaneat-impunita-quod-alias-non-concederetur",
@@ -27675,7 +31485,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "aliud-est-distinctio-aliud-separatio",
@@ -27698,7 +31512,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "aliud-est-possidere-aliud-esse-in-possessione",
@@ -27726,7 +31544,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "aliud-est-vendere-aliud-vendenti-consentire",
@@ -27749,7 +31571,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "allegans-contraria-non-est-audiendus",
@@ -27772,7 +31598,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "allegari-non-debuit-quod-probatum-non-relevat",
@@ -27795,7 +31625,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "allegatio-contra-factum-non-est-admittenda",
@@ -27818,7 +31652,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "alterius-circumventio-alii-non-praebet-actionem",
@@ -27841,7 +31679,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "alterum-non-laedere",
@@ -27869,7 +31711,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Fairness"
+      ],
+      "famous": false
     },
     {
       "id": "ambigua-responsio-contra-proferentem-est-accipienda",
@@ -27892,7 +31738,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ambiguis-casibus-semper-praesumitur-pro-rege",
@@ -27915,7 +31765,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ambiguitas-verborum-patens-nulla-verificatione-excluditur",
@@ -27938,7 +31792,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ambiguum-placitum-interpretari-debet-contra-proferentem",
@@ -27961,7 +31819,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure",
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ambulatoria-est-voluntas-defuncti-usque-ad-vitae-supremum-exitum",
@@ -27991,7 +31854,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "animalia-fera-si-facta-sint-mansueta-et-ex-consuetudine-eunt-et-redeunt-volant-et-revolant-ut-cervi-cygni-etc-eo-usque-nostra-sunt-et-ita-intelliguntur-quamdiu-habuerunt-animum-revertendi",
@@ -28014,7 +31881,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "annua-nec-debitum-judex-non-separat-ipsum",
@@ -28037,7 +31908,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "anniculus-trecentesimo-sexagesimoquinto-die-dicitur-incipiente-plane-non-exacto-die-quia-annum-civiliter-non-ad-momenta-temporum-sed-ad-dies-numeramur",
@@ -28060,7 +31935,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Fairness",
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "annus-est-mora-motus-quo-suum-planeta-pervolat-circulum",
@@ -28083,7 +31963,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Time"
+      ],
+      "famous": false
     },
     {
       "id": "annus-inceptus-pro-completo-habetur",
@@ -28111,7 +31995,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Time"
+      ],
+      "famous": false
     },
     {
       "id": "applicatio-est-vita-regulae",
@@ -28134,7 +32022,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "aqua-currit-et-debet-currere-ut-currere-solebat",
@@ -28164,7 +32056,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "arbitramentum-aequum-tribuit-cuique-suum",
@@ -28187,7 +32083,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "arbitrium-est-judicium-boni-viri-secundum-aequum-et-bonum",
@@ -28223,7 +32123,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "arbor-dum-crescit-lignum-dum-crescere-nescit",
@@ -28246,7 +32150,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "argumentum-a-communiter-accidentibus-in-jure-frequens-est",
@@ -28269,7 +32177,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "arma-in-armatos-sumere-jura-sinunt",
@@ -28297,7 +32209,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "auctoritates-philosophorum-medicorum-et-poetarum-sunt-in-causis-allegandae-et-tenendae",
@@ -28320,7 +32236,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "audi-alteram-partem",
@@ -28343,7 +32263,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Fairness"
+      ],
+      "famous": true
     },
     {
       "id": "augusta-legibus-soluta-non-est",
@@ -28366,7 +32290,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "bastardus-nullius-est-filius-aut-filius-populi",
@@ -28389,7 +32317,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "bastardus-non-potest-habere-haeredem-nisi-de-corpore-suo-legitime-procreatum",
@@ -28412,7 +32344,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "benedicta-est-expositio-quando-res-redimitur-a-destructione",
@@ -28435,7 +32371,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "beneficium-non-datum-nisi-propter-officium",
@@ -28458,7 +32398,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "benigne-faciendae-sunt-interpretationes-chartarum-ut-res-magis-valeat-quam-pereat-et-quae-libet-concessio-fortissime-contra-donatorem-interpretanda-est",
@@ -28481,7 +32425,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "benigne-faciendae-sunt-interpretationes-propter-simplicitatem-laicorum-ut-res-magis-valeat-quam-pereat",
@@ -28504,7 +32452,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "benignior-sententia-in-verbis-generalibus-seu-dubiis-est-praeferenda",
@@ -28527,7 +32479,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Fairness",
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "benignius-leges-interpretandae-sunt-quo-voluntas-earum-conservetur",
@@ -28550,7 +32507,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "bigamus-seu-trigamus-etc-est-qui-diversis-temporibus-et-successive-duas-seu-tres-uxores-habuit",
@@ -28573,7 +32534,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "bis-idem-exigi-bona-fides-non-patitur-et-in-satisfactionibus-non-permittitur-amplius-fieri-quam-semel-factum-est",
@@ -28609,7 +32574,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Fairness"
+      ],
+      "famous": false
     },
     {
       "id": "bona-fide-possessor-facit-fructus-consumptos-suos",
@@ -28639,7 +32608,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property",
+        "Fairness"
+      ],
+      "famous": false
     },
     {
       "id": "bona-fides-exigit-ut-quod-convenit-fiat",
@@ -28662,7 +32636,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Fairness"
+      ],
+      "famous": false
     },
     {
       "id": "boni-judicis-est-ampliare-justitiam",
@@ -28685,7 +32663,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "boni-judicis-est-judicium-sine-dilatione-mandare-executioni",
@@ -28708,7 +32690,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "boni-judicis-est-lites-dirimere-ne-lis-ex-lite-oritur-et-interest-reipublicae-ut-sint-fines-litium",
@@ -28731,7 +32717,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "breve-ita-dicitur-quia-rem-de-qua-agitur-et-intentionem-petentis-paucis-verbis-breviter-enarrat",
@@ -28754,7 +32744,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "breve-judiciale-debet-sequi-suum-originale-et-accessorium-suum-principale",
@@ -28777,7 +32771,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "breve-judiciale-non-cadit-pro-defectu-formae",
@@ -28800,7 +32798,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure",
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "cancellarii-angliae-dignitas-est-ut-secundus-a-rege-in-regno-habeatur",
@@ -28823,7 +32826,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Power"
+      ],
+      "famous": false
     },
     {
       "id": "capitulum-est-clericorum-congregatio-sub-uno-decano-in-ecclesia-cathedrali",
@@ -28846,7 +32853,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "carcer-ad-homines-custodiendos-non-ad-puniendos-dari-debet",
@@ -28869,7 +32880,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "carcer-non-supplicii-causa-sed-custodiae-constitutus",
@@ -28892,7 +32907,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "casus-fortuitus-non-est-supponendus",
@@ -28915,7 +32934,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "casus-omissus-pro-omisso-habendus-est",
@@ -28943,7 +32966,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "causa-ecclesie-publicis-aequiparatur-et-summa-est-ratio-quae-pro-religione-facit",
@@ -28966,7 +32993,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "causa-et-origo-est-materia-negotii",
@@ -28989,7 +33020,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "causa-vaga-et-incerta-non-est-causa-rationabilis",
@@ -29012,7 +33047,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "causae-dotis-vitae-libertatis-fisci-sunt-inter-favorabilia-in-lege",
@@ -29042,7 +33081,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family",
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "caveat-actor",
@@ -29065,7 +33109,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "caveat-emptor-qui-ignorare-non-debuit-quod-jus-alienum-emit",
@@ -29106,7 +33154,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Mistakes",
+        "Property"
+      ],
+      "famous": true
     },
     {
       "id": "caveat-venditor",
@@ -29129,7 +33182,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "caveat-viator",
@@ -29152,7 +33209,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "certa-debet-esse-intentio-et-narratio-et-certum-fundamentum-et-certa-res-quae-deducitur-in-judicium",
@@ -29175,7 +33236,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "cessa-regnare-si-non-vis-judicare",
@@ -29198,7 +33263,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "cessante-ratione-legis-cessat-et-ipsa-lex",
@@ -29221,7 +33290,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "cessante-statu-primitivo-cessat-derivativus",
@@ -29244,7 +33317,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "chacea-est-ad-communem-legem",
@@ -29267,7 +33344,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "charta-non-est-nisi-vestimentum-donationis",
@@ -29290,7 +33371,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "chartarum-super-fidem-mortuis-testibus-ad-patriam-de-necessitate-recurrendum-est",
@@ -29313,7 +33398,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "chirographum-non-extans-praesumitur-solutum",
@@ -29336,7 +33425,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "circuitus-est-evitandus-et-boni-judicis-est-lites-dirimere-ne-lis-ex-lite-oriatur",
@@ -29359,7 +33452,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure",
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "citatio-est-de-juri-naturali",
@@ -29382,7 +33480,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure",
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "civitas-et-urbs-in-hoc-differunt-quod-incolae-dicuntur-civitas-urbs-vero-complectitur-aedificia",
@@ -29405,7 +33508,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "clausula-generalis-de-residuo-non-ea-complectitur-quae-non-ejusdem-sint-generis-cum-iis-quae-speciatim-dicta-fuerant",
@@ -29428,7 +33535,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "clausula-generalis-non-refertur-ad-expressa",
@@ -29451,7 +33562,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "clerici-non-ponantur-in-officiis",
@@ -29474,7 +33589,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Power"
+      ],
+      "famous": false
     },
     {
       "id": "clericus-et-agricola-et-mercator-tempore-belli-ut-oret-colat-et-commutet-pace-fruantur",
@@ -29497,7 +33616,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "clericus-non-connumeretur-in-duabus-ecclesiis",
@@ -29520,7 +33643,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "cognomen-majorum-est-ex-sanguine-tractum-hoc-intrinsicum-est-agnomen-extrinsecum-ab-eventu",
@@ -29543,7 +33670,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "collegium-est-societas-plurium-corporum-simul-habitantium",
@@ -29566,7 +33697,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "commenda-est-facultas-recipiendi-et-retinendi-beneficium-contra-jus-positivum-a-suprema-potestate",
@@ -29589,7 +33724,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Power"
+      ],
+      "famous": false
     },
     {
       "id": "commodum-ex-injuria-sua-nemo-habere-debet",
@@ -29619,7 +33758,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Fairness"
+      ],
+      "famous": false
     },
     {
       "id": "compendia-sunt-dispendia",
@@ -29642,7 +33785,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "compromissarii-sunt-judices",
@@ -29665,7 +33812,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "compromissum-ad-similitudinem-judiciorum-redigitur",
@@ -29688,7 +33839,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "concordia-parvae-res-crescunt-et-opulentia-lites",
@@ -29711,7 +33866,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "conditio-beneficialis-quae-statum-construit-benigne-secundum-verborum-intentionem-est-interpretanda-odiosa-autem-quae-statum-destruit-stricte-secundum-verborum-proprietatem-accipienda",
@@ -29734,7 +33893,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property",
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "conditio-dicitur-cum-quid-in-casum-incertum-qui-potest-tendere-ad-esse-aut-non-esse-confertur",
@@ -29757,7 +33921,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "conditio-illicita-habetur-pro-non-adjecta",
@@ -29780,7 +33948,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "conditio-praecedens-adimpleri-debet-prius-quam-sequatur-effectus",
@@ -29803,7 +33975,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "conditiones-quaelibet-odiose-maxime-autem-contra-matrimonium-et-commercium",
@@ -29826,7 +34002,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "confirmare-est-id-firmum-facere-quod-prius-infirmum-fuit",
@@ -29849,7 +34029,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "confirmat-usum-qui-tollit-abusum",
@@ -29872,7 +34056,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "confirmatio-omnes-supplet-defectus-licet-id-quod-actum-est-ab-initio-non-valuit",
@@ -29895,7 +34083,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "consanguineus-est-quasi-eodem-sanguine-natus",
@@ -29918,7 +34110,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "conscientia-dicitur-a-con-et-scio-quasi-scire-cum-deo",
@@ -29941,7 +34137,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Fairness"
+      ],
+      "famous": false
     },
     {
       "id": "consecratio-est-periodus-electionis-electio-est-praeambula-consecrationis",
@@ -29964,7 +34164,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "consensus-est-voluntas-plurium-ad-quos-res-pertinet-simul-juncta",
@@ -29994,7 +34198,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "consensus-non-concubitus-facit-nuptias-vel-matrimonium-et-consentire-non-possunt-ante-annos-nubiles",
@@ -30044,7 +34252,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "consentire-matrimonio-non-possunt-infra-ante-annos-nubiles",
@@ -30067,7 +34279,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "consilia-multorum-quaeruntur-in-magnis",
@@ -30090,7 +34306,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "consortio-malorum-me-quoque-malum-facit",
@@ -30113,7 +34333,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "constitutum-esse-eam-domum-unicuique-nostrum-debere-existimari-ubi-quisque-sedes-et-tabulas-haberet-suarumque-rerum-constitutionem-fecisset",
@@ -30136,7 +34360,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "consuetudo-contra-rationem-introducta-potius-usurpatio-quam-consuetudo-appellari-debet",
@@ -30166,7 +34394,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "consuetudo-debet-esse-certa-nam-incerta-pro-nulla-habetur",
@@ -30196,7 +34428,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "consuetudo-et-communis-assuetudo-vincit-legem-non-scriptam-si-sit-specialis-et-interpretatur-legem-scriptam-si-lex-sit-generalis",
@@ -30219,7 +34455,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "consuetudo-ex-certa-causa-rationabili-usitata-privat-communem-legem",
@@ -30242,7 +34482,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "consuetudo-licet-sit-magnae-auctoritatis-nunquam-tamen-praejudicat-manifestae-veritati",
@@ -30265,7 +34509,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Power",
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "consuetudo-manerii-et-loci-observanda-est",
@@ -30300,7 +34549,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "consuetudo-neque-injuria-oriri-neque-tolli-potest",
@@ -30323,7 +34576,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "consuetudo-non-trahitur-in-consequentiam",
@@ -30346,7 +34603,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "consuetudo-regni-angliae-est-lex-angliae",
@@ -30369,7 +34630,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "consuetudo-tollit-communem-legem",
@@ -30392,7 +34657,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "consuetudo-volentes-ducit-lex-nolentes-trahit",
@@ -30422,7 +34691,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "contra-legem-facit-qui-id-facit-quod-lex-prohibet-in-fraudem-vero-qui-salvis-verbis-legis-sententiam-ejus-circumvenit",
@@ -30445,7 +34718,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt",
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "contra-non-valentem-agere-nulla-currit-praescriptio",
@@ -30476,7 +34754,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Time"
+      ],
+      "famous": false
     },
     {
       "id": "contractus-est-quasi-actus-contra-actum",
@@ -30499,7 +34781,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "contrariorum-contraria-est-ratio",
@@ -30522,7 +34808,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "conventio-privatorum-non-potest-publico-juri-derogare",
@@ -30568,7 +34858,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts",
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "convicia-si-irascaris-tua-divulgas-spreta-exolescunt",
@@ -30591,7 +34886,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "corruptio-optimi-est-pessima",
@@ -30614,7 +34913,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "creditorum-appellatione-non-hi-tantum-accipiuntur-qui-pecuniam-crediderunt-sed-omnes-quibus-ex-qualibet-causa-debetur",
@@ -30637,7 +34940,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "crescente-malitia-crescere-debet-et-poena",
@@ -30660,7 +34967,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "crimen-falsi-dicitur-cum-quis-illicitus-cui-non-fuerit-ad-haec-data-auctoritas-de-sigillo-regis-rapto-vel-invento-brevia-cartasve-consignaverit",
@@ -30683,7 +34994,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "crimen-laesae-majestatis-omnia-alia-crimina-excedit-quoad-poenam",
@@ -30706,7 +35021,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "crimen-omnia-ex-se-nata-vitiat",
@@ -30729,7 +35048,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "crimen-trahit-personam",
@@ -30752,7 +35075,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "crimina-morte-extinguuntur",
@@ -30780,7 +35107,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "cui-jurisdictio-data-est-ea-quoque-concessa-esse-videntur-sine-quibus-jurisdictio-explicari-non-potest",
@@ -30803,7 +35134,13 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property",
+        "Courts",
+        "Power"
+      ],
+      "famous": false
     },
     {
       "id": "cui-jus-est-donandi-eidem-et-vendendi-et-concedendi-jus-est",
@@ -30826,7 +35163,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "cuilibet-in-arte-sua-perito-est-credendum",
@@ -30863,7 +35204,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "cuilibet-licet-juri-pro-se-introducto-renunciare",
@@ -30886,7 +35231,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "cui-licet-quod-majus-non-debet-quod-minus-est-non-licere",
@@ -30922,7 +35271,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Power"
+      ],
+      "famous": false
     },
     {
       "id": "cujus-est-instituere-ejus-est-abrogare",
@@ -30945,7 +35298,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "cujus-est-solum-ejus-est-usque-ad-coelum-et-ad-inferos",
@@ -30987,7 +35344,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": true
     },
     {
       "id": "cujus-juris-i-e-jurisdictionis-est-principale-ejusdem-juris-erit-accessorium",
@@ -31010,7 +35371,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "cujusque-rei-potissima-pars-est-principium",
@@ -31051,7 +35416,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "culpa-caret-qui-scit-sed-prohibere-non-potest",
@@ -31074,7 +35443,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "culpa-lata-dolo-aequiparatur",
@@ -31116,7 +35489,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "culpa-tenet-teneat-suos-auctores",
@@ -31151,7 +35528,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "culpae-poena-par-esto-poena-ad-mensuram-delicti-statuenda-est",
@@ -31182,7 +35563,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "cum-actio-fuerit-mere-criminalis-institui-poterit-ab-initio-criminaliter-vel-civiliter",
@@ -31205,7 +35590,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "cum-aliquis-renunciaverit-societati-solvitur-societas",
@@ -31228,7 +35617,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "cum-in-corpore-dissentitur-apparet-nullam-esse-acceptionem",
@@ -31251,7 +35644,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "cum-par-delictum-est-duorum-semper-oneratur-petitor-et-melior-habetur-possessoris-causa",
@@ -31274,7 +35671,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "curatus-non-habet-titulum",
@@ -31297,7 +35698,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "curia-cancellariae-officina-justitiae",
@@ -31320,7 +35725,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "curia-parliamenti-suis-propriis-legibus-subsistit",
@@ -31343,7 +35752,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "custos-statum-haeredis-in-custodia-existentis-meliorem-non-deteriorem-facere-potest",
@@ -31366,7 +35779,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property",
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "da-tua-dum-tua-sunt-post-mortem-tunc-tua-non-sunt",
@@ -31389,7 +35807,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "damnum-sine-injuria-esse-potest",
@@ -31417,7 +35839,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "dans-et-retinens-nihil-dat",
@@ -31453,7 +35879,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "de-fide-et-officio-judicis-non-recipitur-quaestio-sed-de-scientia-sive-sit-error-juris-sive-facti",
@@ -31483,7 +35913,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Mistakes",
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "de-gratia-speciali-certa-scientia-et-mero-motu-talis-clausula-non-valet-in-his-in-quibus-praesumitur-principem-esse-ignorantem",
@@ -31506,7 +35941,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence",
+        "Mistakes"
+      ],
+      "famous": false
     },
     {
       "id": "de-grossis-arboribus-decimae-non-dabuntur-sed-de-sylvis-caeduae-decimae-dabuntur",
@@ -31529,7 +35969,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "de-jure-decimarum-originem-ducens-de-jure-patronatus-tunc-cognitio-spectat-at-legem-civilem-i-e-communem",
@@ -31552,7 +35996,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "de-majori-et-minori-non-variant-jura",
@@ -31575,7 +36023,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "de-molendino-de-novo-erecto-non-jacet-prohibitio",
@@ -31598,7 +36050,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "de-nomine-proprio-non-est-curandum-cum-in-substantia-non-erratur-quia-nomina-mutabilia-sunt-res-autem-immobiles",
@@ -31621,7 +36077,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "de-nullo-quod-est-sua-natura-indivisibile-et-divisionem-non-patitur-nullam-partem-habebit-vidua-sed-satisfaciat-ei-ad-valentiam",
@@ -31644,7 +36104,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "de-nullo-tenemento-quod-tenetur-ad-terminum-fit-homagii-fit-tamen-inde-fidelitatis-sacramentum",
@@ -31674,7 +36138,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence",
+        "Time"
+      ],
+      "famous": false
     },
     {
       "id": "de-similibus-idem-est-judicandum",
@@ -31704,7 +36173,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "debet-sua-cuique-domus-esse-perfugium-tutissimum",
@@ -31727,7 +36200,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "debitorum-pactionibus-creditorum-petitio-nec-tolli-nec-minui-potest",
@@ -31750,7 +36227,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts",
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "debitum-et-contractus-sunt-nullius-loci",
@@ -31773,7 +36255,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "deceptis-non-decipientibus-jura-subveniunt",
@@ -31801,7 +36287,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "decet-tamen-principem-servare-leges-quibus-ipse-servatus-est",
@@ -31824,7 +36314,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "decimae-debentur-parocho",
@@ -31852,7 +36346,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "decimae-de-decimatis-solvi-non-debent",
@@ -31875,7 +36373,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "decimae-de-jure-divino-et-canonica-institutione-pertinent-ad-personam",
@@ -31898,7 +36400,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "decimae-non-debent-solvi-ubi-non-est-annua-renovatio-et-ex-annuatis-renovantibus-simul-semel",
@@ -31928,7 +36434,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "decipi-quam-fallere-est-tutius",
@@ -31951,7 +36461,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "decreta-conciliorum-non-ligant-reges-nostros",
@@ -31974,7 +36488,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Power"
+      ],
+      "famous": false
     },
     {
       "id": "deficiente-uno-sanguine-non-potest-esse-haeres",
@@ -31997,7 +36515,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "deliberandum-est-diu-quod-statuendum-est-semel",
@@ -32020,7 +36542,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "delicatus-debitor-est-odiosus-in-lege",
@@ -32043,7 +36569,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "delinquens-per-iram-provocatus-puniri-debet-mitius",
@@ -32066,7 +36596,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "designatio-justiciariorum-est-a-rege-jurisdictio-vero-ordinaria-a-lege",
@@ -32089,7 +36623,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "difficile-est-ut-unus-homo-vicem-duorum-sustineat",
@@ -32112,7 +36650,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "discontinuare-nihil-aliud-significat-quam-intermittere-desuescere-interrumpere",
@@ -32135,7 +36677,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "discretio-est-discernere-per-legem-quid-sit-justum",
@@ -32158,7 +36704,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "dispensatio-est-mali-prohibiti-provida-relaxatio-utilitate-seu-necessitate-pensata-et-est-de-jure-domino-regi-concessa-propter-impossibilitatem-praevidendi-de-omnibus-particularibus",
@@ -32181,7 +36731,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "disseisinam-satis-facit-qui-uti-non-permittit-possessorem-vel-minus-commode-licet-omnino-non-expellat",
@@ -32204,7 +36758,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "dissimulatione-tollitur-injuria",
@@ -32232,7 +36790,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "distinguenda-sunt-tempora",
@@ -32255,7 +36817,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "distinguenda-sunt-tempora-aliud-est-facere-aliud-perficere",
@@ -32278,7 +36844,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "distinguenda-sunt-tempora-distingue-tempora-et-concordabis-leges",
@@ -32301,7 +36871,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "divide-et-impera-cum-radix-et-vertex-imperii-in-obedientium-consensu-rata-sunt",
@@ -32324,7 +36898,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts",
+        "Power"
+      ],
+      "famous": false
     },
     {
       "id": "divisibilis-est-semper-divisibilis",
@@ -32347,7 +36926,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "divortium-dicitur-a-divertendo-quia-vir-divertitur-ab-uxore",
@@ -32370,7 +36953,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "dolo-facit-qui-petit-quod-redditurus-est",
@@ -32393,7 +36980,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "dolo-malo-pactum-se-non-servaturum",
@@ -32416,7 +37007,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "dolosus-versatur-in-generalibus",
@@ -32452,7 +37047,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "dolum-ex-indiciis-perspicuis-probari-convenit",
@@ -32475,7 +37074,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "dolus-est-machinatio-cum-aliud-dissimulat-aliud-agit",
@@ -32498,7 +37101,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "dolus-et-fraus-nemini-patrocinentur-patrocinari-debent",
@@ -32534,7 +37141,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "dolus-latet-in-generalibus",
@@ -32557,7 +37168,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "dominium-non-potest-esse-in-pendenti",
@@ -32587,7 +37202,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "dominus-capitalis-loco-haeredis-habetur-quoties-per-defectum-vel-delictum-extinguitur-sanguis-sui-tenentis",
@@ -32610,7 +37229,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "dominus-non-maritabit-pupillum-nisi-semel",
@@ -32633,7 +37256,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "dominus-rex-nullum-habere-potest-parem-multo-minus-superiorem",
@@ -32656,7 +37283,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "domus-tutissimum-cuique-refugium-atque-receptaculum-sit",
@@ -32686,7 +37317,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "dona-clandestina-sunt-semper-suspiciosa",
@@ -32709,7 +37344,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "donari-videtur-quod-nullo-jure-cogente-conceditur",
@@ -32732,7 +37371,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "donatio-principis-intelligitur-sine-praejudicio-tertii",
@@ -32755,7 +37398,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "dos-rationabilis-vel-legitima-est-cujuslibet-mulieris-de-quocunque-tenemento-tertia-pars-omnium-terrarum-et-tenementorum-quae-vir-suus-tenuit-in-dominio-suo-ut-de-feodo-etc",
@@ -32778,7 +37425,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "doti-lex-favet-praemium-pudoris-est-ideo-parcatur",
@@ -32813,7 +37464,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "duo-sunt-instrumenta-ad-omnes-res-aut-confirmandas-aut-impugnandas-ratio-et-auctoritas",
@@ -32836,7 +37491,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Power"
+      ],
+      "famous": false
     },
     {
       "id": "duorum-in-solidum-dominium-vel-possessio-esse-non-potest",
@@ -32878,7 +37537,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "ea-est-accipienda-interpretatio-quae-vitio-caret",
@@ -32908,7 +37571,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "ea-quae-commendandi-causa-in-venditionibus-dicuntur-si-palam-appareant-venditorem-non-obligant",
@@ -32931,7 +37598,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "ea-quae-dari-impossibilia-sunt-vel-quae-in-rerum-natura-non-sunt-pro-non-adjectis-habentur",
@@ -32954,7 +37625,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "ea-quae-in-curia-nostra-rite-acta-sunt-debitae-executioni-demandari-debent",
@@ -32977,7 +37652,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "ea-quae-raro-accidunt-non-temere-in-agendis-negotiis-computantur",
@@ -33000,7 +37679,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "eadem-causa-diversis-rationibus-coram-judicibus-ecclesiasticis-et-secularibus-ventilatur",
@@ -33023,7 +37706,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "eadem-mens-praesumitur-regis-quae-est-juris-et-quae-esse-debet-praesertim-in-dubiis",
@@ -33046,7 +37733,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ecce-modo-mirum-quod-femina-fert-breve-regis-non-nominando-virum-conjunctum-robore-legis",
@@ -33069,7 +37760,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family",
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "ecclesia-ecclesiae-decimas-solvere-non-debet",
@@ -33092,7 +37788,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "ecclesia-est-domus-mansionalis-omnipotentis-dei",
@@ -33115,7 +37815,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ecclesia-est-infra-aetatem-et-in-custodia-domini-regis-qui-tenetur-jura-et-haereditates-ejusdem-manu-tenere-et-defendere",
@@ -33138,7 +37842,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ecclesia-fungitur-vice-minoris-meliorem-conditionem-suam-facere-potest-deteriorem-nequaquam",
@@ -33161,7 +37869,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ecclesia-non-moritur",
@@ -33184,7 +37896,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ecclesia-magis-favendum-est-quam-personae",
@@ -33207,7 +37923,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "effectus-sequitur-causam",
@@ -33230,7 +37950,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ei-incumbit-probatio-qui-dicit-non-qui-negat-cum-per-rerum-naturam-factum-negantis-probatio-nulla-sit",
@@ -33260,7 +37984,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "eisdem-modis-dissolvitur-obligatio-quae-nascitur-ex-contractu-vel-quasi-quibus-contrahitur",
@@ -33283,7 +38011,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "ejus-est-interpretari-cujus-est-condere",
@@ -33306,7 +38038,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ejus-est-nolle-qui-potest-velle",
@@ -33329,7 +38065,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ejus-nulla-culpa-est-cui-parere-necesse-sit",
@@ -33352,7 +38092,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "electio-est-interna-libera-et-spontanea-separatio-unius-rei-ab-alia-sine-compulsione-consistens-in-animo-et-voluntate",
@@ -33375,7 +38119,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "emptor-emit-quam-minimo-potest-venditor-vendit-quam-maximo-potest",
@@ -33398,7 +38146,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "enitia-pars-semper-praeferenda-est-propter-privilegium-aetatis",
@@ -33421,7 +38173,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "enumeratio-unius-est-exclusio-alterius",
@@ -33449,7 +38205,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "eodem-ligamine-quo-ligatum-est-dissolvitur",
@@ -33472,7 +38232,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "episcopus-alterius-mandato-quam-regis-non-tenetur-obtemperare",
@@ -33495,7 +38259,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Power"
+      ],
+      "famous": false
     },
     {
       "id": "episcopus-teneat-placitum-in-curia-christianitatis-de-iis-quae-mere-sunt-spiritualia",
@@ -33518,7 +38286,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure",
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "errores-scribientis-nocere-non-debent",
@@ -33541,7 +38314,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Mistakes"
+      ],
+      "famous": false
     },
     {
       "id": "erubescit-lex-filios-castigare-parentes",
@@ -33564,7 +38341,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "escheata-derivatur-a-verbo-gallico-eschoir-quod-est-accidere-quia-accidit-domino-ex-eventu-et-ex-inperato",
@@ -33587,7 +38368,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "escheata-vulgo-dicuntur-quae-decidentibus-iis-quae-de-rege-tenent-cum-non-existit-ratione-sanguinis-haeres-ad-fiscum-relabuntur",
@@ -33610,7 +38395,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "est-aliquid-quod-non-oportet-etiam-si-licet-quicquid-vero-non-licet-certe-non-oportet",
@@ -33633,7 +38422,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "est-autem-jus-publicum-et-privatum-quod-ex-naturalibus-praeceptis-aut-gentium-aut-civilibus-est-collectum-et-quod-in-jure-scripto-jus-appellatur-id-in-lege-angliae-rectum-esse-dicitur",
@@ -33663,7 +38456,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "est-ipsorum-legislatorum-tanquam-viva-vox",
@@ -33686,7 +38483,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "est-quiddam-perfectius-in-rebus-licitis",
@@ -33709,7 +38510,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "estoveria-sunt-ardendi-arandi-construendi-et-claudendi",
@@ -33732,7 +38537,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "eum-qui-nocentem-infamat-non-est-aequum-et-bonum-ob-eam-rem-condemnari-delicta-enim-nocentium-nota-esse-oportet-et-expedit",
@@ -33755,7 +38564,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "eventus-est-qui-ex-causa-sequitur-et-dicitur-eventus-quia-ex-causis-evenit",
@@ -33778,7 +38591,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "eventus-varios-res-nova-semper-habet",
@@ -33801,7 +38618,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ex-delicto-non-ex-supplicio-emergit-infamia",
@@ -33824,7 +38645,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "ex-donationibus-autem-feoda-militaria-vel-magnum-serjeantium-non-continentibus-oritur-nobis-quoddam-nomen-generale-quod-est-socagium",
@@ -33847,7 +38672,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "ex-frequenti-delicto-augetur-poena",
@@ -33870,7 +38699,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "ex-malis-moribus-bonae-leges-natae-sunt",
@@ -33893,7 +38726,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ex-nihilo-nihil-fit",
@@ -33916,7 +38753,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ex-nudo-pacto-non-oritur-nascitur-actio",
@@ -33946,7 +38787,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "ex-pacto-illicito-non-oritur-actio",
@@ -33969,7 +38814,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "ex-paucis-dictis-intendere-plurima-possis",
@@ -33992,7 +38841,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ex-paucis-plurima-concipit-ingenium",
@@ -34015,7 +38868,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ex-praecedentibus-et-consequentibus-optima-fit-interpretatio",
@@ -34050,7 +38907,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "ex-turpi-contractu-actio-non-oritur",
@@ -34086,7 +38947,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "exceptio-quae-firmat-legem-exponit-legem",
@@ -34109,7 +38974,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "excessivum-in-jure-reprobatur-excessus-in-re-qualibet-jure-reprobatur-communi",
@@ -34132,7 +39001,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "excommunicato-interdicitur-omnis-actus-legitimus-ita-quod-agere-non-potest-nec-aliquem-convenire-licet-ipse-ab-aliis-possit-conveniri",
@@ -34155,7 +39028,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "excusatur-quis-quod-clameum-non-opposuerit-ut-si-toto-tempore-litigii-fuit-ultra-mare-quacunque-occasione",
@@ -34178,7 +39055,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Time"
+      ],
+      "famous": false
     },
     {
       "id": "executio-est-executio-juris-secundum-judicium",
@@ -34201,7 +39082,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "exilium-est-patriae-privatio-natalis-soli-mutatio-legum-nativarum-amissio",
@@ -34224,7 +39109,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "expedit-reipublicae-ne-sua-re-quis-male-utatur",
@@ -34254,7 +39143,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "experientia-per-varios-actus-legem-facit-magistra-rerum-experientia",
@@ -34291,7 +39184,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "expositio-quae-ex-visceribus-causae-nascitur-est-aptissima-et-fortissima-in-lege",
@@ -34314,7 +39211,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "expressa-non-prosunt-quae-non-expressa-proderunt",
@@ -34337,7 +39238,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "expressio-unius-personae-est-exclusio-alterius",
@@ -34377,7 +39282,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": true
     },
     {
       "id": "expressum-servitium-regat-vel-declaret-tacitum",
@@ -34400,7 +39309,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "externus-non-habet-terras",
@@ -34423,7 +39336,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "extincto-subjecto-tollitur-adjunctum",
@@ -34446,7 +39363,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "extortio-est-crimen-quando-quis-colore-officii-extorquet-quod-non-est-debitum-vel-supra-debitum-vel-ante-tempus-quod-est-debitum",
@@ -34469,7 +39390,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "extra-territorium-jus-dicenti-impune-non-paretur",
@@ -34499,7 +39424,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Power",
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "extraneus-est-subditus-qui-extra-terram-i-e-potestatem-regis-natus-est",
@@ -34522,7 +39452,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Power"
+      ],
+      "famous": false
     },
     {
       "id": "facinus-quos-inquinat-aequat",
@@ -34545,7 +39479,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "facta-tenent-multa-quae-fieri-prohibentur",
@@ -34568,7 +39506,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "factum-cuique-suum-non-adversario-nocere-debet",
@@ -34591,7 +39533,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "factum-infectum-fieri-nequit",
@@ -34614,7 +39560,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "factum-negantis-nulla-probatio-sit",
@@ -34656,7 +39606,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "falsa-demonstratio-non-nocet-cum-de-corpore-persona-constat",
@@ -34691,7 +39645,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Mistakes"
+      ],
+      "famous": false
     },
     {
       "id": "falsa-demonstratione-legatum-non-perimi",
@@ -34714,7 +39672,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Mistakes"
+      ],
+      "famous": false
     },
     {
       "id": "fama-fides-et-oculus-non-patiuntur-ludum",
@@ -34737,7 +39699,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "fama-quae-suspicionem-inducit-oriri-debet-apud-bonos-et-graves-non-quidem-malevolos-et-maledicos-sed-providas-et-fide-dignas-personas-non-semel-sed-saepius-quia-clamor-minuit-et-defamatio-manifestat",
@@ -34760,7 +39726,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "fatetur-facinus-qui-judicium-fugit",
@@ -34788,7 +39758,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence",
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "fatuus-apud-jurisconsultos-nostros-accipitur-pro-non-compos-mentis-et-fatuus-dicitur-qui-omnino-desipit",
@@ -34811,7 +39786,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "fatuus-praesumitur-qui-in-proprio-nomine-errat",
@@ -34834,7 +39813,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence",
+        "Mistakes"
+      ],
+      "famous": false
     },
     {
       "id": "favorabiliores-rei-potius-quam-actores-habentur",
@@ -34857,7 +39841,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "favorabiliores-sunt-executiones-aliis-processibus-quibuscunque",
@@ -34880,7 +39868,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "favores-ampliandi-sunt-odia-restringenda",
@@ -34903,7 +39895,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "felonia-ex-vi-termini-significat-quodlibet-capitale-crimen-felleo-animo-perpetratum",
@@ -34926,7 +39922,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "felonia-implicatur-in-qualibet-proditione",
@@ -34956,7 +39956,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "feodum-est-quod-quis-tenet-ex-quacunque-causa-sive-sit-tenementum-sive-redditus",
@@ -34979,7 +39983,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "feodum-simplex-quia-feodum-idem-est-quod-haereditas-et-simplex-idem-est-quod-legitimum-vel-purum-et-sic-feodum-simplex-idem-est-quod-haereditas-legitima-vel-haereditas-pura",
@@ -35002,7 +40010,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "feodum-talliatum-i-e-haereditas-in-quamdam-certitudinem-limitata",
@@ -35025,7 +40037,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "fictio-cedit-veritati-fictio-juris-non-est-ubi-veritas",
@@ -35055,7 +40071,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "fictio-legis-inique-operatur-alicui-damnum-vel-injuriam",
@@ -35085,7 +40105,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "fides-est-obligatio-conscientiae-alicujus-ad-intentionem-alterius",
@@ -35108,7 +40132,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Fairness"
+      ],
+      "famous": false
     },
     {
       "id": "fides-servanda-est-simplicitas-juris-gentium-praevaleat",
@@ -35138,7 +40166,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "filiatio-non-potest-probari",
@@ -35161,7 +40193,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "filius-est-nomen-naturae-sed-haeres-nomen-juris",
@@ -35198,7 +40234,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "filius-in-utero-matris-est-pars-viscerum-matris",
@@ -35221,7 +40261,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "finis-est-amicabilis-compositio-et-finalis-concordia-ex-consensu-et-concordia-domini-regis-vel-justiciarum",
@@ -35244,7 +40288,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "foeminae-non-sunt-capaces-de-publicis-officiis",
@@ -35267,7 +40315,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "forma-dat-esse",
@@ -35290,7 +40342,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "fortunam-faciunt-judicem",
@@ -35313,7 +40369,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "fractionem-diei-non-recipit-lex",
@@ -35336,7 +40396,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "frater-fratri-uterino-non-succedit-in-haereditate-paterna",
@@ -35359,7 +40423,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "frequentia-actus-multum-operatur",
@@ -35382,7 +40450,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "fructus-augent-haereditatem",
@@ -35405,7 +40477,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "frumenta-quae-sata-sunt-solo-cedere-intelliguntur",
@@ -35428,7 +40504,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "frustra-agit-qui-judicium-prosequi-nequit-cum-effectu",
@@ -35451,7 +40531,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "frustra-vana-est-potentia-quae-nunquam-venit-in-actum",
@@ -35492,7 +40576,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Power"
+      ],
+      "famous": false
     },
     {
       "id": "frustra-expectatur-eventus-cujus-effectus-nullus-sequitur",
@@ -35515,7 +40603,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "frustra-feruntur-leges-nisi-subditis-et-obedientibus",
@@ -35545,7 +40637,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "frustra-fit-per-plura-quod-fieri-potest-per-pauciora",
@@ -35568,7 +40664,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "frustra-legis-auxilium-invocat-quaerit-qui-in-legem-committit",
@@ -35598,7 +40698,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "furiosi-nulla-voluntas-est",
@@ -35621,7 +40725,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "furiosus-nullum-negotium-contrahere-potest",
@@ -35644,7 +40752,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "furiosus-stipulare-non-potest-nec-aliquod-negotium-agere-qui-non-intelligit-quid-agit",
@@ -35667,7 +40779,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "furor-contrahi-matrimonium-non-sinit-quia-consensus-opus-est",
@@ -35690,7 +40806,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "furtum-est-contrectatio-rei-alienae-fraudulenta-cum-animo-furandi-invito-illo-domino-cujus-res-illa-fuerat",
@@ -35720,7 +40840,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt",
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "generale-tantum-valet-in-generalibus-quantum-singulare-in-singulis",
@@ -35750,7 +40875,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "generalia-praecedunt-specialia-sequuntur",
@@ -35773,7 +40902,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "generalia-specialibus-non-derogant",
@@ -35809,7 +40942,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "glossa-viperina-est-quae-corrodit-viscera-textus",
@@ -35844,7 +40981,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "gravius-est-divinam-quam-temporalem-laedere-majestatem",
@@ -35867,7 +41008,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "haeredipetae-suo-propinquo-vel-extraneo-periculoso-sane-custodi-nullus-committatur",
@@ -35890,7 +41035,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "haereditas-alia-corporalis-alia-incorporalis-corporalis-est-quae-tangi-potest-et-videri-incorporalis-quae-tangi-non-potest-nec-videri",
@@ -35913,7 +41062,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "haereditas-nihil-aliud-est-quam-successio-in-universum-jus-quod-defunctus-habuerit",
@@ -35943,7 +41096,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "haereditas-nunquam-ascendit",
@@ -35966,7 +41123,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "haeredum-appellatione-veniunt-haeredes-haeredum-in-infinitum",
@@ -35989,7 +41150,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "haeres-est-nomen-collectivum",
@@ -36019,7 +41184,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "haeres-est-pars-antecessoris",
@@ -36042,7 +41211,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "haeres-minor-uno-et-viginti-annis-non-respondebit-nisi-in-casu-dotis",
@@ -36065,7 +41238,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "haeres-non-tenetur-in-anglia-ad-debita-antecessoris-reddenda-nisi-per-antecessorem-ad-hoc-fuerit-obligatus-praeterquam-debita-regis-tantum",
@@ -36088,7 +41265,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Power",
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "hermaphroditus-tam-masculo-quam-feminae-comparatur-secundum-praevalentiam-sexus-incalescentis",
@@ -36111,7 +41293,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "hoc-servabitur-quod-initio-convenit",
@@ -36134,7 +41320,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "homagium-non-per-procuratores-nec-per-literas-fieri-potuit-sed-in-propria-persona-tam-domini-quam-tenentis-capi-debet-et-fieri",
@@ -36157,7 +41347,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "homo-potest-esse-habilis-et-inhabilis-diversis-temporibus",
@@ -36180,7 +41374,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "hora-non-est-multum-de-substantia-negotii-licet-in-appello-de-ea-aliquando-fiat-mentio",
@@ -36203,7 +41401,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "hostes-sunt-qui-nobis-vel-quibus-nos-bellum-decernimus-caeteri-proditores-vel-praedones-sunt",
@@ -36226,7 +41428,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "id-certum-est-quod-certum-reddi-potest-sed-id-magis-certum-est-quod-de-semetipso-est-certum",
@@ -36273,7 +41479,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "id-quod-est-magis-remotum-non-trahit-ad-se-quod-est-magis-junctum-sed-e-contrario-in-omni-casu",
@@ -36296,7 +41506,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "id-solum-nostrum-quod-debitis-deductis-nostrum-est",
@@ -36324,7 +41538,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "idem-est-facere-et-non-prohibere-cum-possis-et-qui-non-prohibit-cum-prohibere-possit-in-culpa-est-aut-jubet",
@@ -36354,7 +41572,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "idem-est-non-esse-et-non-apparere",
@@ -36385,7 +41607,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "idem-est-scire-aut-scire-debere-aut-potuisse",
@@ -36415,7 +41641,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ignorantia-eorum-quae-quis-scire-tenetur-non-excusat",
@@ -36438,7 +41668,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Mistakes"
+      ],
+      "famous": false
     },
     {
       "id": "ignorantia-juris-quod-quisque-tenetur-scire-neminem-excusat",
@@ -36468,7 +41702,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Mistakes"
+      ],
+      "famous": false
     },
     {
       "id": "ignorantia-juris-sui-non-praejudicat-juri",
@@ -36491,7 +41729,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Mistakes",
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ignoratis-terminis-artis-ignoratur-et-ars",
@@ -36522,7 +41765,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ignoscitur-ei-qui-sanguinem-suum-qualiter-redemptum-voluit",
@@ -36545,7 +41792,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "illud-quod-alias-licitum-non-est-necessitas-facit-licitum-et-necessitas-inducit-privilegium-quoad-jura-privata",
@@ -36575,7 +41826,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "illud-quod-alteri-unitur-extinguitur-neque-amplius-per-se-vacare-licet",
@@ -36598,7 +41853,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "imperii-majestas-est-tutelae-salus",
@@ -36621,7 +41880,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "imperitia-culpae-adnumeratur",
@@ -36644,7 +41907,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "imperitia-est-maxima-mechanicorum-poena",
@@ -36667,7 +41934,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "impius-et-crudelis-judicandus-est-qui-libertati-non-favet",
@@ -36690,7 +41961,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "impossibilium-nulla-obligatio-est",
@@ -36713,7 +41988,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "in-consuetudinibus-non-diuturnitas-temporis-sed-soliditas-rationis-est-consideranda",
@@ -36736,7 +42015,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "in-contractibus-rei-veritas-potius-quam-scriptura-perspici-debet",
@@ -36759,7 +42042,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "in-contractibus-tacite-insunt-veniunt-quae-sunt-moris-et-consuetudinis",
@@ -36782,7 +42069,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts",
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "in-contrahenda-venditione-ambiguum-pactum-contra-venditorem-interpretandum-est",
@@ -36812,7 +42104,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "in-conventionibus-contrahentium-voluntas-potius-quam-verba-spectari-placuit",
@@ -36843,7 +42139,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "in-criminalibus-voluntas-reputabitur-pro-facto",
@@ -36866,7 +42166,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "in-dubio-pars-mitior-est-sequenda",
@@ -36896,7 +42200,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "in-favorem-vitae-libertatis-et-innocentiae-omnia-praesumuntur",
@@ -36919,7 +42227,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence",
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "in-haeredes-non-solent-transire-actiones-quae-poenales-ex-maleficio-sunt",
@@ -36942,7 +42255,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "in-his-enim-quae-sunt-favorabilia-animae-quamvis-sunt-damnosa-rebus-fiat-aliquando-extensio-statuti",
@@ -36972,7 +42289,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "in-obscura-voluntate-manumittentis-favendum-est-libertati",
@@ -36995,7 +42316,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "in-obscuris-inspici-solere-quod-verisimilius-est-aut-quod-plerumque-fieri-solet",
@@ -37018,7 +42343,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "in-omnibus-fere-poenalibus-judiciis-et-aetati-et-imprudentiae-succurritur",
@@ -37041,7 +42370,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "in-pari-delicto-potior-est-conditio-possidentis-defendentis",
@@ -37071,7 +42404,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Fairness"
+      ],
+      "famous": false
     },
     {
       "id": "in-personam-actio-est-qua-cum-eo-agimus-qui-obligatus-est-nobis-ad-faciendum-aliquid-vel-dandum",
@@ -37094,7 +42431,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts",
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "in-poenalibus-causis-benignius-interpretandum-est",
@@ -37117,7 +42459,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Fairness",
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "in-pretio-emptionis-et-venditionis-naturaliter-licet-contrahentibus-se-circumvenire",
@@ -37140,7 +42487,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "in-re-communi-neminem-dominorum-jure-facere-quicquam-invito-altero-posse",
@@ -37163,7 +42514,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Power",
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "in-re-communi-potior-est-conditio-prohibentis",
@@ -37193,7 +42549,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Fairness"
+      ],
+      "famous": false
     },
     {
       "id": "in-re-dubia-benigniorem-interpretationem-sequi-non-minus-justius-est-quam-tutius",
@@ -37216,7 +42576,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "in-re-lupanari-testes-lupanares-admittentur",
@@ -37239,7 +42603,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "in-re-pari-potiorem-causam-esse-prohibentis-constat",
@@ -37262,7 +42630,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "in-rebus-manifestis-errat-qui-authoritates-legum-allegat-quia-perspicue-vera-non-sunt-probanda",
@@ -37285,7 +42657,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Mistakes",
+        "Power"
+      ],
+      "famous": false
     },
     {
       "id": "in-rem-actio-est-per-quam-rem-nostram-quae-ab-alio-possidetur-petimus-et-semper-adversus-eum-est-qui-rem-possidet",
@@ -37308,7 +42685,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "in-stipulationibus-cum-queritur-quid-actum-sit-verba-contra-stipulatorem-interpretanda-sunt",
@@ -37331,7 +42712,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts",
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "in-stipulationibus-id-tempus-spectatur-quo-contrahimus",
@@ -37354,7 +42740,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "in-testamentis-plenius-testatoris-intentionem-scrutamur",
@@ -37384,7 +42774,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "in-testamentis-ratio-tacita-non-debet-considerari-sed-verba-solum-spectari-debent-adeo-per-divinationem-mentis-a-verbis-recedere-durum-est",
@@ -37407,7 +42801,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "in-veram-quantitatem-fidejussor-tenetur-nisi-pro-certa-quantitate-accessit",
@@ -37430,7 +42828,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "in-verbis-non-verba-sed-res-et-ratio-quaerenda-est",
@@ -37453,7 +42855,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "incaute-factum-pro-non-facto-habetur",
@@ -37476,7 +42882,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "incendium-aere-alieno-non-exuit-debitorem",
@@ -37499,7 +42909,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "incivile-est-nisi-tota-lege-perspecta-una-aliqua-particula-ejus-proposita-judicare-vel-respondere",
@@ -37529,7 +42943,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "iniquissima-pax-est-anteponenda-justissimo-bello",
@@ -37552,7 +42970,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "injuria-illata-judici-seu-locum-tenenti-regis-videtur-ipsi-regi-illata-maxime-si-fiat-in-exercentem-officium",
@@ -37575,7 +42997,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "insanus-est-qui-abjecta-ratione-omnia-cum-impetu-et-furore-facit",
@@ -37598,7 +43024,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "interest-imprimis-reipublicae-ut-pax-in-regno-conservetur-et-quaecunque-paci-adversentur-provide-declinentur",
@@ -37621,7 +43051,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "interest-reipublicae-ut-quilibet-re-sua-bene-utatur",
@@ -37657,7 +43091,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "interpretatio-chartarum-benigne-facienda-est-ut-res-magis-valeat-quam-pereat",
@@ -37680,7 +43118,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "interpretatio-talis-in-ambiguis-semper-fienda-est-ut-evitetur-inconveniens-et-absurdum",
@@ -37722,7 +43164,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "intestatus-decedit-qui-aut-omnino-testamentum-non-fecit-aut-non-jure-fecit-aut-id-quod-fecerat-ruptum-irritumve-factum-est-aut-nemo-ex-eo-haeres-exstitit",
@@ -37745,7 +43191,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts",
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "inveniens-libellum-famosum-et-non-corrumpens-punitur",
@@ -37768,7 +43219,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "ipsae-leges-cupiunt-ut-jure-regantur",
@@ -37798,7 +43253,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "judex-bonus-nihil-ex-arbitrio-suo-faciat-nec-proposito-domesticae-voluntatis-sed-juxta-leges-et-jura-pronunciet",
@@ -37828,7 +43287,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "judex-habere-debet-duos-salessalem-sapientiae-ne-sit-insipidus-et-salem-conscientiae-ne-sit-diabolus",
@@ -37851,7 +43314,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Fairness",
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "judex-non-potest-injuriam-sibi-datam-punire",
@@ -37881,7 +43349,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt",
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "judex-non-reddit-plus-quam-quod-petens-ipse-requirit",
@@ -37911,7 +43384,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "judicandum-est-legibus-non-exemplis",
@@ -37934,7 +43411,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "judices-non-tenentur-exprimere-causam-sententiae-suae",
@@ -37957,7 +43438,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "judicia-in-curia-regis-non-adnihilentur-sed-stent-in-robore-suo-quousque-per-errorem-aut-attinctum-adnullentur",
@@ -37980,7 +43465,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Mistakes",
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "judicis-est-jus-dicere-non-dare",
@@ -38010,7 +43500,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "judicis-officium-est-opus-diei-in-die-suo-perficere",
@@ -38033,7 +43527,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "judicis-officium-est-ut-res-ita-tempora-rerum-quaerere",
@@ -38056,7 +43554,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "judicium-est-quasi-juris-dictum",
@@ -38079,7 +43581,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "jura-ecclesiastica-limitata-sunt-infra-limites-separatos",
@@ -38102,7 +43608,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "jura-eodem-modo-destituuntur-quo-constituuntur",
@@ -38137,7 +43647,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Power"
+      ],
+      "famous": false
     },
     {
       "id": "jura-publica-anteferenda-privatis",
@@ -38160,7 +43674,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "jura-publica-ex-privato-privatis-promiscuo-decidi-non-debent",
@@ -38183,7 +43701,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "jura-regis-specialia-non-conceduntur-per-generalia-verba",
@@ -38206,7 +43728,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "juratores-debent-esse-vicini-sufficientes-et-minus-suspecti",
@@ -38229,7 +43755,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence",
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "jure-naturae-aequum-est-neminem-cum-alterius-detrimento-et-injuria-fieri-locupletiorem",
@@ -38252,7 +43783,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Fairness"
+      ],
+      "famous": false
     },
     {
       "id": "juri-non-est-consonum-quod-aliquis-accessorius-in-curia-regis-convincatur-antequam-aliquis-de-facto-fuerit-attinctus",
@@ -38275,7 +43810,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "juris-ignorantia-est-cum-jus-nostrum-ignoramus",
@@ -38298,7 +43837,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Mistakes"
+      ],
+      "famous": false
     },
     {
       "id": "juris-praecepta-sunt-haec-honeste-vivere-alterum-non-laedere-suum-cuique-tribuere",
@@ -38321,7 +43864,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Fairness"
+      ],
+      "famous": false
     },
     {
       "id": "jurisdictio-est-potestas-de-publico-introducta-cum-necessitate-juris-dicendi",
@@ -38344,7 +43891,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "jurisprudentia-est-divinarum-atque-humanarum-rerum-notitia-justi-atque-injusti-scientia",
@@ -38367,7 +43918,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "jurisprudentia-legis-communis-angliae-est-scientia-socialis-et-copiosa",
@@ -38390,7 +43945,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "jus-accrescendi-inter-mercatores-pro-beneficio-commercii-locum-non-habet",
@@ -38420,7 +43979,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "jus-civile-est-quod-sibi-populus-constituit",
@@ -38443,7 +44006,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "jus-constitui-oportet-in-his-quae-ut-plurimum-accidunt-non-quae-ex-inopinato",
@@ -38466,7 +44033,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Mistakes"
+      ],
+      "famous": false
     },
     {
       "id": "jus-est-norma-recti-et-quicquid-est-contra-normam-recti-est-injuria",
@@ -38502,7 +44073,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "jus-in-re-inhaeret-ossibus-usufructuarii",
@@ -38532,7 +44107,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "jus-jurandi-forma-verbis-differt-re-convenit-hunc-enim-sensum-habere-debet-ut-deus-invocetur",
@@ -38555,7 +44134,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "jus-naturale-est-quod-apud-homines-eandem-habet-potentiam",
@@ -38578,7 +44161,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "jus-non-habenti-tute-non-paretur",
@@ -38601,7 +44188,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "jus-non-patitur-ut-idem-bis-solvatur",
@@ -38631,7 +44222,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "jus-quo-universitates-utuntur-est-idem-quod-habent-privati",
@@ -38654,7 +44249,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "jus-testamentorum-pertinet-ordinario",
@@ -38677,7 +44276,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "jus-triplex-estproprietatis-possessionis-et-possibilitatis",
@@ -38700,7 +44303,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "jus-vendit-quod-usus-approbavit",
@@ -38723,7 +44330,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "jusjurandum-inter-alios-factum-nec-nocere-nec-prodesse-debet",
@@ -38746,7 +44357,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "justitia-debet-esse-libera-quia-nihil-iniquius-venali-justitia-plena-quia-justitia-non-debet-claudicare-et-celeris-quia-dilatio-est-quaedam-negatio",
@@ -38769,7 +44384,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "justitia-est-constans-et-perpetua-voluntas-jus-suum-cuique-tribuendi",
@@ -38792,7 +44411,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Fairness",
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "justitia-est-duplex-viz-severe-puniens-et-vere-praeveniens",
@@ -38815,7 +44439,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt",
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "justitia-firmatur-solium",
@@ -38838,7 +44467,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "justitia-non-novit-patrem-nec-matrem-solam-veritatem-spectat-justitia",
@@ -38868,7 +44501,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family",
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "legatus-regis-vice-fungitur-a-quo-destinatur-et-honorandus-est-sicut-ille-cujus-vicem-gerit",
@@ -38891,7 +44529,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Power"
+      ],
+      "famous": false
     },
     {
       "id": "legem-terrae-amittentes-perpetuam-infamiae-notam-inde-merito-incurrunt",
@@ -38914,7 +44556,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "leges-angliae-sunt-tripartitaejus-commune-consuetudines-ac-decreta-comitiorum",
@@ -38937,7 +44583,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "leges-naturae-perfectissimae-sunt-et-immutabiles-humani-vero-juris-conditio-semper-in-infinitum-decurrit-et-nihil-est-in-eo-quod-perpetuo-stare-possit-leges-humanae-nascuntur-vivunt-moriuntur",
@@ -38960,7 +44610,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "leges-suum-ligent-latorem",
@@ -38983,7 +44637,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "leges-vigilantibus-non-dormientibus-subveniunt",
@@ -39031,7 +44689,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "lex-angliae-est-lex-misericordiae",
@@ -39054,7 +44716,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "lex-angliae-non-patitur-absurdum",
@@ -39077,7 +44743,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "lex-angliae-nunquam-matris-sed-semper-patris-conditionem-imitari-partum-judicat",
@@ -39100,7 +44770,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "lex-angliae-nunquam-sine-parliamento-mutari-potest",
@@ -39123,7 +44797,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "lex-contra-id-quod-praesumit-probationem-non-recipit",
@@ -39146,7 +44824,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "lex-est-tutissima-cassis-sub-clypeo-legis-nemo-decipitur",
@@ -39169,7 +44851,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "lex-neminem-cogit-ostendere-quod-nescire-praesumitur",
@@ -39192,7 +44878,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "lex-non-a-rege-est-violanda",
@@ -39215,7 +44905,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Power"
+      ],
+      "famous": false
     },
     {
       "id": "lex-non-exacte-definit-sed-arbitrio-boni-viri-permittit",
@@ -39238,7 +44932,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts",
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "lex-non-favet-delicatorum-votis",
@@ -39261,7 +44960,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "lex-non-patitur-fractiones-et-divisiones-statuum",
@@ -39284,7 +44987,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property",
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "lex-scripta-si-cesset-id-custodiri-oportet-quod-moribus-et-consuetudine-inductum-est-et-si-qua-in-re-hoc-defecerit-tunc-id-quod-proximum-et-consequens-ei-est-et-si-id-non-appareat-tunc-jus-quo-urbs-romana-utitur-servari-oportet",
@@ -39307,7 +45015,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "lex-semper-intendit-quod-convenit-rationi",
@@ -39337,7 +45049,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "lex-succurrit-minoribus",
@@ -39360,7 +45076,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "liberata-pecunia-non-liberat-offerentem",
@@ -39383,7 +45103,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "libertas-est-naturalis-facultas-ejus-quod-cuique-facere-libet-nisi-quod-de-jure-aut-vi-prohibetur",
@@ -39406,7 +45130,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "libertas-non-recipit-aestimationem",
@@ -39429,7 +45157,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "libertas-omnibus-rebus-favorabilior-est",
@@ -39452,7 +45184,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "libertates-regales-ad-coronam-spectantes-ex-concessione-regum-a-corona-exierunt",
@@ -39475,7 +45211,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property",
+        "Power"
+      ],
+      "famous": false
     },
     {
       "id": "libertinum-ingratum-leges-civiles-in-pristinam-servitutem-redigunt-sed-leges-angliae-semel-manumissum-semper-liberum-judicant",
@@ -39498,7 +45239,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "liberum-corpus-nullam-recipit-aestimationem",
@@ -39534,7 +45279,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "liberum-est-cuique-apud-se-explorare-an-expediat-sibi-consilium",
@@ -39557,7 +45306,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "librorum-appellatione-continentur-omnia-volumina-sive-in-charta-sive-in-membrana-sint-sive-in-quavis-alia-materia",
@@ -39580,7 +45333,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "licet-dispositio-de-interesse-futuro-sit-inutilis-tamen-potest-fieri-declaratio-praecedens-quae-sortiatur-effectum-interveniente-novo-actu",
@@ -39610,7 +45367,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "ligeantia-est-quasi-legis-essentia-est-vinculum-fidei",
@@ -39633,7 +45394,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ligeantia-naturalis-nullis-claustris-coercetur-nullis-metis-refraenatur-nullis-finibus-premitur",
@@ -39656,7 +45421,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ligna-et-lapides-sub-armorum-appellatione-non-continentur",
@@ -39679,7 +45448,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "linea-recta-est-index-sui-et-obliqui-lex-est-linea-recti",
@@ -39702,7 +45475,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "litus-est-quousque-maximus-fluctus-a-mari-pervenit",
@@ -39725,7 +45502,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "locus-pro-solutione-reditus-aut-pecuniae-secundum-conditionem-dimissionis-aut-obligationis-est-stricte-observandus",
@@ -39748,7 +45529,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "lubricum-linguae-non-facile-trahendum-est-in-poenam",
@@ -39771,7 +45556,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "maihemium-est-membri-mutilatio-et-dici-poterit-ubi-aliquis-in-aliqua-parte-sui-corporis-effectus-sit-inutilis-ad-pugnandum",
@@ -39794,7 +45583,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "malum-non-habet-efficientem-sed-deficientem-causam",
@@ -39817,7 +45610,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "malus-usus-abolendus-est",
@@ -39847,7 +45644,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "manerium-dicitur-a-manendo-secundum-excellentiam-sedes-magna-firma-et-stabilis",
@@ -39870,7 +45671,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "maritagium-est-aut-liberum-aut-servitio-obligatum-liberum-maritagium-dicitur-ubi-donator-vult-quod-terra-sic-data-quieta-sit-et-libera-ab-omni-seculari-servitio",
@@ -39893,7 +45698,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "maximus-erroris-populus-magister",
@@ -39916,7 +45725,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Mistakes"
+      ],
+      "famous": false
     },
     {
       "id": "melior-est-conditio-defendentis",
@@ -39939,7 +45752,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property",
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "meliorem-conditionem-ecclesiae-suae-facere-potest-praelatus-deteriorem-nequaquam",
@@ -39962,7 +45780,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "meliorem-conditionem-suam-facere-potest-minor-deteriorem-nequaquam",
@@ -39992,7 +45814,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "melius-est-in-tempore-occurrere-quam-post-causam-vulneratam-remedium-quaerere",
@@ -40022,7 +45848,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "melius-est-jus-deficiens-quam-jus-incertum",
@@ -40045,7 +45875,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "melius-est-recurrere-quam-male-currere",
@@ -40075,7 +45909,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "mercis-appellatione-homines-non-continentur",
@@ -40098,7 +45936,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "meum-est-promittere-non-dimittere",
@@ -40121,7 +45963,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts",
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "minime-mutanda-sunt-quae-certam-habuerunt-interpretationem",
@@ -40151,7 +45998,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "minimum-est-nihilo-proximum",
@@ -40174,7 +46025,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "minor-ante-tempus-agere-non-potest-in-casu-proprietatis-nec-etiam-convenire-differetur-usque-aetatem-sed-non-cadit-breve",
@@ -40204,7 +46059,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property",
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "minor-jurare-non-potest",
@@ -40227,7 +46087,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "minor-non-tenetur-respondere-durante-minori-aetate-nisi-in-causa-dotis-propter-favorem",
@@ -40250,7 +46114,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "minor-qui-infra-aetatem-12-annorum-fuerit-utlagari-non-potest-nec-extra-legem-poni-quia-ante-talem-aetatem-non-est-sub-lege-aliqua-nec-in-decenna",
@@ -40273,7 +46141,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Time"
+      ],
+      "famous": false
     },
     {
       "id": "minor-septemdecim-annis-non-admittitur-fore-executorem",
@@ -40296,7 +46168,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "modus-de-non-decimando-non-valet",
@@ -40319,7 +46195,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Time"
+      ],
+      "famous": false
     },
     {
       "id": "monetandi-jus-comprehenditur-in-regalibus-quae-nunquam-a-regio-sceptro-abdicantur",
@@ -40342,7 +46222,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "monopolia-dicitur-cum-unus-solus-aliquod-genus-mercaturae-universum-emit-pretium-ad-suum-libitum-statuens",
@@ -40365,7 +46249,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "monumenta-quae-nos-recorda-vocamus-sunt-veritatis-et-vetustatis-vestigia",
@@ -40400,7 +46288,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "mos-retinendus-est-fidelissimae-vetustatis",
@@ -40423,7 +46315,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "mulcta-damnum-famae-non-irrogat",
@@ -40446,7 +46342,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "multa-fidem-promissa-levant",
@@ -40469,7 +46369,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "multa-ignoramus-quae-nobis-non-laterent-si-veterum-lectio-nobis-fuit-familiaris",
@@ -40492,7 +46396,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Mistakes"
+      ],
+      "famous": false
     },
     {
       "id": "multi-multa-nemo-omnia-novit",
@@ -40522,7 +46430,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "multitudinem-decem-faciunt",
@@ -40545,7 +46457,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "multo-utilius-est-pauca-idonea-effundere-quam-multis-inutilibus-homines-gravari",
@@ -40568,7 +46484,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "natura-fide-jussionis-sit-strictissimi-juris-et-non-durat-vel-extendatur-de-re-ad-rem-de-persona-ad-personam-de-tempore-ad-tempus",
@@ -40591,7 +46511,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "naturale-est-quidlibet-dissolvi-eo-modo-quo-ligatur",
@@ -40614,7 +46538,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "nec-curia-deficeret-in-justitia-exhibenda",
@@ -40637,7 +46565,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "nec-veniam-effuso-sanguine-casus-habet",
@@ -40660,7 +46592,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "nec-veniam-laeso-numine-casus-habet",
@@ -40683,7 +46619,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "necessitas-sub-lege-non-continetur-quia-quod-alias-non-est-licitum-necessitas-facit-licitum",
@@ -40724,7 +46664,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "necessitas-vincit-legem-legum-vincula-irridet",
@@ -40759,7 +46703,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "nemo-alienae-rei-sine-satisfactione-defensor-idoneus-intelligitur",
@@ -40782,7 +46730,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property",
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "nemo-alieno-nomine-lege-agere-potest",
@@ -40805,7 +46758,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "nemo-debet-bis-vexari-si-constet-curiae-quod-sit-pro-una-et-eadem-causa",
@@ -40828,7 +46785,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "nemo-debet-in-communione-invitus-teneri",
@@ -40851,7 +46812,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "nemo-debet-locupletari-aliena-jactura",
@@ -40899,7 +46864,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "nemo-duobus-utatur-officiis",
@@ -40922,7 +46891,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "nemo-ejusdem-tenementi-simul-potest-esse-haeres-et-dominus",
@@ -40952,7 +46925,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "nemo-enim-aliquam-partem-recte-intelligere-potest-antequam-totum-iterum-atque-iterum-perlegerit",
@@ -40982,7 +46959,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "nemo-est-supra-leges",
@@ -41005,7 +46986,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": true
     },
     {
       "id": "nemo-ex-dolo-suo-proprio-relevetur-aut-auxilium-capiat",
@@ -41028,7 +47013,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "nemo-ex-proprio-dolo-consequitur-actionem",
@@ -41051,7 +47040,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "nemo-militans-deo-implicetur-secularibus-negotiis",
@@ -41081,7 +47074,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "nemo-plus-commodi-haeredi-suo-relinquit-quam-ipse-habuit",
@@ -41104,7 +47101,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "nemo-potest-esse-simul-actor-et-judex",
@@ -41127,7 +47128,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "nemo-potest-facere-per-obliquum-quod-non-potest-facere-per-directum",
@@ -41150,7 +47155,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "nemo-potest-mutare-consilium-suum-in-alterius-injuriam",
@@ -41173,7 +47182,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "nemo-potest-plus-juris-ad-alium-transferre-quam-ipse-habet",
@@ -41210,7 +47223,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "nemo-sine-actione-experitur-et-hoc-non-sine-breve-sive-libello-conventionali",
@@ -41233,7 +47250,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "nemo-tenetur-edere-instrumenta-contra-se",
@@ -41261,7 +47282,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "nemo-unquam-judicet-in-se",
@@ -41284,7 +47309,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "nemo-unquam-vir-magnus-fuit-sine-aliquo-divino-afflatu",
@@ -41307,7 +47336,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "nigrum-nunquam-excedere-debet-rubrum",
@@ -41330,7 +47363,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "nihil-aliud-potest-rex-quam-quod-de-jure-potest",
@@ -41353,7 +47390,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Power"
+      ],
+      "famous": false
     },
     {
       "id": "nihil-consensui-tam-contrarium-est-quam-vis-atque-metus",
@@ -41383,7 +47424,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "nihil-dictum-quod-non-dictum-prius",
@@ -41406,7 +47451,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "nihil-est-enim-liberale-quod-non-idem-justum",
@@ -41429,7 +47478,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "nihil-est-magis-rationi-consentaneum-quam-eodem-modo-quodque-dissolvere-quo-conflatum-est",
@@ -41452,7 +47505,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "nihil-in-lege-intolerabilius-est-quam-eandem-rem-diverso-jure-censeri",
@@ -41482,7 +47539,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "nihil-iniquius-quam-aequitatem-nimis-intendere",
@@ -41505,7 +47566,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Fairness"
+      ],
+      "famous": false
     },
     {
       "id": "nihil-nequam-est-praesumendum",
@@ -41528,7 +47593,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "nihil-peti-potest-ante-id-tempus-quo-per-rerum-naturam-persolvi-possit",
@@ -41551,7 +47620,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "nihil-praescribitur-nisi-quod-possidetur",
@@ -41574,7 +47647,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Time",
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "nihil-tam-conveniens-est-naturali-aequitati-quam-unumquodque-dissolvi-eo-ligamine-quo-ligatum-est",
@@ -41597,7 +47675,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Fairness"
+      ],
+      "famous": false
     },
     {
       "id": "nihil-tam-naturale-est-quam-eo-genere-quidque-dissolvere-quo-colligatum-est-ideo-verborum-obligatio-verbis-tollitur-nudi-consensus-obligatio-contrario-consensu-dissolvitur",
@@ -41633,7 +47715,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "nihil-tam-proprium-imperio-quam-legibus-vivere",
@@ -41656,7 +47742,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Power"
+      ],
+      "famous": false
     },
     {
       "id": "nil-agit-exemplum-litem-quod-lite-resolvit",
@@ -41679,7 +47769,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "nil-facit-error-nominis-cum-de-corpore-vel-persona-constat",
@@ -41721,7 +47815,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Mistakes"
+      ],
+      "famous": false
     },
     {
       "id": "nil-sine-prudenti-fecit-ratione-vetustas",
@@ -41744,7 +47842,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "nimia-certitudo-certitudinem-ipsam-destruit",
@@ -41767,7 +47869,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "nobiles-magis-plectuntur-pecunia-plebes-vero-in-corpore",
@@ -41790,7 +47896,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "nobiles-sunt-qui-arma-gentilitia-antecessorum-suorum-proferre-possunt",
@@ -41813,7 +47923,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "nobilitas-est-duplex-superior-et-inferior",
@@ -41836,7 +47950,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "nomina-si-nescis-perit-cognitio-rerum-et-nomina-si-perdas-certe-distinctio-rerum-perditur",
@@ -41866,7 +47984,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "non-aliter-a-significatione-verborum-recedi-oportet-quam-cum-manifestum-est-aliud-sensisse-testatorem",
@@ -41889,7 +48011,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "non-debeo-melioris-conditionis-esse-quam-auctor-meus-a-quo-jus-in-me-transiit",
@@ -41912,7 +48038,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "non-debet-actori-licere-quod-reo-non-permittitur",
@@ -41935,7 +48065,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "non-debet-alii-nocere-quod-inter-alios-actum-est",
@@ -41958,7 +48092,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "non-debet-alteri-per-alterum-iniqua-conditio-inferri",
@@ -41981,7 +48119,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "non-debet-dici-tendere-in-praejudicium-ecclesiasticae-libertatis-quod-pro-rege-et-republica-necessarium-videtur",
@@ -42004,7 +48146,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "non-decet-homines-dedere-causa-non-cognita",
@@ -42027,7 +48173,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "non-dubitatur-etsi-specialiter-venditor-evictionem-non-promiserit-re-evicta-ex-empto-competere-actionem",
@@ -42050,7 +48200,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "non-erit-alia-lex-romae-alia-athenis-alia-nunc-alia-posthac-sed-et-omnes-gentes-et-omni-tempore-una-lex-et-sempiterna-et-immortalis-continebit",
@@ -42073,7 +48227,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "non-est-consonum-rationi-quod-cognitio-accessorii-in-curia-christianitatis-impediatur-ubi-cognitio-causae-principalis-ad-forum-ecclesiasticum-noscitur-pertinere",
@@ -42096,7 +48254,13 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property",
+        "Courts",
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "non-est-justum-aliquem-antenatum-post-mortem-facere-bastardum-qui-toto-tempore-vitae-suae-pro-legitimo-habebatur",
@@ -42126,7 +48290,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "non-est-novum-ut-priores-leges-ad-posteriores-trahantur",
@@ -42149,7 +48317,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "non-est-singulis-concedendum-quod-per-magistratum-publicae-possit-fieri-ne-occasio-sit-majoris-tumultus-faciendi",
@@ -42172,7 +48344,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "non-ex-opinionibus-singulorum-sed-ex-communi-usu-nomina-exaudiri-debent",
@@ -42195,7 +48371,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "non-jus-ex-regula-sed-regula-ex-jure",
@@ -42218,7 +48398,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "non-jus-sed-seisina-facit-stipitem",
@@ -42248,7 +48432,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property",
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "non-pertinet-ad-judicem-secularem-cognoscere-de-iis-quae-sunt-mere-spiritualia-annexa",
@@ -42271,7 +48460,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "non-possessori-incumbit-necessitas-probandi-possessiones-ad-se-pertinere",
@@ -42294,7 +48487,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "non-potest-adduci-exceptio-ejus-rei-cujus-petitur-dissolutio",
@@ -42355,7 +48552,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "non-potest-probari-quod-probatum-non-relevat",
@@ -42378,7 +48579,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "non-potest-quis-sine-brevi-agere",
@@ -42401,7 +48606,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "non-potest-rex-gratiam-facere-cum-injuria-et-damno-aliorum",
@@ -42424,7 +48633,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Power"
+      ],
+      "famous": false
     },
     {
       "id": "non-potest-rex-subditum-renitentem-onerare-impositionibus",
@@ -42447,7 +48660,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts",
+        "Power"
+      ],
+      "famous": false
     },
     {
       "id": "non-potest-videri-desisse-habere-qui-nunquam-habuit",
@@ -42470,7 +48688,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "non-respondebit-minor-nisi-in-causa-dotis-et-hoc-pro-favore-doti",
@@ -42493,7 +48715,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "non-solent-quae-abundant-vitiare-scripturas",
@@ -42516,7 +48742,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "non-solum-quid-licet-sed-quid-est-conveniens-est-considerandum-quia-nihil-quod-est-inconveniens-est-licitum",
@@ -42552,7 +48782,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "non-valebit-felonis-generatio-nec-ad-haereditatem-paternam-vel-maternam-si-autem-ante-feloniam-generationem-fecerit-talis-generatio-succedit-in-haereditate-patris-vel-matris-a-qua-non-fuerit-felonia-perpetrata",
@@ -42575,7 +48809,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family",
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "non-valet-confirmatio-nisi-ille-qui-confirmat-sit-in-possessione-rei-vel-juris-unde-fieri-debet-confirmatio-et-eodem-modo-nisi-ille-cui-confirmatio-fit-sit-in-possessione",
@@ -42598,7 +48837,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "non-videtur-perfecte-cujusque-id-esse-quod-ex-casu-auferri-potest",
@@ -42621,7 +48864,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "non-videtur-vim-facere-qui-jure-suo-utitur-et-ordinaria-actione-experitur",
@@ -42644,7 +48891,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "noscitur-a-sociis",
@@ -42667,7 +48918,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": true
     },
     {
       "id": "noscitur-ex-socio-qui-non-cognoscitur-ex-se",
@@ -42690,7 +48945,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "notitia-dicitur-a-noscendo-et-notitia-non-debet-claudicare",
@@ -42713,7 +48972,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "novum-judicium-non-dat-novum-jus-sed-declarat-antiquum-quia-judicium-est-juris-dictum-et-per-judicium-jus-est-noviter-revelatum-quod-diu-fuit-velatum",
@@ -42743,7 +49006,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "noxa-sequitur-caput",
@@ -42766,7 +49033,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "nuda-pactio-obligationem-non-parit",
@@ -42789,7 +49060,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "nuda-ratio-et-nuda-pactio-non-ligant-aliquem-debitorem",
@@ -42812,7 +49087,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "nudum-pactum-est-ubi-nulla-subest-causa-praeter-conventionem-sed-ubi-subest-causa-fit-obligatio-et-parit-actionem",
@@ -42848,7 +49127,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "nulla-curia-quae-recordum-non-habet-potest-imponere-finem-neque-aliquem-mandare-carceri-quia-ista-spectant-tantummodo-ad-curias-de-recordo",
@@ -42871,7 +49154,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "nulla-emptio-sine-pretio-esse-potest",
@@ -42894,7 +49181,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "nulla-impossibilia-aut-inhonesta-sunt-praesumenda-vera-autem-et-honesta-et-possibilia",
@@ -42924,7 +49215,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "nulla-pactione-effici-potest-ut-dolus-praestetur",
@@ -42947,7 +49242,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "nulla-virtus-nulla-scientia-locum-suum-et-dignitatem-conservare-potest-sine-modestia",
@@ -42970,7 +49269,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "nullius-hominis-auctoritas-apud-nos-valere-debet-ut-meliora-non-sequeremur-si-quis-attulerit",
@@ -42993,7 +49296,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Power"
+      ],
+      "famous": false
     },
     {
       "id": "nullum-crimen-majus-est-inobedientia",
@@ -43016,7 +49323,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "nullum-iniquum-est-praesumendum-in-jure",
@@ -43046,7 +49357,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "nullum-simile-est-idem-nisi-quatuor-pedibus-currit",
@@ -43082,7 +49397,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "nullum-tempus-aut-locus-occurrit-regi",
@@ -43112,7 +49431,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Power"
+      ],
+      "famous": false
     },
     {
       "id": "nullum-tempus-occurrit-reipublicae",
@@ -43135,7 +49458,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Time"
+      ],
+      "famous": false
     },
     {
       "id": "nullus-alius-quam-rex-possit-episcopo-demandare-inquisitionem-faciendam",
@@ -43158,7 +49485,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Power"
+      ],
+      "famous": false
     },
     {
       "id": "nullus-debet-agere-de-dolo-ubi-alia-actio-subest",
@@ -43181,7 +49512,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "nullus-dicitur-accessorius-post-feloniam-sed-ille-qui-novit-principalem-feloniam-fecisse-et-illum-receptavit-et-comfortavit",
@@ -43204,7 +49539,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "nullus-dicitur-felo-principalis-nisi-actor-aut-qui-praesens-est-abettans-aut-auxilians-ad-feloniam-faciendam",
@@ -43227,7 +49566,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "nullus-idoneus-testis-in-re-sua-intelligitur",
@@ -43250,7 +49593,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "nullus-jus-alienum-forisfacere-potest",
@@ -43273,7 +49620,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "nullus-videtur-dolo-facere-qui-suo-jure-utitur",
@@ -43296,7 +49647,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "nunquam-nimis-dicitur-quod-nunquam-satis-dicitur",
@@ -43319,7 +49674,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "nunquam-praescribitur-in-falso",
@@ -43347,7 +49706,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Time"
+      ],
+      "famous": false
     },
     {
       "id": "nunquam-res-humanae-prospere-succedunt-ubi-negligantur-divinae",
@@ -43370,7 +49733,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ob-infamiam-non-solet-juxta-legem-terrae-aliquis-per-legem-apparentem-se-purgare-nisi-prius-convictus-fuerit-vel-confessus-in-curia",
@@ -43393,7 +49760,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence",
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "occupantis-fiunt-derelicta",
@@ -43416,7 +49788,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "oderunt-peccare-boni-virtutis-amore-oderunt-peccare-mali-formidine-poenae",
@@ -43439,7 +49815,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "odiosa-et-inhonesta-non-sunt-in-lege-praesumanda",
@@ -43462,7 +49842,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "odiosa-non-praesumuntur",
@@ -43485,7 +49869,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "omne-jus-aut-consensus-fecit-aut-necessitas-constituit-aut-firmavit-consuetudo",
@@ -43508,7 +49896,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "omne-magis-dignum-trahit-ad-se-minus-dignum-quamvis-minus-dignum-sit-antiquius",
@@ -43556,7 +49948,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "omne-principale-trahit-ad-se-accessorium",
@@ -43579,7 +49975,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "omne-quod-solo-inaedificatur-solo-cedit",
@@ -43615,7 +50015,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "omnes-actiones-in-mundo-infra-certa-tempora-habent-limitationem",
@@ -43638,7 +50042,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "omnes-homines-aut-liberi-sunt-aut-servi",
@@ -43661,7 +50069,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "omnes-licentiam-habere-his-quae-pro-se-indulta-sunt-renunciare",
@@ -43684,7 +50096,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "omnes-prudentes-illa-admittere-solent-quae-probantur-iis-qui-in-arte-sua-bene-versati-sunt",
@@ -43707,7 +50123,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "omnes-sorores-sunt-quasi-unus-haeres-de-una-haereditate",
@@ -43730,7 +50150,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "omnia-praesumuntur-rite-et-solemniter-esse-acta-donec-probetur-in-contrarium",
@@ -43784,7 +50208,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "omnia-quae-jure-contrahuntur-contrario-jure-pereunt",
@@ -43807,7 +50235,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "omnis-definitio-in-jure-civili-periculosa-est-parum-est-enim-ut-non-subverti-possit",
@@ -43843,7 +50275,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "omnis-indemnatus-pro-innoxiis-legibus-habetur",
@@ -43866,7 +50302,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "omnis-nova-constitutio-futuris-formam-imponere-debet-non-praeteritis",
@@ -43896,7 +50336,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "omnis-persona-est-homo-sed-non-vicissim",
@@ -43919,7 +50363,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "omnis-querela-et-omnis-actio-injuriarum-limita-est-infra-certa-tempora",
@@ -43942,7 +50390,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "omnium-contributione-sarciatur-quod-pro-omnibus-datum-est",
@@ -43965,7 +50417,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "omnium-rerum-quarum-usus-est-potest-esse-abusus-virtute-solo-excepta",
@@ -43988,7 +50444,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "opinio-quae-favet-testamento-est-tenenda",
@@ -44011,7 +50471,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "oportet-quod-certa-res-deducatur-in-donationem",
@@ -44034,7 +50498,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "oportet-quod-certa-sit-res-quae-venditur",
@@ -44064,7 +50532,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "oportet-quod-certae-personae-terrae-et-certi-status-comprehendantur-in-declaratione-usuum",
@@ -44087,7 +50559,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "optima-est-legis-interpres-consuetudo",
@@ -44139,7 +50615,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "optima-est-lex-quae-minimum-relinquit-arbitrio-judicis-optimus-judex-qui-minimum-sibi",
@@ -44162,7 +50642,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "optima-statuti-interpretatrix-est-omnibus-particulis-ejusdem-inspectis-ipsum-statutum",
@@ -44185,7 +50669,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "origine-propria-neminem-posse-voluntate-sua-eximi-manifestum-est",
@@ -44208,7 +50696,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "pacta-conventa-quae-neque-contra-leges-neque-dolo-malo-inita-sunt-omni-modo-observanda-sunt",
@@ -44231,7 +50723,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "pacta-dant-legem-contractui",
@@ -44259,7 +50755,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "pacta-quae-contra-leges-constitutionesque-vel-contra-bonos-mores-fiunt-nullam-vim-habere-indubitati-juris-est",
@@ -44282,7 +50782,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "pacta-quae-turpem-causam-continent-non-sunt-observanda",
@@ -44305,7 +50809,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "pactis-privatorum-juri-publico-non-derogatur",
@@ -44341,7 +50849,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "pacto-aliquod-licitum-est-quod-sine-pacto-non-admittitur",
@@ -44371,7 +50883,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "pannagium-est-pastus-porcorum-in-nemoribus-et-in-silvis-ut-puta-de-glandibus-etc",
@@ -44394,7 +50910,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "parens-est-nomen-generale-ad-omne-genus-cognationis",
@@ -44417,7 +50937,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "parentum-est-liberos-alere-etiam-nothos",
@@ -44440,7 +50964,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "parum-cavet-natura",
@@ -44463,7 +50991,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "patria-laboribus-et-expensis-non-debet-fatigari",
@@ -44486,7 +51018,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "pecunia-dicitur-a-pecus-omnes-enim-veterum-divitiae-in-animalibus-consistebant",
@@ -44509,7 +51045,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "pendente-lite-nihil-innovetur",
@@ -44539,7 +51079,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "per-alluvionem-id-videtur-adjici-quod-ita-paulatim-adjicitur-ut-intelligere-non-possumus-quantum-quoquo-momento-temporis-adjiciatur",
@@ -44562,7 +51106,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "per-rationes-pervenitur-ad-legitimam-rationem",
@@ -44585,7 +51133,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "perjuri-sunt-qui-servatis-verbis-juramenti-decipiunt-aures-eorum-qui-accipiunt",
@@ -44608,7 +51160,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence",
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "perpetua-lex-est-nullam-legem-humanam-ac-positivam-perpetuam-esse-et-clausula-quae-abrogationem-excludit-ab-initio-non-valet",
@@ -44639,7 +51196,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "placita-de-transgressione-contra-pacem-regis-in-regno-angliae-vi-et-armis-facta-secundum-legem-et-consuetudinem-angliae-sine-brevi-regis-placitari-non-debent",
@@ -44662,7 +51223,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "placita-negativa-duo-exitum-non-faciunt",
@@ -44685,7 +51250,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "placitum-aliud-personale-aliud-reale-aliud-mixtum",
@@ -44708,7 +51277,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "plena-et-celeris-justitia-fiat-partibus",
@@ -44731,7 +51304,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "plus-valet-consuetudo-quam-concessio",
@@ -44754,7 +51331,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "plus-vident-oculi-quam-oculus",
@@ -44777,7 +51358,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "poena-suos-tenere-debet-actores-et-non-alios",
@@ -44800,7 +51385,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "poenae-sint-restringendae",
@@ -44823,7 +51412,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "ponderantur-testes-non-numerantur",
@@ -44853,7 +51446,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "portus-est-locus-in-quo-exportantur-et-importantur-merces",
@@ -44876,7 +51473,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "possessio-fratris-de-feodo-simplici-facit-sororem-esse-haeredem",
@@ -44899,7 +51500,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "possessio-pacifica-pour-ans-60-facit-jus",
@@ -44922,7 +51527,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "posthumus-pro-nato-habetur",
@@ -44945,7 +51554,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "postliminium-fingit-eum-qui-captus-est-in-civitate-semper-fuisse",
@@ -44968,7 +51581,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "praescriptio-est-titulus-ex-usu-et-tempore-substantiam-capiens-ab-auctoritate-legis",
@@ -44991,7 +51608,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Power",
+        "Time"
+      ],
+      "famous": false
     },
     {
       "id": "praescriptio-et-executio-non-pertinent-ad-valorem-contractus-sed-ad-tempus-et-modum-actionis-instituendae",
@@ -45014,7 +51636,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts",
+        "Time"
+      ],
+      "famous": false
     },
     {
       "id": "praesentare-nihil-aliud-est-quam-praesto-dare-seu-offerre",
@@ -45037,7 +51664,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "praesumatur-pro-justitia-sententiae",
@@ -45060,7 +51691,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence",
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "praesumptio-ex-eo-quod-plerumque-fit",
@@ -45083,7 +51719,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "praesumptiones-sunt-conjecturae-ex-signo-verisimili-ad-probandum-assumptae",
@@ -45106,7 +51746,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "primo-excutienda-est-verbi-vis-ne-sermonis-vitio-obstruatur-oratio-sive-lex-sine-argumentis",
@@ -45129,7 +51773,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "princeps-et-respublica-ex-justa-causa-possunt-rem-meam-auferre",
@@ -45152,7 +51800,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "princeps-legibus-solutus-est",
@@ -45175,7 +51827,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Power"
+      ],
+      "famous": false
     },
     {
       "id": "princeps-mavult-domesticos-milites-quam-stipendiarios-bellicis-opponere-casibus",
@@ -45198,7 +51854,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "principalis-debet-semper-excuti-antequam-perveniatur-ad-fideiussores",
@@ -45221,7 +51881,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "principiis-obsta",
@@ -45244,7 +51908,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "prius-vitiis-laboravimus-nunc-legibus",
@@ -45267,7 +51935,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "privatis-pactionibus-non-dubium-est-non-laedi-jus-caeterorum",
@@ -45290,7 +51962,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts",
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "privilegium-non-valet-contra-rempublicam",
@@ -45313,7 +51990,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "procuratio-est-exhibitio-sumptuum-necessariorum-facta-praelatis-qui-dioeceses-peragrando-ecclesias-subjectas-visitant",
@@ -45336,7 +52017,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "procurationem-adversus-nulla-est-praescriptio",
@@ -45359,7 +52044,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Time"
+      ],
+      "famous": false
     },
     {
       "id": "proprietas-totius-navis-carinae-causam-sequitur",
@@ -45382,7 +52071,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "proprietates-verborum-servandae-sunt",
@@ -45405,7 +52098,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "protectio-trahit-subjectionem-et-subjectio-protectionem",
@@ -45436,7 +52133,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quae-ab-initio-inutilis-fuit-institutio-ex-post-facto-convalescere-non-potest",
@@ -45459,7 +52160,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Time"
+      ],
+      "famous": false
     },
     {
       "id": "quae-ab-initio-non-valent-ex-post-facto-convalescere-non-possunt",
@@ -45482,7 +52187,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Time"
+      ],
+      "famous": false
     },
     {
       "id": "quae-accessionum-locum-obtinent-extinguuntur-cum-principales-res-peremptae-fuerint",
@@ -45505,7 +52214,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quae-dubitationis-tollendae-causa-contractibus-inseruntur-jus-commune-non-laedunt",
@@ -45528,7 +52241,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quae-in-curia-regis-acta-sunt-rite-agi-praesumuntur",
@@ -45558,7 +52275,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence",
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "quae-in-testamento-ita-sunt-scripta-ut-intelligi-non-possint-perinde-sunt-ac-si-scripta-non-essent",
@@ -45581,7 +52303,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quae-incontinenti-fiunt-inesse-videntur",
@@ -45611,7 +52337,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quae-legi-communi-derogant-non-sunt-trahenda-in-exemplum",
@@ -45634,7 +52364,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quae-non-fieri-debent-facta-valent",
@@ -45662,7 +52396,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quae-propter-necessitatem-recepta-sunt-non-debent-in-argumentum-trahi",
@@ -45685,7 +52423,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quae-sunt-minoris-culpae-sunt-majoris-infamiae",
@@ -45708,7 +52450,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "quaelibet-concessio-domini-regis-capi-debet-stricte-contra-dominum-regem-quando-potest-intelligi-duabus-viis",
@@ -45731,7 +52477,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property",
+        "Power"
+      ],
+      "famous": false
     },
     {
       "id": "quaelibet-pardonatio-debet-capi-secundum-intentionem-regis-et-non-ad-deceptionem-regis",
@@ -45754,7 +52505,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Power"
+      ],
+      "famous": false
     },
     {
       "id": "quaere-de-dubiis-quia-per-rationes-pervenitur-ad-legitimam-rationem",
@@ -45777,7 +52532,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quam-rationabilis-debet-esse-finis-non-definitur-sed-omnibus-circumstantiis-inspectis-pendet-ex-justiciariorum-discretione",
@@ -45800,7 +52559,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "quando-aliquid-mandatur-mandatur-et-omne-per-quod-pervenitur-ad-illud",
@@ -45823,7 +52586,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quando-aliquid-prohibetur-prohibetur-et-omne-per-quod-devenitur-ad-illud",
@@ -45846,7 +52613,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quando-aliquis-aliquid-concedit-concedere-videtur-et-id-sine-quo-res-uti-non-potest",
@@ -45869,7 +52640,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "quando-jus-domini-regis-et-subditi-concurrunt-jus-regis-praeferri-debet",
@@ -45892,7 +52667,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quando-lex-aliquid-alicui-concedit-concedere-videtur-et-id-sine-quo-res-ipsae-esse-non-potest",
@@ -45922,7 +52701,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quando-licet-id-quod-majus-videtur-et-licere-id-quod-minus",
@@ -45952,7 +52735,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quando-mulier-nobilis-nupserit-ignobili-desinit-esse-nobilis-nisi-nobilitas-nativa-fuerit",
@@ -45975,7 +52762,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quando-quod-ago-non-valet-ut-ago-valeat-quantum-valere-potest",
@@ -46017,7 +52808,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quantum-tenens-domino-ex-homagio-tantum-dominus-tenenti-ex-dominio-debet-praeter-solam-reverentiam-mutua-debet-esse-dominii-et-homagii-fidelitatis-connexio",
@@ -46040,7 +52835,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "qui-abjurat-regnum-amittit-regnum-sed-non-regem-patriam-sed-non-patrem-patriae",
@@ -46063,7 +52862,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "qui-acquirit-sibi-acquirit-haeredibus",
@@ -46086,7 +52889,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "qui-alterius-jure-utitur-eodem-jure-uti-debet",
@@ -46109,7 +52916,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "qui-approbat-non-reprobat",
@@ -46144,7 +52955,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "qui-cadit-a-syllaba-cadit-a-tota-causa",
@@ -46167,7 +52982,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "qui-concedit-aliquid-concedit-omne-id-sine-quo-concessio-est-irrita",
@@ -46190,7 +53009,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "qui-cum-alio-contrahit-vel-est-vel-esse-debet-non-ignarus-conditionis-ejus",
@@ -46221,7 +53044,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "qui-dat-finem-dat-media-ad-finem-necessaria",
@@ -46244,7 +53071,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "qui-in-jus-dominiumve-alterius-succedit-jure-ejus-uti-debet",
@@ -46267,7 +53098,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "qui-jussu-judicis-aliquod-fecerit-non-videtur-dolo-malo-fecisse-quia-parere-necesse-est",
@@ -46303,7 +53138,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Power",
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "qui-mandat-ipse-fecisse-videtur",
@@ -46326,7 +53166,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "qui-non-habet-ille-non-dat",
@@ -46349,7 +53193,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "qui-non-habet-potestatem-alienandi-habet-necessitatem-retinendi",
@@ -46372,7 +53220,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "qui-non-negat-fatetur",
@@ -46395,7 +53247,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "qui-non-prohibet-id-quod-prohibere-potest-assentire-videtur",
@@ -46426,7 +53282,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "qui-parcit-nocentibus-innocentes-punit",
@@ -46456,7 +53316,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "qui-pro-me-aliquid-facit-mihi-fecisse-videtur",
@@ -46479,7 +53343,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "qui-sciens-solvit-indebitum-donandi-consilio-id-videtur-fecisse",
@@ -46502,7 +53370,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "qui-semel-est-malus-semper-praesumitur-esse-malus-in-eodem-genere",
@@ -46543,7 +53415,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "qui-tacet-consentire-videtur-ubi-tractatur-de-ejus-commodo",
@@ -46584,7 +53460,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "qui-tacet-non-utique-fatetur-sed-tamen-verum-est-eum-non-negare",
@@ -46607,7 +53487,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "qui-totum-dicit-nihil-excipit",
@@ -46630,7 +53514,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quicquid-demonstratae-rei-additur-satis-demonstratae-frustra-est",
@@ -46653,7 +53541,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quicquid-solvitur-solvitur-secundum-modum-solventis-quicquid-recipitur-recipitur-secundum-modum-recipientis",
@@ -46683,7 +53575,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quicunque-habet-jurisdictionem-ordinariam-est-illius-loci-ordinarius",
@@ -46706,7 +53602,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts",
+        "Power"
+      ],
+      "famous": false
     },
     {
       "id": "quid-sit-jus-et-in-quo-consistit-injuria-legis-est-definire",
@@ -46729,7 +53630,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quidquid-enim-sive-dolo-et-culpa-venditoris-accidit-in-eo-venditor-securus-est",
@@ -46754,7 +53659,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "quieta-non-movere",
@@ -46777,7 +53686,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quilibet-potest-renunciare-juri-pro-se-introducto",
@@ -46825,7 +53738,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quisquis-erit-qui-vult-jurisconsultus-haberi-continuet-studium-velit-a-quocunque-doceri",
@@ -46856,7 +53773,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quisquis-praesumitur-bonus-et-semper-in-dubiis-pro-reo-respondendum",
@@ -46879,7 +53800,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "quo-ligatur-eo-dissolvitur",
@@ -46902,7 +53827,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quo-modo-quid-constituitur-eodem-modo-dissolvitur",
@@ -46925,7 +53854,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quocumque-modo-velit-quocumque-modo-possit",
@@ -46948,7 +53881,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quod-a-quoque-poenae-nomine-exactum-est-id-eidem-restituere-nemo-cogitur",
@@ -46971,7 +53908,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "quod-ab-initio-non-valet-in-tractu-temporis-non-convalescet",
@@ -47001,7 +53942,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Time"
+      ],
+      "famous": false
     },
     {
       "id": "quod-aedificatur-in-area-legata-cedit-legato",
@@ -47024,7 +53969,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "quod-approbo-non-reprobo",
@@ -47047,7 +53996,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quod-attinet-ad-jus-civile-servi-pro-nullis-habentur-non-tamen-et-jure-naturali-quia-quod-ad-jus-naturale-attinet-omnes-homines-aequali-sunt",
@@ -47072,7 +54025,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quod-datum-est-ecclesiae-datum-est-deo",
@@ -47095,7 +54052,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quod-fieri-debet-facile-praesumitur",
@@ -47123,7 +54084,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "quod-in-jure-scripto-jus-appellatur-id-in-lege-angliae-rectum-esse-dicitur",
@@ -47146,7 +54111,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quod-ipsis-qui-contraxerunt-obstat-et-successoribus-eorum-obstabit",
@@ -47169,7 +54138,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "quod-jussu-alterius-solvitur-pro-eo-est-quasi-ipsi-solutum-esset",
@@ -47192,7 +54165,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quod-meum-est-sine-facto-meo-vel-defectu-meo-amitti-vel-in-alium-transferri-non-potest",
@@ -47215,7 +54192,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "quod-minus-est-in-obligationem-videtur-deductum",
@@ -47238,7 +54219,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "quod-naturalis-ratio-inter-omnes-homines-constituit-vocatur-jus-gentium",
@@ -47261,7 +54246,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quod-non-capit-christus-capit-fiscus",
@@ -47284,7 +54273,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quod-non-valet-in-principali-in-accessorio-seu-consequenti-non-valebit-et-quod-non-valet-in-magis-propinquo-non-valebit-in-magis-remoto",
@@ -47315,7 +54308,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quod-nullius-est-est-domini-regis",
@@ -47345,7 +54342,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "quod-nullum-est-nullum-producit-effectum",
@@ -47368,7 +54369,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quod-omnes-tangit-ab-omnibus-debet-supportari",
@@ -47391,7 +54396,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quod-primum-est-intentione-ultimum-est-in-operatione",
@@ -47414,7 +54423,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quod-principi-placuit-legis-habet-vigorem",
@@ -47437,7 +54450,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quod-pure-debetur-praesenti-die-debetur",
@@ -47465,7 +54482,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quod-quis-sciens-indebitum-dedit-hac-mente-ut-postea-repeteret-repetere-non-potest",
@@ -47488,7 +54509,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quod-quisquis-norit-in-hoc-se-exerceat",
@@ -47518,7 +54543,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quod-semel-aut-bis-existit-praetereunt-legislatores",
@@ -47541,7 +54570,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quod-semel-meum-est-amplius-meum-esse-non-potest",
@@ -47564,7 +54597,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "quod-semel-placuit-in-electione-amplius-displicere-non-potest",
@@ -47587,7 +54624,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quod-subintelligitur-non-deest",
@@ -47610,7 +54651,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quod-tacite-intelligitur-deesse-non-videtur",
@@ -47640,7 +54685,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quodcunque-aliquis-ob-tutelam-corporis-sui-fecerit-jure-id-fecisse-videtur",
@@ -47663,7 +54712,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quorum-praetextu-nec-auget-nec-minuit-sententiam-sed-tantum-confirmat-praemissa",
@@ -47686,7 +54739,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quoties-idem-sermo-duas-sententias-exprimit-ea-potissimum-excipiatur-quae-rei-gerendae-aptior-est",
@@ -47709,7 +54766,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "quoties-in-stipulationibus-ambigua-oratio-est-commodissimum-est-id-accipi-quo-res-de-qua-agitur-in-tuto-sit",
@@ -47732,7 +54793,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts",
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quum-de-lucro-duorum-quaeratur-melior-est-causa-possidentis",
@@ -47762,7 +54828,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "quum-in-testamento-ambigue-aut-etiam-perperam-scriptum-est-benigne-interpretari-et-secundum-id-quod-credibile-et-cogitatum-credendum-est",
@@ -47792,7 +54862,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "quum-principalis-causa-non-consistit-ne-ea-quidem-quae-sequuntur-locum-habent",
@@ -47815,7 +54889,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ratio-potest-allegari-deficiente-lege-sed-ratio-vera-et-legalis-et-non-apparens",
@@ -47845,7 +54923,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "recuperatio-i-e-ad-rem-per-injuriam-extortam-sive-detentam-per-sententiam-judicis-restitutio",
@@ -47868,7 +54950,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "recuperatio-est-alicujus-rei-in-causam-alterius-adductae-per-judicem-acquisitio",
@@ -47891,7 +54977,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "reddere-nil-aliud-est-quam-acceptum-restituere-seu-reddere-est-quasi-retro-dare-et-redditur-dicitur-a-redeundo-quia-retro-it",
@@ -47914,7 +55004,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "regia-dignitas-est-indivisibilis-et-quaelibet-alia-derivativa-dignitas-est-similiter-indivisibilis",
@@ -47937,7 +55031,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Power"
+      ],
+      "famous": false
     },
     {
       "id": "regnum-non-est-divisibile",
@@ -47960,7 +55058,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "regula-est-juris-quidem-ignorantiam-cuique-nocere-facti-vero-ignorantiam-non-nocere",
@@ -47983,7 +55085,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Mistakes"
+      ],
+      "famous": false
     },
     {
       "id": "regulariter-non-valet-pactum-de-re-mea-non-alienanda",
@@ -48013,7 +55119,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "remissius-imperanti-melius-paretur",
@@ -48054,7 +55164,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "repellitur-exceptione-cedendarum-actionum",
@@ -48077,7 +55191,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "reputatio-est-vulgaris-opinio-ubi-non-est-veritas-et-vulgaris-opinio-est-duplex-scil-opinio-vulgaris-orta-inter-graves-et-discretos-homines-et-quae-vultum-veritatis-habet-et-opinio-tantum-orta-inter-leves-et-vulgares-homines-absque-specie-veritatis",
@@ -48100,7 +55218,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Mistakes"
+      ],
+      "famous": false
     },
     {
       "id": "res-accendent-lumina-rebus",
@@ -48123,7 +55245,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "res-accessoria-sequitur-rem-principalem",
@@ -48146,7 +55272,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "res-denominatur-a-principali-parte",
@@ -48176,7 +55306,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "res-est-misera-ubi-jus-est-vagum-et-incertum",
@@ -48212,7 +55346,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "res-inter-alios-judicatae-nullum-aliis-praejudicium-faciunt",
@@ -48242,7 +55380,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "res-per-pecuniam-aestimatur-et-non-pecunia-per-rem",
@@ -48272,7 +55414,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "res-propria-est-quae-communis-non-est",
@@ -48295,7 +55441,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "res-quae-intra-praesidia-perductae-nondum-sunt-quanquam-ab-hostibus-occupatae-ideo-postliminii-non-egent-quia-dominum-nondum-mutarunt-ex-gentium-jure",
@@ -48318,7 +55468,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "res-sacra-non-recipit-aestimationem",
@@ -48341,7 +55495,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "res-transit-cum-suo-onere",
@@ -48364,7 +55522,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "reservatio-non-debet-esse-de-proficuis-ipsis-quia-ea-conceduntur-sed-de-reditu-novo-extra-proficua",
@@ -48395,7 +55557,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "resoluto-jure-concedentis-resolvitur-jus-concessum",
@@ -48425,7 +55591,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "respiciendum-est-judicanti-ne-quid-aut-durius-aut-remissius-constituatur-quam-causa-deposcit-nec-enim-aut-severitatis-aut-clementiae-gloria-affectanda-est",
@@ -48448,7 +55618,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "respondeat-raptor-qui-ignorare-non-potuit-quod-pupillum-alienum-abduxit",
@@ -48471,7 +55645,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Mistakes",
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "reversio-terrae-est-tanquam-terra-revertens-in-possessione-donatori-sive-haeredibus-suis-post-donum-finitum",
@@ -48494,7 +55673,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "rex-est-legalis-et-politicus",
@@ -48517,7 +55700,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Power"
+      ],
+      "famous": false
     },
     {
       "id": "rex-est-lex-vivens",
@@ -48540,7 +55727,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Power"
+      ],
+      "famous": false
     },
     {
       "id": "rex-est-major-singulis-minor-universis",
@@ -48563,7 +55754,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Power"
+      ],
+      "famous": false
     },
     {
       "id": "rex-hoc-solum-non-potest-facere-quod-non-potest-injuste-agere",
@@ -48593,7 +55788,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Power"
+      ],
+      "famous": false
     },
     {
       "id": "rex-non-debit-esse-sub-homine-sed-sub-deo-et-sub-lege-quia-lex-facit-regem",
@@ -48624,7 +55823,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Power"
+      ],
+      "famous": false
     },
     {
       "id": "rex-non-potest-peccare",
@@ -48647,7 +55850,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Power"
+      ],
+      "famous": true
     },
     {
       "id": "rex-nunquam-moritur",
@@ -48675,7 +55882,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Power"
+      ],
+      "famous": false
     },
     {
       "id": "riparum-usus-publicus-est-jure-gentium-sicut-ipsius-fluminis",
@@ -48698,7 +55909,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "rogationes-questiones-et-positiones-debent-esse-simplices",
@@ -48721,7 +55936,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "sacrilegus-omnium-praedonum-cupiditatem-et-scelera-superat",
@@ -48744,7 +55963,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "saepe-constitutum-est-res-inter-alios-judicatas-aliis-non-praejudicare",
@@ -48767,7 +55990,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "sanguinis-conjunctio-benevolentia-devincit-homines-et-caritate",
@@ -48790,7 +56017,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "scire-leges-non-hoc-est-verba-earum-tenere-sed-vim-ac-potestatem",
@@ -48820,7 +56051,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "secta-est-pugna-civilis-sicut-actores-armantur-actionibus-et-quasi-gladiis-accinguntur-ita-rei-muniuntur-exceptionibus-et-defenduntur-quasi-clypeis",
@@ -48843,7 +56078,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "secta-quae-scripto-nititur-a-scripto-variari-non-debet",
@@ -48866,7 +56105,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "secundum-naturam-est-commoda-cujusque-rei-eum-sequi-quem-sequuntur-incommoda",
@@ -48896,7 +56139,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "semel-civis-semper-civis",
@@ -48924,7 +56171,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "semper-in-dubiis-benigniora-praeferenda-sunt",
@@ -48954,7 +56205,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Fairness"
+      ],
+      "famous": false
     },
     {
       "id": "semper-in-dubiis-id-agendum-est-ut-quam-tutissimo-loco-res-sit-bona-fide-contracta-nisi-quum-aperte-contra-leges-scriptum-est",
@@ -48977,7 +56232,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Fairness"
+      ],
+      "famous": false
     },
     {
       "id": "semper-in-obscuris-quod-minimum-est-sequimur",
@@ -49013,7 +56272,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "semper-in-stipulationibus-et-in-ceteris-contractibus-id-sequimur-quod-actum-est",
@@ -49036,7 +56299,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "semper-necessitas-probandi-incumbit-ei-qui-agit",
@@ -49066,7 +56333,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "semper-praesumitur-pro-legitimatione-puerorum",
@@ -49096,7 +56367,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "semper-praesumitur-pro-matrimonio",
@@ -49119,7 +56394,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "semper-praesumitur-pro-negante",
@@ -49149,7 +56428,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "semper-qui-non-prohibet-pro-se-intervenire-mandare-creditur",
@@ -49172,7 +56455,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "semper-sexus-masculinus-etiam-femininum-sexum-continet",
@@ -49195,7 +56482,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "senatores-sunt-partes-corporis-regis",
@@ -49218,7 +56509,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Power"
+      ],
+      "famous": false
     },
     {
       "id": "sensus-verborum-est-duplexmitis-et-asper-et-verba-semper-accipienda-sunt-in-mitiori-sensu",
@@ -49248,7 +56543,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "sententia-a-non-judice-lata-nemini-debet-nocere",
@@ -49271,7 +56570,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "sententia-contra-matrimonium-nunquam-transit-in-rem-judicatam",
@@ -49294,7 +56597,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "sententia-facit-jus-et-res-judicata-pro-veritate-accipitur",
@@ -49317,7 +56624,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts",
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "sequamur-vestigia-patrum-nostrorum",
@@ -49340,7 +56652,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "serjeantia-idem-est-quod-servitium",
@@ -49363,7 +56679,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "sermones-semper-accipiendi-sunt-secundum-subjectam-materiam-et-conditionem-personarum",
@@ -49386,7 +56706,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "servile-est-expilationis-crimen-sola-innocentia-libera",
@@ -49409,7 +56733,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "servitia-personalia-sequuntur-personam",
@@ -49432,7 +56760,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "servitus-est-constitutio-jure-gentium-qua-quis-domino-alieno-contra-naturam-subjicitur",
@@ -49455,7 +56787,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "si-alicujus-rei-societas-sit-et-finis-negotio-impositus-est-finitur-societas",
@@ -49478,7 +56814,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "si-aliquid-ex-solemnibus-deficiat-cum-aequitas-poscit-subveniendum-est",
@@ -49501,7 +56841,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Fairness"
+      ],
+      "famous": false
     },
     {
       "id": "si-ingratum-dixeris-omnia-dixeris",
@@ -49531,7 +56875,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "si-non-appareat-quid-actum-est-erit-consequens-ut-id-sequamur-quod-in-regione-in-qua-actum-est-frequentatur",
@@ -49554,7 +56902,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts",
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "si-plures-sint-fidejussores-quotquot-erunt-numero-singuli-in-solidum-tenentur",
@@ -49577,7 +56930,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "si-quid-universitati-debetur-singulis-non-debetur-nec-quod-debet-universitas-singuli-debent",
@@ -49607,7 +56964,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "si-quidem-in-nomine-cognomine-praenomine-legatarii-testator-erraverit-cum-de-persona-constat-nihilominus-valet-legatum",
@@ -49630,7 +56991,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Mistakes",
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "si-quis-unum-percusserit-cum-alium-percutere-vellet-in-felonia-tenetur",
@@ -49653,7 +57019,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "sic-enim-debere-quem-meliorem-agrum-suum-facere-ne-vicini-deteriorem-faciat",
@@ -49676,7 +57046,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "sigillum-est-cera-impressa-quia-cera-sine-impressione-non-est-sigillum",
@@ -49699,7 +57073,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "similitudo-legalis-est-casuum-diversorum-inter-se-collatorum-similis-ratio-quod-in-uno-similium-valet-valebit-in-altero-dissimilium-dissimilis-est-ratio",
@@ -49722,7 +57100,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "simonia-est-voluntas-sive-desiderium-emendi-vel-vendendi-spiritualia-vel-spiritualibus-adhaerentia-contractus-ex-turpi-causa-et-contra-bonos-mores",
@@ -49745,7 +57127,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Fairness",
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "simplicitas-est-legibus-amica-et-nimia-subtilitas-in-jure-reprobatur",
@@ -49768,7 +57155,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "socagium-idem-est-quod-servitium-socae-et-soca-idem-est-quod-caruca",
@@ -49791,7 +57182,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "socii-mei-socius-meus-socius-non-est",
@@ -49814,7 +57209,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "sola-ac-per-se-senectus-donationem-testamentum-aut-transactionem-non-vitiat",
@@ -49837,7 +57236,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "solus-deus-facit-haeredem-non-homo",
@@ -49885,7 +57288,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "solutio-pretii-emptionis-loco-habetur",
@@ -49916,7 +57323,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "solvendo-esse-nemo-intelligitur-nisi-qui-solidum-potest-solvere",
@@ -49939,7 +57350,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "solvitur-adhuc-societas-etiam-morte-socii",
@@ -49962,7 +57377,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "solvitur-eo-ligamine-quo-ligatur",
@@ -49985,7 +57404,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "statuta-suo-cluduntur-territorio-nec-ultra-territorium-disponunt",
@@ -50010,7 +57433,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "statutum-ex-gratia-regis-dicitur-quando-rex-dignatur-cedere-de-jure-suo-regio-pro-commodo-et-quiete-populi-sui",
@@ -50033,7 +57460,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "succurritur-minori-facilis-est-lapsus-juventutis",
@@ -50056,7 +57487,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Mistakes"
+      ],
+      "famous": false
     },
     {
       "id": "summa-caritas-est-facere-justitiam-singulis-et-omni-tempore-quando-necesse-fuerit",
@@ -50079,7 +57514,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "summa-ratio-est-quae-pro-religione-facit",
@@ -50109,7 +57548,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "summonitiones-aut-citationes-nullae-liceant-fieri-intra-palatium-regis",
@@ -50132,7 +57575,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "summum-jus-summa-injuria-summa-lex-summa-crux",
@@ -50167,7 +57614,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "suppressio-veri-expressio-falsi",
@@ -50197,7 +57648,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "supremus-est-quem-nemo-sequitur",
@@ -50220,7 +57675,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "talis-res-vel-tale-rectum-quae-vel-quod-non-est-in-homine-adtunc-superstite-sed-tantummodo-est-et-consistit-in-consideratione-et-intelligentia-legis-et-quod-alii-dixerunt-talem-rem-vel-tale-rectum-fore-in-nubibus",
@@ -50243,7 +57702,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "tempus-enim-modus-tollendi-obligationes-et-actiones-quia-tempus-currit-contra-desides-et-sui-juris-contemptores",
@@ -50266,7 +57729,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "tenor-est-qui-legem-dat-feudo",
@@ -50289,7 +57756,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "tenura-est-pactio-contra-communem-feudi-naturam-ac-rationem-in-contractu-interposita",
@@ -50312,7 +57783,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts",
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "terminus-et-feodum-non-possunt-constare-simul-in-una-eademque-persona",
@@ -50335,7 +57811,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "terra-manens-vacua-occupanti-conceditur",
@@ -50358,7 +57838,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "testamenta-cum-duo-inter-se-pugnantia-reperiuntur-ultimum-ratum-est-sic-est-cum-duo-inter-se-pugnantia-reperiuntur-in-eodem-testamento",
@@ -50394,7 +57878,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "testamentum-est-voluntatis-nostrae-justa-sententia-de-eo-quod-quis-post-mortem-suam-fieri-velit",
@@ -50424,7 +57912,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "testamentum-i-e-testatio-mentis-facta-nullo-praesente-metu-periculi-sed-cogitatione-mortalitatis",
@@ -50447,7 +57939,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "testes-qui-postulat-debet-dare-eis-sumptus-competentes",
@@ -50470,7 +57966,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "testimonia-ponderanda-sunt-non-numeranda",
@@ -50498,7 +57998,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "testis-lupanaris-sufficit-ad-factum-in-lupanari",
@@ -50521,7 +58025,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "thesaurus-inventus-est-vetus-dispositio-pecuniae-etc-cujus-non-extat-modo-memoria-adeo-ut-jam-dominum-non-habeat",
@@ -50544,7 +58052,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "thesaurus-non-competit-regi-nisi-quando-nemo-scit-qui-abscondit-thesaurum",
@@ -50567,7 +58079,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "thesaurus-regis-est-vinculum-pacis-et-bellorum-nervus",
@@ -50590,7 +58106,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "titulus-est-justa-causa-possidendi-id-quod-nostrum-est-dicitur-a-tuendo",
@@ -50613,7 +58133,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property",
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "tolle-voluntatem-et-erit-omnis-actus-indifferens",
@@ -50636,7 +58161,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "totum-praefertur-unicuique-parti",
@@ -50667,7 +58196,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "traditio-nihil-amplius-transferre-debet-vel-potest-ad-eum-qui-accipit-quam-est-apud-eum-qui-tradit",
@@ -50690,7 +58223,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "transgressio-est-cum-modus-non-servatur-nec-mensura-debit-enim-quilibet-in-suo-facto-modum-habere-et-mensuram",
@@ -50715,7 +58252,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "transgressione-multiplicata-crescat-poenae-inflictio",
@@ -50756,7 +58297,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "transit-in-rem-judicatam",
@@ -50779,7 +58324,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "tutius-semper-est-errare-acquietando-quam-in-puniendo-ex-parte-misericordiae-quam-ex-parte-justitiae",
@@ -50802,7 +58351,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt",
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "ubi-aliquid-conceditur-conceditur-et-id-sine-quo-res-ipsa-esse-non-potest",
@@ -50825,7 +58379,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ubi-eadem-ratio-ibi-eadem-lex-et-de-similibus-idem-est-judicium",
@@ -50861,7 +58419,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "ubi-et-dantis-et-accipientis-turpitudo-versatur-non-posse-repeti-dicimus-quotiens-autem-accipientis-turpitudo-versatur-repeti-posse",
@@ -50884,7 +58446,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ubi-non-est-lex-ibi-non-est-transgressio-quoad-mundum",
@@ -50914,7 +58480,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ubi-non-est-manifesta-injustitia-judices-habentur-pro-bonis-viris-et-judicatum-pro-veritate",
@@ -50937,7 +58507,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "ubi-nulla-est-conjectura-quae-ducat-alio-verba-intelligenda-sunt-ex-proprietate-non-grammatica-sed-populari-ex-usu",
@@ -50972,7 +58546,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "ubi-pugnantia-inter-se-in-testamento-juberentur-neutrum-ratum-est",
@@ -50995,7 +58573,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ubi-verba-conjuncta-non-sunt-sufficit-alterutrum-esse-factum",
@@ -51018,7 +58600,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ultimum-supplicium-esse-mortem-solam-interpretamur",
@@ -51041,7 +58627,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ultra-posse-non-potest-esse-et-vice-versa",
@@ -51071,7 +58661,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "uniuscujusque-contractus-initium-spectandum-est-et-causa",
@@ -51094,7 +58688,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "unumquodque-dissolvitur-eodem-ligamine-quo-ligatur",
@@ -51117,7 +58715,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "unumquodque-eodem-modo-quo-colligatu-est-dissolviturquo-constituitur-destruitur",
@@ -51142,7 +58744,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "unumquodque-principiorum-est-sibimetipsi-fides-et-perspicua-vera-non-sunt-probanda",
@@ -51165,7 +58771,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "usucapio-constituta-est-ut-aliquis-litium-finis-esset",
@@ -51188,7 +58798,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Time",
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "usura-est-commodum-certum-quod-propter-usum-rei-mutuatae-recipitur-sed-secundario-spirare-de-aliqua-retributione-ad-voluntatem-ejus-qui-mutuatus-est-hoc-non-est-vitiosum",
@@ -51211,7 +58826,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "usus-est-dominium-fiduciarium",
@@ -51234,7 +58853,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "usus-et-status-sive-possessio-potius-differunt-secundum-rationem-fori-quam-secundum-rationem-rei",
@@ -51257,7 +58880,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "utlagatus-est-quasi-extra-legem-positus-caput-gerit-lupinum",
@@ -51280,7 +58907,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "utlagatus-pro-contumacia-et-fuga-non-propter-hoc-convictus-est-de-facto-principali",
@@ -51303,7 +58934,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "uxor-et-filius-sunt-nomina-naturae",
@@ -51326,7 +58961,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "uxor-non-est-sui-juris-sed-sub-potestate-viri",
@@ -51349,7 +58988,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "uxor-sequitur-domicilium-viri",
@@ -51372,7 +59015,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "vani-timoris-justa-excusatio-non-est",
@@ -51395,7 +59042,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "velle-non-creditur-qui-obsequitur-imperio-patris-vel-domini",
@@ -51418,7 +59069,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence",
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "verba-accipienda-sunt-cum-effectu-ut-sortiantur-effectum",
@@ -51448,7 +59104,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "verba-aliquid-operari-debent-debent-intelligi-ut-aliquid-operentur",
@@ -51478,7 +59138,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "verba-artis-ex-arte",
@@ -51501,7 +59165,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "verba-chartarum-fortius-accipiuntur-contra-proferentem",
@@ -51536,7 +59204,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "verba-debent-intelligi-cum-effectu-ut-res-magis-valeat-quam-pereat",
@@ -51559,7 +59231,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "verba-illata-relata-inesse-videntur",
@@ -51582,7 +59258,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "verba-in-differenti-materia-per-prius-non-per-posterius-intelligenda-sunt",
@@ -51605,7 +59285,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "verba-intelligenda-sunt-in-casu-possibili",
@@ -51628,7 +59312,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "verba-mere-aequivoca-si-per-communem-usum-loquendi-in-intellectu-certo-sumuntur-talis-intellectus-preferendus-est",
@@ -51651,7 +59339,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "verba-nihil-operari-melius-est-quam-absurde",
@@ -51681,7 +59373,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "verba-non-tam-intuenda-quam-causa-et-natura-rei-ut-mens-contrahentium-ex-eis-potius-quam-ex-verbis-appareat",
@@ -51704,7 +59400,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "verba-offendi-possunt-imo-ab-eis-recedere-licet-ut-verba-ad-sanum-intellectum-reducantur",
@@ -51727,7 +59427,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "verba-ordinationis-quando-verificari-possunt-in-sua-vera-significatione-trahi-ad-extraneum-intellectum-non-debent",
@@ -51750,7 +59454,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "verba-pro-re-et-subjecta-materia-accipi-debent",
@@ -51773,7 +59481,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "verba-quae-aliquid-operari-possunt-non-debent-esse-superflua",
@@ -51796,7 +59508,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "verba-quantumvis-generalia-ad-aptitudinem-restringantur-etiamsi-nullam-aliam-paterentur-restrictionem",
@@ -51819,7 +59535,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "verba-relata-hoc-maxime-operantur-per-referentiam-ut-in-eis-inesse-videntur",
@@ -51850,7 +59570,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "verba-secundum-materiam-subjectam-intelligi-nemo-est-qui-nesciat",
@@ -51880,7 +59604,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Mistakes"
+      ],
+      "famous": false
     },
     {
       "id": "verba-strictae-significationis-ad-latam-extendi-possunt-si-subsit-ratio",
@@ -51903,7 +59631,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "verba-sunt-indices-animi",
@@ -51926,7 +59658,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "verbis-standum-ubi-nulla-ambiguitas",
@@ -51949,7 +59685,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "verbum-imperfecti-temporis-rem-adhuc-imperfectam-significat",
@@ -51972,7 +59712,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "veritas-a-quocunque-dicitur-a-deo-est",
@@ -51995,7 +59739,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "veritas-habenda-est-in-juratore-justitia-et-judicium-in-judice",
@@ -52018,7 +59766,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "veritas-quae-minime-defensatur-opprimitur-et-qui-non-improbat-approbat",
@@ -52041,7 +59793,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "via-antiqua-via-est-tuta",
@@ -52064,7 +59820,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "via-trita-est-tutissima",
@@ -52087,7 +59847,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "villa-est-ex-pluribus-mansionibus-vicinata-et-collata-ex-pluribus-vicinis-et-sub-appellatione-villarum-continentur-burgi-et-civitates",
@@ -52110,7 +59874,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "vir-et-uxor-sunt-quasi-unica-persona-quia-caro-et-sanguis-unus-res-licet-sit-propria-uxoris-vir-tamen-ejus-custos-cum-sit-caput-mulieris",
@@ -52133,7 +59901,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "vires-acquirit-eundo",
@@ -52156,7 +59928,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "vitium-est-quod-fugi-debet-nisi-rationem-non-invenias-mox-legem-sine-ratione-esse-clames",
@@ -52179,7 +59955,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "vix-ulla-lex-fieri-potest-quae-omnibus-commoda-sit-sed-si-majori-parti-prospiciat-utilis-est",
@@ -52202,7 +59982,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "vocabula-artium-explicanda-sunt-secundum-definitiones-prudentum",
@@ -52225,7 +60009,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "volenti-non-fit-injuria",
@@ -52267,7 +60055,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Fairness"
+      ],
+      "famous": true
     },
     {
       "id": "voluntas-donatoris-in-charta-doni-sui-manifeste-expressa-observetur",
@@ -52290,7 +60082,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "voluntas-et-propositum-distinguunt-maleficia",
@@ -52313,7 +60109,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "voluntas-facit-quod-in-testamento-scriptum-valeat",
@@ -52336,7 +60136,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "voluntas-reputatur-pro-facto",
@@ -52366,7 +60170,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "voluntas-testatoris-habet-interpretationem-latam-et-benignam",
@@ -52389,7 +60197,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Fairness",
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "vulgaris-opinio-est-duplex-viz-orta-inter-graves-et-discretos-quae-multum-veritatis-habet-et-opinio-orta-inter-leves-et-vulgares-homines-absque-specie-veritatis",
@@ -52419,7 +60232,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "warrantizare-est-defendere-et-acquietare-tenentem-qui-warrantum-vocavit-in-seisina-sua-et-tenens-de-re-warranti-excambium-habebit-ad-valentiam",
@@ -52442,7 +60259,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "warrantor-potest-excipere-quod-querens-non-tenet-terram-de-qua-petit-warrantiam-et-quod-donum-fuit-insufficiens",
@@ -52465,7 +60286,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "exceptio-non-numeratae-pecuniae",
@@ -52495,7 +60320,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "ad-omissa-vel-male-appretiata",
@@ -52525,7 +60354,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "pactum-corvinum-de-haereditate-viventis",
@@ -52555,7 +60388,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "pars-fundi",
@@ -52585,7 +60422,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "ei-abest",
@@ -52615,7 +60456,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "fructus-pendentes",
@@ -52645,7 +60490,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "in-modum-poenae",
@@ -52675,7 +60524,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "in-stirpes",
@@ -52705,7 +60558,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "causa-cognita",
@@ -52735,7 +60592,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "pro-parte-virili",
@@ -52765,7 +60626,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "delectus-personae",
@@ -52795,7 +60660,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "potior-est-conditio-masculi",
@@ -52825,7 +60694,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Fairness",
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "probatio-prout-de-jure",
@@ -52855,7 +60729,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "ad-vindictam-publicam",
@@ -52891,7 +60769,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "portio-falcidia",
@@ -52921,7 +60803,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "ex-quasi-contractu",
@@ -52951,7 +60837,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "ex-quasi-delicto",
@@ -52982,7 +60872,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "quantum-nunc-valent",
@@ -53012,7 +60906,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "actiones-rei-persecutoriae",
@@ -53042,7 +60940,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "rebus-integris",
@@ -53072,7 +60974,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "reus",
@@ -53100,7 +61006,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "proprio-nomine",
@@ -53130,7 +61040,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quia-surrogatum-sapit-naturam-surrogati",
@@ -53160,7 +61074,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "silva-caedua",
@@ -53190,7 +61108,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "factio-testamenti",
@@ -53220,7 +61142,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "successor-titulo-lucrativo-post-contractum-debitum",
@@ -53250,7 +61176,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "id-non-agebatur",
@@ -53280,7 +61210,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "faciendo-domino-superiori-quod-de-jure-facere-tenetur",
@@ -53310,7 +61244,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ex-vi-aut-metu",
@@ -53340,7 +61278,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "a-contrario-sensu",
@@ -53363,7 +61305,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "a-fortiori",
@@ -53386,7 +61332,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "a-jure-suo-cadunt",
@@ -53409,7 +61359,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "a-libello-ut-libellatur",
@@ -53432,7 +61386,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "a-me-de-superiore-meo",
@@ -53455,7 +61413,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "a-mensa-et-toro",
@@ -53478,7 +61440,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "a-morte-testatoris",
@@ -53501,7 +61467,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Time"
+      ],
+      "famous": false
     },
     {
       "id": "a-non-domino",
@@ -53524,7 +61494,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "a-non-habente-potestatem",
@@ -53547,7 +61521,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "a-pari",
@@ -53570,7 +61548,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "a-quo-invito-aliquid-exigi-potest",
@@ -53593,7 +61575,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "a-rubro-ad-nigrum",
@@ -53616,7 +61602,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "a-vinculo-matrimonii",
@@ -53639,7 +61629,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "ab-agendo",
@@ -53662,7 +61656,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ab-inconveniente",
@@ -53685,7 +61683,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ab-initio",
@@ -53708,7 +61710,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": true
     },
     {
       "id": "ab-intestato",
@@ -53731,7 +61737,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "absque-ipsius-regis-speciali-licentia",
@@ -53754,7 +61764,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Power"
+      ],
+      "famous": false
     },
     {
       "id": "acceptilatio",
@@ -53777,7 +61791,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "accessorium-sequitur-naturam-rei-cui-accedit",
@@ -53800,7 +61818,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "accidentalia",
@@ -53823,7 +61845,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "accidentalia-feudi",
@@ -53846,7 +61872,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts",
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "accipe-ecclesiam",
@@ -53869,7 +61900,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "accusatio-suspecti-tutoris",
@@ -53892,7 +61927,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "acquisita-et-acquirenda",
@@ -53915,7 +61954,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "actio",
@@ -53938,7 +61981,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Power",
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "actiones-bonae-fidei",
@@ -53961,7 +62009,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Fairness"
+      ],
+      "famous": false
     },
     {
       "id": "actiones-stricti-juris",
@@ -53984,7 +62036,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Fairness",
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "actiones-populares",
@@ -54007,7 +62064,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "actiones-penales",
@@ -54030,7 +62091,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "actio-commodati",
@@ -54053,7 +62118,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "actio-communi-dividundo",
@@ -54076,7 +62145,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "actio-curatelae",
@@ -54099,7 +62172,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "actio-empti",
@@ -54122,7 +62199,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "actio-exercitoria",
@@ -54145,7 +62226,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "actio-expilatae-haereditatis",
@@ -54168,7 +62253,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "actio-familiae-erciscundae",
@@ -54191,7 +62280,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure",
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "actio-finium-regundorum",
@@ -54221,7 +62315,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "actio-institoria",
@@ -54244,7 +62342,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "actio-pauliana",
@@ -54267,7 +62369,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "actio-pigneratitia",
@@ -54290,7 +62396,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts",
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "actio-quanti-minoris",
@@ -54313,7 +62424,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "actio-redhibitoria",
@@ -54336,7 +62451,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "actio-tutelae-vel-curatelae",
@@ -54359,7 +62478,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property",
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "actio-venditi",
@@ -54382,7 +62506,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "actio-contra-defunctum-coepta-continuatur-in-haeredes",
@@ -54405,7 +62533,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure",
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "actor",
@@ -54428,7 +62561,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "actum-et-tractatum",
@@ -54451,7 +62588,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "actus",
@@ -54474,7 +62615,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "actus-animi",
@@ -54497,7 +62642,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "actus-legitimus",
@@ -54520,7 +62669,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "ad-auctoritatem-praestandum",
@@ -54543,7 +62696,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Power"
+      ],
+      "famous": false
     },
     {
       "id": "ad-captum-vulgi",
@@ -54566,7 +62723,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ad-civilem-effectum",
@@ -54589,7 +62750,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ad-convincendam-conscientiam-judicis",
@@ -54612,7 +62777,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "ad-factum-praestandum",
@@ -54642,7 +62811,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "ad-infinitum",
@@ -54672,7 +62845,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ad-levandam-conscientiam",
@@ -54695,7 +62872,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Fairness"
+      ],
+      "famous": false
     },
     {
       "id": "ad-litem",
@@ -54718,7 +62899,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "ad-longum",
@@ -54741,7 +62926,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ad-pares-casus",
@@ -54771,7 +62960,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ad-perpetuam-rei-memoriam",
@@ -54794,7 +62987,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ad-perpetuam-remanentiam",
@@ -54817,7 +63014,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ad-pristinum-statum",
@@ -54840,7 +63041,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ad-reprimendam-improbitatem-hoc-genus-hominum",
@@ -54863,7 +63068,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ad-rimandam-veritatem",
@@ -54886,7 +63095,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ad-sustinenda-onera-matrimonii",
@@ -54909,7 +63122,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "ad-valorem",
@@ -54939,7 +63156,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ad-vitam-aut-culpam",
@@ -54962,7 +63183,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "ad-vitandum-perjurium",
@@ -54985,7 +63210,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "addictio-in-diem",
@@ -55008,7 +63237,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "aditio-haereditatis",
@@ -55031,7 +63264,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "adpromissor",
@@ -55054,7 +63291,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "adscriptitii",
@@ -55077,7 +63318,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "advocatus-ecclesiae",
@@ -55100,7 +63345,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "affinitas-affinitatis",
@@ -55123,7 +63372,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ager-limitatus",
@@ -55146,7 +63399,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "alibi",
@@ -55169,7 +63426,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "alienatio-feudi",
@@ -55192,7 +63453,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "alienatio-feudifirmae-feudifirmarum",
@@ -55215,7 +63480,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "alieni-juris",
@@ -55238,7 +63507,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "alioqui-successurus",
@@ -55261,7 +63534,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "aliqualis-probatio",
@@ -55284,7 +63561,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "aliunde",
@@ -55307,7 +63588,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "allegatio-falsi",
@@ -55330,7 +63615,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "alluvio",
@@ -55353,7 +63642,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "alternis-vicibus",
@@ -55376,7 +63669,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "altius-non-tollendi",
@@ -55399,7 +63696,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "alvei-mutatio",
@@ -55422,7 +63723,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "alveus",
@@ -55445,7 +63750,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ambiguitas-latens-et-ambiguitas-patens",
@@ -55468,7 +63777,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "amicus-curiae",
@@ -55491,7 +63804,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "animo-defamandi",
@@ -55514,7 +63831,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "animo-differendi",
@@ -55537,7 +63858,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "animo-donandi",
@@ -55560,7 +63885,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "animo-obligandi",
@@ -55583,7 +63912,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "animo-remanendi",
@@ -55606,7 +63939,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "animo-revertendi",
@@ -55629,7 +63966,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "animus",
@@ -55652,7 +63993,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "animus-gerendi",
@@ -55675,7 +64020,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "animus-immiscendi-et-adeundi-hereditatem",
@@ -55698,7 +64047,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "animus-injuriandi",
@@ -55721,7 +64074,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "anni-continui",
@@ -55744,7 +64101,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Time"
+      ],
+      "famous": false
     },
     {
       "id": "anni-utiles",
@@ -55767,7 +64128,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Time",
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "annus-deliberandi",
@@ -55797,7 +64163,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Time"
+      ],
+      "famous": false
     },
     {
       "id": "ante-litem-motam",
@@ -55820,7 +64190,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "ante-omnia",
@@ -55843,7 +64217,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ante-redditas-rationes",
@@ -55866,7 +64244,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "antiqua-et-nova",
@@ -55889,7 +64271,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "antiquus-et-novus-extentus",
@@ -55912,7 +64298,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "applicando-singula-singulis",
@@ -55935,7 +64325,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "apud-acta",
@@ -55958,7 +64352,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "aquaeductus",
@@ -55981,7 +64379,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "aquaehaustus",
@@ -56004,7 +64406,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "arrestum-jurisdictionis-fundandae-causa",
@@ -56027,7 +64433,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts",
+        "Power"
+      ],
+      "famous": false
     },
     {
       "id": "arrhae",
@@ -56050,7 +64461,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "arrhae-sponsalitiae",
@@ -56073,7 +64488,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "assignatus-utitur-jure-auctoris",
@@ -56103,7 +64522,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "asyla",
@@ -56126,7 +64549,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "auctor-in-rem-suam",
@@ -56149,7 +64576,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "avizandum",
@@ -56172,7 +64603,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "avulsio",
@@ -56195,7 +64630,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "baratriam-committit-qui-propter-pecuniam-justitiam-baractat",
@@ -56218,7 +64657,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "bellum-inter-duos",
@@ -56241,7 +64684,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "beneficium",
@@ -56264,7 +64711,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "beneficium-cedendarum-actionum",
@@ -56287,7 +64738,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "beneficium-competentiae",
@@ -56310,7 +64765,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "beneficium-divisionis",
@@ -56333,7 +64792,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "beneficium-ordinis",
@@ -56356,7 +64819,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "billa-vera",
@@ -56379,7 +64846,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "bona-castrensia-et-quasi-castrensia",
@@ -56402,7 +64873,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "bona-fide-possessor-in-id-tantum-quod-ad-se-pervenerit-tenetur",
@@ -56432,7 +64907,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Fairness",
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "bona-fides",
@@ -56455,7 +64935,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Fairness"
+      ],
+      "famous": true
     },
     {
       "id": "bona-vacantia",
@@ -56478,7 +64962,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "bonorum-possessor",
@@ -56501,7 +64989,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "breve-testatum",
@@ -56524,7 +65016,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "brevi-manu",
@@ -56547,7 +65043,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "brevitatis-causa",
@@ -56570,7 +65070,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "caeteris-paribus",
@@ -56593,7 +65097,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "canon",
@@ -56616,7 +65124,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property",
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "canon-emphyteuticus",
@@ -56639,7 +65152,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "capaces-doli",
@@ -56662,7 +65179,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "capiendo-securitatem-pro-duplicatione-feudifirmae",
@@ -56685,7 +65206,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property",
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "capitis-diminutio",
@@ -56708,7 +65234,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "casus-amissionis",
@@ -56731,7 +65261,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "casus-fortuitus",
@@ -56754,7 +65288,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Mistakes"
+      ],
+      "famous": false
     },
     {
       "id": "casus-incogitati",
@@ -56777,7 +65315,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "casus-insolitus",
@@ -56800,7 +65342,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "causa-data-causa-non-secuta",
@@ -56823,7 +65369,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "causa-debendi",
@@ -56846,7 +65396,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "causa-et-modus-transferendi-dominii",
@@ -56869,7 +65423,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "cautio-muciana",
@@ -56892,7 +65450,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "cautio-usufructuaria",
@@ -56915,7 +65477,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "census",
@@ -56938,7 +65504,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "certiorari",
@@ -56961,7 +65531,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure",
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "certum-an-et-quantum-debeatur",
@@ -56984,7 +65559,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "cessio-bonorum",
@@ -57007,7 +65586,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "chirographum",
@@ -57030,7 +65613,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "circum-sacra",
@@ -57053,7 +65640,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "citra-causae-cognitionem",
@@ -57076,7 +65667,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "civilis-ratio-civilia-jura-corrumpere-potest-naturalia-non-vero-utique",
@@ -57099,7 +65694,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "civiliter-mortuus",
@@ -57122,7 +65721,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "civitas",
@@ -57145,7 +65748,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Power"
+      ],
+      "famous": false
     },
     {
       "id": "civitatis-amissio",
@@ -57168,7 +65775,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "clare-constat",
@@ -57191,7 +65802,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "clausula-codicillaris",
@@ -57214,7 +65829,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "clausula-tenoris",
@@ -57237,7 +65856,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "cognitionis-causa-tantum",
@@ -57260,7 +65883,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "collatio-bonorum",
@@ -57283,7 +65910,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "collegium",
@@ -57306,7 +65937,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "colonus-partiarius",
@@ -57329,7 +65964,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "comes",
@@ -57352,7 +65991,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Power"
+      ],
+      "famous": false
     },
     {
       "id": "comitas-legum",
@@ -57375,7 +66018,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "commixtio",
@@ -57398,7 +66045,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "commodatum",
@@ -57421,7 +66072,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "commodatum-aestimatum",
@@ -57444,7 +66099,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "commune-forum",
@@ -57467,7 +66126,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure",
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "communes-reipublicae-civitatis-sponsiones",
@@ -57490,7 +66154,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "communi-dividundo",
@@ -57513,7 +66181,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "communia",
@@ -57536,7 +66208,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "communia-praecepta",
@@ -57559,7 +66235,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "communibus-annis",
@@ -57582,7 +66262,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "communio-bonorum",
@@ -57605,7 +66289,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "communis-error",
@@ -57628,7 +66316,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Mistakes"
+      ],
+      "famous": false
     },
     {
       "id": "communis-patria",
@@ -57651,7 +66343,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "comparatio-literarum",
@@ -57674,7 +66370,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "conatus",
@@ -57697,7 +66397,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "concursus-debiti-et-crediti",
@@ -57720,7 +66424,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "condictio",
@@ -57743,7 +66451,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "condictio-indebiti",
@@ -57766,7 +66478,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Mistakes",
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "condictio-ob-turpem-causam",
@@ -57789,7 +66506,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "conductor",
@@ -57812,7 +66533,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "confirmatio-ad-omissa-vel-male-appretiata",
@@ -57835,7 +66560,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "confusio",
@@ -57858,7 +66587,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "conjunctio-animorum",
@@ -57881,7 +66614,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts",
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "conscientia-illaesa",
@@ -57904,7 +66642,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Fairness"
+      ],
+      "famous": false
     },
     {
       "id": "conscientia-rei-alienae",
@@ -57927,7 +66669,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "consortium-vitae",
@@ -57950,7 +66696,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "consuetudines-feudorum",
@@ -57973,7 +66723,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "consuetudo-pro-lege-servatur",
@@ -57996,7 +66750,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "contra-bonos-mores",
@@ -58019,7 +66777,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "contra-executionem",
@@ -58042,7 +66804,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "contra-fidem-tabularum-nuptialium",
@@ -58065,7 +66831,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Fairness",
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "contra-hereditatem-jacentem",
@@ -58088,7 +66859,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "contra-non-producta",
@@ -58111,7 +66886,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "contra-omnes-mortales",
@@ -58134,7 +66913,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "contra-proferentem",
@@ -58157,7 +66940,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "contra-spolium",
@@ -58180,7 +66967,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "contractus-bonae-fidei-et-stricti-juris",
@@ -58203,7 +66994,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Fairness",
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "contrectatae",
@@ -58226,7 +67022,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "contrectatio-rei-alienae",
@@ -58249,7 +67049,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property",
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "copia-peritorum",
@@ -58272,7 +67077,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "copula",
@@ -58295,7 +67104,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "correi-debendi",
@@ -58318,7 +67131,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "correi-credendi",
@@ -58341,7 +67158,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "creditor-dominii",
@@ -58364,7 +67185,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property",
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "crimen-dolo-contrahitur",
@@ -58387,7 +67213,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "crimen-falsi",
@@ -58410,7 +67240,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "crimen-majestatis",
@@ -58433,7 +67267,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "crimen-repetundarum",
@@ -58456,7 +67294,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "crimina-extraordinaria",
@@ -58479,7 +67321,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "cujus-haeredibus-maxime-prospicitur",
@@ -58502,7 +67348,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "culpa",
@@ -58525,7 +67375,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "cultura",
@@ -58548,7 +67402,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "cum-astrictis-multuris",
@@ -58571,7 +67429,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "cum-aucupationibus-venationibus-et-piscationibus",
@@ -58594,7 +67456,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "cum-beneficio-inventarii",
@@ -58624,7 +67490,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "cum-columbis-et-columbariis",
@@ -58647,7 +67517,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "cum-communi-pastura",
@@ -58670,7 +67544,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "cum-cuniculis-cuniculariis",
@@ -58693,7 +67571,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "cum-curiis-earumque-exitibus",
@@ -58716,7 +67598,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "cum-curiis-et-bloodwitis",
@@ -58739,7 +67625,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "cum-decimis-inclusis-et-nunquam-antea-separatis",
@@ -58762,7 +67652,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "cum-domibus-aedificiis",
@@ -58785,7 +67679,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "cum-effectu",
@@ -58808,7 +67706,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "cum-fabrilibus-brasinis-et-brueriis",
@@ -58831,7 +67733,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "cum-fossa-et-furca",
@@ -58854,7 +67760,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts",
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "cum-herezeldis",
@@ -58877,7 +67788,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "cum-libera-et-plena-administratione",
@@ -58900,7 +67815,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Power"
+      ],
+      "famous": false
     },
     {
       "id": "cum-libero-exitu-et-introitu",
@@ -58923,7 +67842,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "cum-maritagio",
@@ -58946,7 +67869,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "cum-molendinis-et-multuris",
@@ -58969,7 +67896,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "cum-nota",
@@ -58992,7 +67923,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "cum-omni-causa",
@@ -59015,7 +67950,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "cum-onere-debitorum-defuncti",
@@ -59038,7 +67977,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "cum-pertinentiis",
@@ -59061,7 +68004,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "cum-piscariis",
@@ -59084,7 +68031,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "cum-silvis",
@@ -59107,7 +68058,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "cum-suo-onere",
@@ -59130,7 +68085,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "cum-titulo",
@@ -59153,7 +68112,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "cum-virginitas-vel-castitas-corrupta-restitui-non-possit",
@@ -59176,7 +68139,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "cura-animarum",
@@ -59199,7 +68166,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "curator-bonis",
@@ -59222,7 +68193,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property",
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "curator-datur-rei",
@@ -59245,7 +68221,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "curia-christianitatis",
@@ -59268,7 +68248,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "currente-termino",
@@ -59291,7 +68275,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "custodiae-causa",
@@ -59314,7 +68302,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "damnosa-aut-lucrosa",
@@ -59337,7 +68329,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "damnum",
@@ -59360,7 +68356,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "damnum-absque-injuria",
@@ -59383,7 +68383,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "damnum-et-interesse",
@@ -59406,7 +68410,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "damnum-fatale",
@@ -59429,7 +68437,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Mistakes"
+      ],
+      "famous": false
     },
     {
       "id": "damnum-infectum",
@@ -59452,7 +68464,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "damnum-injuria-datum",
@@ -59475,7 +68491,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "datus-bonis",
@@ -59498,7 +68518,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "de-alode-parentum",
@@ -59521,7 +68545,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "de-calumnia",
@@ -59544,7 +68572,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "de-causa-in-causam",
@@ -59567,7 +68599,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "de-die-in-diem",
@@ -59590,7 +68626,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "de-facto",
@@ -59613,7 +68653,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "de-fide-instrumentorum",
@@ -59636,7 +68680,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "de-fideli-administratione",
@@ -59659,7 +68707,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "de-futuro",
@@ -59682,7 +68734,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Time"
+      ],
+      "famous": false
     },
     {
       "id": "de-judicio-sisti",
@@ -59712,7 +68768,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "de-jure",
@@ -59735,7 +68795,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "de-jure-communi",
@@ -59758,7 +68822,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "de-libero-homine-exhibendo",
@@ -59781,7 +68849,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "de-liquido-in-liquidum",
@@ -59804,7 +68876,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "de-lucranda-dote",
@@ -59827,7 +68903,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "de-me",
@@ -59850,7 +68930,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "de-momento-in-momentum",
@@ -59873,7 +68957,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "de-morte-antecessoris",
@@ -59896,7 +68984,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "de-munere-regio",
@@ -59919,7 +69011,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "de-non-alienando",
@@ -59942,7 +69038,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "de-non-alienando-sine-consensu-superiorum",
@@ -59965,7 +69065,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "de-non-contrahendo-debitum",
@@ -59988,7 +69092,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "de-novo",
@@ -60011,7 +69119,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "de-novodamus",
@@ -60041,7 +69153,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "de-plano",
@@ -60064,7 +69180,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "de-praxi",
@@ -60087,7 +69207,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "de-presenti",
@@ -60110,7 +69234,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "de-recenti",
@@ -60133,7 +69261,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "de-rei-gestae-veritate",
@@ -60156,7 +69288,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "de-solemnitate",
@@ -60179,7 +69315,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "de-statu-defunctorum",
@@ -60202,7 +69342,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "debita-fundi",
@@ -60225,7 +69369,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "debiti-et-crediti-contributio",
@@ -60248,7 +69396,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "debito-tempore",
@@ -60271,7 +69423,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "debitorem-locupletem-esse",
@@ -60294,7 +69450,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "debitum-fructuum",
@@ -60317,7 +69477,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "debitum-in-presenti-solvendum-in-futuro",
@@ -60340,7 +69504,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "debitum-reale",
@@ -60363,7 +69531,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "debitum-subesse",
@@ -60386,7 +69558,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "decennalis-et-triennalis-possessor-non-tenetur-docere-de-titulo",
@@ -60409,7 +69585,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "decimae-garbales",
@@ -60432,7 +69612,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "decimae-inclusae",
@@ -60455,7 +69639,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "decimae-rectoriae",
@@ -60478,7 +69666,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "decimae-vicariae",
@@ -60501,7 +69693,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "decreta",
@@ -60524,7 +69720,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure",
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "deductis-debitis",
@@ -60547,7 +69748,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "delegatio",
@@ -60570,7 +69775,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Power"
+      ],
+      "famous": false
     },
     {
       "id": "destinatione",
@@ -60593,7 +69802,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "dicis-causa",
@@ -60616,7 +69829,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "dies-cedit-et-dies-venit",
@@ -60639,7 +69856,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "dies-interpellat-pro-homine",
@@ -60662,7 +69883,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "diligentia-media",
@@ -60685,7 +69910,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "do-ut-des-do-ut-facias",
@@ -60708,7 +69937,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "dolo-circumventus",
@@ -60731,7 +69964,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "dolose",
@@ -60754,7 +69991,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "dolus",
@@ -60777,7 +70018,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "dolus-incidens",
@@ -60800,7 +70045,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "dominium",
@@ -60823,7 +70072,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "dominium-directum",
@@ -60846,7 +70099,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "dominium-eminens",
@@ -60869,7 +70126,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "dominium-utile",
@@ -60892,7 +70153,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "dominus-directus",
@@ -60915,7 +70180,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "dominus-litis",
@@ -60938,7 +70207,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property",
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "dominus-omnium-bonorum",
@@ -60961,7 +70235,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "donatio-inter-virum-et-uxorem",
@@ -60984,7 +70262,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "donatio-mortis-causa",
@@ -61007,7 +70289,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "donatio-propter-nuptias",
@@ -61030,7 +70316,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property",
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "donatio-velata",
@@ -61053,7 +70344,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "dos",
@@ -61076,7 +70371,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "dubii-juris",
@@ -61099,7 +70398,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "dummodo-vassalli-conditio-non-sit-deterior",
@@ -61122,7 +70425,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "duorum-pluriumve-in-idem-placitum-consensus-et-conventio-pactum-est",
@@ -61145,7 +70452,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "durante-furore",
@@ -61168,7 +70479,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "durior-sors",
@@ -61191,7 +70506,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "e-contra",
@@ -61221,7 +70540,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "eadem-persona-cum-defuncto",
@@ -61244,7 +70567,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "edicta",
@@ -61267,7 +70594,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Power"
+      ],
+      "famous": false
     },
     {
       "id": "edictum-perpetuum",
@@ -61290,7 +70621,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ejusdem-generis",
@@ -61313,7 +70648,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": true
     },
     {
       "id": "ejusdem-negotii",
@@ -61336,7 +70675,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "electio-est-creditoris",
@@ -61359,7 +70702,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "electio-est-debitoris",
@@ -61382,7 +70729,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "emphyteusis",
@@ -61405,7 +70756,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property",
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "emptio-venditio",
@@ -61428,7 +70784,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "eo-ipso",
@@ -61451,7 +70811,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "eo-nomine",
@@ -61474,7 +70838,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "errore-lapsus",
@@ -61497,7 +70865,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Mistakes"
+      ],
+      "famous": false
     },
     {
       "id": "essentialia-feudi",
@@ -61520,7 +70892,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "et-sequentes-paginae",
@@ -61543,7 +70919,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "etiam-causa-non-cognita",
@@ -61566,7 +70946,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "etiam-in-articulo-mortis",
@@ -61589,7 +70973,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ex-adverso",
@@ -61612,7 +71000,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ex-auditu",
@@ -61635,7 +71027,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "ex-bonis-maternis",
@@ -61658,7 +71054,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property",
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "ex-bonis-paternis",
@@ -61681,7 +71082,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property",
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "ex-bono-et-aequo",
@@ -61704,7 +71110,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Fairness",
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ex-capite-doli",
@@ -61734,7 +71145,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "ex-capite-inhibitionis",
@@ -61757,7 +71172,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ex-capite-interdictionis",
@@ -61780,7 +71199,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ex-capite-lecti",
@@ -61803,7 +71226,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ex-capite-minorennitatis-et-laesionis",
@@ -61826,7 +71253,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Time"
+      ],
+      "famous": false
     },
     {
       "id": "ex-causa-lucrativa",
@@ -61849,7 +71280,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ex-certa-scientia",
@@ -61872,7 +71307,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ex-comitate",
@@ -61895,7 +71334,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ex-continenti",
@@ -61925,7 +71368,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ex-contractu",
@@ -61948,7 +71395,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts",
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ex-culpa-levissima",
@@ -61971,7 +71423,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ex-debito-naturali",
@@ -61994,7 +71450,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "ex-defectu-juris",
@@ -62017,7 +71477,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ex-defectu-natalium",
@@ -62040,7 +71504,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ex-delectu-familiae",
@@ -62063,7 +71531,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ex-delicto",
@@ -62086,7 +71558,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "ex-dolo",
@@ -62109,7 +71585,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "ex-eo-quod-plerumque-fit",
@@ -62132,7 +71612,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ex-aequitate",
@@ -62155,7 +71639,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Fairness"
+      ],
+      "famous": false
     },
     {
       "id": "ex-eventu",
@@ -62178,7 +71666,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ex-facie",
@@ -62201,7 +71693,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "ex-facto-enim-jus-oritur",
@@ -62236,7 +71732,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ex-figura-verborum",
@@ -62259,7 +71759,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ex-fraude-creditorum",
@@ -62282,7 +71786,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "ex-ingenio",
@@ -62305,7 +71813,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "ex-instrumentis-de-novo-repertis",
@@ -62328,7 +71840,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ex-intervallo",
@@ -62351,7 +71867,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ex-jure-naturae",
@@ -62374,7 +71894,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ex-justa-causa",
@@ -62397,7 +71921,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ex-justitia",
@@ -62420,7 +71948,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "ex-lege",
@@ -62443,7 +71975,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ex-locato",
@@ -62466,7 +72002,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "ex-maleficio",
@@ -62489,7 +72029,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "ex-mandato",
@@ -62512,7 +72056,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Power"
+      ],
+      "famous": false
     },
     {
       "id": "ex-mora-debitoris",
@@ -62535,7 +72083,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Time"
+      ],
+      "famous": false
     },
     {
       "id": "ex-natura",
@@ -62558,7 +72110,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ex-natura-feudi",
@@ -62581,7 +72137,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ex-natura-rei",
@@ -62604,7 +72164,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ex-nobili-officio",
@@ -62627,7 +72191,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Fairness"
+      ],
+      "famous": false
     },
     {
       "id": "ex-officio",
@@ -62650,7 +72218,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Power"
+      ],
+      "famous": false
     },
     {
       "id": "ex-paritate-rationis",
@@ -62673,7 +72245,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ex-pietate",
@@ -62696,7 +72272,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ex-post-facto",
@@ -62719,7 +72299,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Time"
+      ],
+      "famous": true
     },
     {
       "id": "ex-proprio-motu",
@@ -62742,7 +72326,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ex-qua-persona-quis-lucrum-capit-ejus-factum-praestare-debet",
@@ -62765,7 +72353,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "ex-re",
@@ -62788,7 +72380,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ex-reverentia-maritali",
@@ -62811,7 +72407,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "ex-sua-natura",
@@ -62834,7 +72434,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "exceptio-litiscontestatae",
@@ -62857,7 +72461,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "exceptio-rei-judicatae",
@@ -62880,7 +72488,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "excludendo-fiscum-et-relictam",
@@ -62903,7 +72515,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family",
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "exempli-gratia",
@@ -62926,7 +72543,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "exercitor",
@@ -62949,7 +72570,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "expressio-falsi",
@@ -62972,7 +72597,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "expromissor",
@@ -62995,7 +72624,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "extra-commercium",
@@ -63018,7 +72651,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "extra-curtem-domini",
@@ -63041,7 +72678,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts",
+        "Power"
+      ],
+      "famous": false
     },
     {
       "id": "extra-familiam",
@@ -63064,7 +72706,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "extra-ordinem",
@@ -63087,7 +72733,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "extra-praesentiam-mariti",
@@ -63110,7 +72760,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "extra-territorium-judicis",
@@ -63133,7 +72787,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "faciendo-vobis-quod-de-jure-facere-debet",
@@ -63156,7 +72814,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "facio-ut-des-facio-ut-facias",
@@ -63179,7 +72841,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "factum-imprestabile",
@@ -63202,7 +72868,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "factum-proprium",
@@ -63225,7 +72895,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "familia",
@@ -63248,7 +72922,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "feuda",
@@ -63271,7 +72949,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "feuda-ad-instar-patrimoniorum-sunt-redacta",
@@ -63294,7 +72976,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "feuda-pecuniae",
@@ -63317,7 +73003,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "feuda-soldatae",
@@ -63340,7 +73030,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "feudum-antiquum",
@@ -63363,7 +73057,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "feudum-burgale",
@@ -63386,7 +73084,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "feudum-ex-camera-aut-cavena",
@@ -63409,7 +73111,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "feudum-francum",
@@ -63432,7 +73138,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "feudum-militare",
@@ -63455,7 +73165,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "feudum-nominis",
@@ -63478,7 +73192,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "feudum-novum",
@@ -63501,7 +73219,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "feudum-rectum",
@@ -63524,7 +73246,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "feudum-simplex",
@@ -63547,7 +73273,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "feudum-talliatum",
@@ -63570,7 +73300,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "fiat-ut-petitur",
@@ -63593,7 +73327,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ficta-traditio",
@@ -63616,7 +73354,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "fictio-brevis-manus",
@@ -63639,7 +73381,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "fictio-juris",
@@ -63662,7 +73408,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "fideicommissa",
@@ -63685,7 +73435,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "fideicommissarium-feudum",
@@ -63708,7 +73462,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "fidejussor",
@@ -63731,7 +73489,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "fidelitatis-sacramentum",
@@ -63754,7 +73516,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "fidem-facere-judici",
@@ -63777,7 +73543,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "filiifamilias",
@@ -63800,7 +73570,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "fiscus",
@@ -63823,7 +73597,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "flagrante-crimine",
@@ -63846,7 +73624,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "flumen",
@@ -63869,7 +73651,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "foedata",
@@ -63892,7 +73678,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "foenus-nauticum",
@@ -63915,7 +73705,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "forma-verborum",
@@ -63938,7 +73732,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "formula",
@@ -63961,7 +73759,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "forum-competens",
@@ -63984,7 +73786,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "fovere-consimilem-causam",
@@ -64007,7 +73813,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "fructus-civiles",
@@ -64030,7 +73840,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "fructus-rei-alienae",
@@ -64053,7 +73867,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "functus-officio",
@@ -64076,7 +73894,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Power"
+      ],
+      "famous": false
     },
     {
       "id": "fundo-annexa",
@@ -64099,7 +73921,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "furtum",
@@ -64122,7 +73948,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "garba",
@@ -64145,7 +73975,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "gestio-pro-haerede",
@@ -64168,7 +74002,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "gleba",
@@ -64191,7 +74029,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "gleba-terrae",
@@ -64214,7 +74056,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "granum-crescens",
@@ -64237,7 +74083,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "grassum",
@@ -64260,7 +74110,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Time",
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "gratia-mandatarii",
@@ -64283,7 +74138,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Power"
+      ],
+      "famous": false
     },
     {
       "id": "habili-modo",
@@ -64306,7 +74165,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "habilis-causa-transferendi-dominii",
@@ -64329,7 +74192,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts",
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "haeredes-nati-et-facti",
@@ -64352,7 +74220,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "haeredes-necessarii",
@@ -64375,7 +74247,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "haeredes-proximi-et-remotiores",
@@ -64398,7 +74274,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "haeredes-sui",
@@ -64421,7 +74301,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "haeredibus-et-assignatis-quibuscunque",
@@ -64444,7 +74328,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "haereditas",
@@ -64467,7 +74355,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "haereditas-jacens",
@@ -64490,7 +74382,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "haereditas-paterna",
@@ -64513,7 +74409,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "haeres",
@@ -64536,7 +74436,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "haeres-actu",
@@ -64559,7 +74463,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "haeres-fiduciarius-or-fideicommissarius",
@@ -64585,7 +74493,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "haeres-in-mobilibus",
@@ -64608,7 +74520,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "hinc-inde",
@@ -64631,7 +74547,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "hoc-intuitu",
@@ -64654,7 +74574,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "hoc-loco",
@@ -64677,7 +74601,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "hoc-nomine",
@@ -64700,7 +74628,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "hoc-ordine",
@@ -64723,7 +74655,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "hoc-titulo",
@@ -64746,7 +74682,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "hoc-voce",
@@ -64769,7 +74709,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "homicidium-in-rixa",
@@ -64792,7 +74736,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "honeste-vivere",
@@ -64815,7 +74763,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Fairness"
+      ],
+      "famous": false
     },
     {
       "id": "id-est",
@@ -64838,7 +74790,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "id-quod-prius-fuit-voluntatis-postea-fit-necessitatis",
@@ -64861,7 +74817,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "id-tantum-possumus-quod-de-jure-possumus",
@@ -64896,7 +74856,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ignoramus",
@@ -64919,7 +74883,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Mistakes"
+      ],
+      "famous": false
     },
     {
       "id": "ignorantia-facti",
@@ -64942,7 +74910,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Mistakes"
+      ],
+      "famous": false
     },
     {
       "id": "ignorantia-juris",
@@ -64965,7 +74937,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Mistakes"
+      ],
+      "famous": false
     },
     {
       "id": "impedimentum-rebus-agendis",
@@ -64988,7 +74964,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "imperium-merum",
@@ -65011,7 +74991,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt",
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "imperium-mixtum",
@@ -65034,7 +75019,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Power"
+      ],
+      "famous": false
     },
     {
       "id": "in-acquirenda-possessione",
@@ -65057,7 +75046,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "in-alode",
@@ -65080,7 +75073,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "in-apicibus-juris",
@@ -65103,7 +75100,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "in-arbitrio-alieno",
@@ -65126,7 +75127,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "in-arbitrio-judicis",
@@ -65149,7 +75154,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "in-aemulationem",
@@ -65172,7 +75181,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "in-aemulationem-vicini",
@@ -65195,7 +75208,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "in-aequo",
@@ -65218,7 +75235,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Fairness"
+      ],
+      "famous": false
     },
     {
       "id": "in-bonis",
@@ -65241,7 +75262,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "in-bonis-defuncti",
@@ -65264,7 +75289,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "in-campo",
@@ -65287,7 +75316,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "in-causa",
@@ -65310,7 +75343,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "in-clientela",
@@ -65333,7 +75370,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "in-commendam",
@@ -65356,7 +75397,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "in-commercio-licet-decipere",
@@ -65379,7 +75424,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "in-communi-forma",
@@ -65402,7 +75451,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "in-computo",
@@ -65425,7 +75478,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "in-confinio-majoris-aetatis",
@@ -65448,7 +75505,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Time"
+      ],
+      "famous": false
     },
     {
       "id": "in-confinio-minoris-aetatis",
@@ -65471,7 +75532,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Time"
+      ],
+      "famous": false
     },
     {
       "id": "in-consequentiam",
@@ -65494,7 +75559,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "in-corporibus-sed-non-in-quantitatibus",
@@ -65517,7 +75586,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "in-cursu-diligentiae",
@@ -65540,7 +75613,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "in-cursu-rebellionis",
@@ -65563,7 +75640,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "in-damno-vitando",
@@ -65586,7 +75667,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "in-dei-nomine",
@@ -65609,7 +75694,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property",
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "in-detrimentum-animi",
@@ -65632,7 +75722,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "in-dote-aestimata",
@@ -65655,7 +75749,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "in-dubio",
@@ -65678,7 +75776,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "in-dubio-pro-innocentia-respondendum-est",
@@ -65701,7 +75803,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "in-dubio-pro-possessore-respondendum-est",
@@ -65724,7 +75830,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "in-duriorem-sortem",
@@ -65754,7 +75864,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "in-essentialibus",
@@ -65777,7 +75891,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "in-facie-ecclesiae",
@@ -65800,7 +75918,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "in-faciendo",
@@ -65823,7 +75945,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "in-facto-proprio",
@@ -65846,7 +75972,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "in-favorem",
@@ -65869,7 +75999,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "in-fine",
@@ -65892,7 +76026,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "in-forma-delicti",
@@ -65915,7 +76053,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "in-forma-pauperis",
@@ -65938,7 +76080,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "in-forma-specifica",
@@ -65961,7 +76107,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "in-foro-contentioso",
@@ -65986,7 +76136,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "in-fraudem",
@@ -66009,7 +76163,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "in-fructu",
@@ -66032,7 +76190,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "in-gremio",
@@ -66055,7 +76217,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "in-gremio-juris",
@@ -66078,7 +76244,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "in-haereditate-jacente",
@@ -66101,7 +76271,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "in-hoc-statu",
@@ -66124,7 +76298,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "in-iis-quae-sunt-merae-facultatis-nunquam-praescribitur",
@@ -66147,7 +76325,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Time"
+      ],
+      "famous": false
     },
     {
       "id": "in-initialibus",
@@ -66170,7 +76352,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "in-initio-litis",
@@ -66200,7 +76386,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "in-ipso-termino",
@@ -66223,7 +76413,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "in-judicio-possessorio",
@@ -66253,7 +76447,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "in-jure",
@@ -66276,7 +76474,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "in-lecto",
@@ -66299,7 +76501,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "in-lecto-aegritudinis",
@@ -66322,7 +76528,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "in-liberam-baroniam",
@@ -66345,7 +76555,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "in-liberam-regalitatem",
@@ -66368,7 +76582,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "in-libero-sochagio",
@@ -66391,7 +76609,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "in-linea-recta",
@@ -66414,7 +76636,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "in-litem",
@@ -66437,7 +76663,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "in-lucro-captando",
@@ -66467,7 +76697,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "in-majorem-cautelam",
@@ -66490,7 +76724,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "in-majorem-evidentiam",
@@ -66513,7 +76751,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "in-mala-fide",
@@ -66536,7 +76778,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Fairness"
+      ],
+      "famous": false
     },
     {
       "id": "in-medio",
@@ -66559,7 +76805,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property",
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "in-meditatione-fugae",
@@ -66589,7 +76840,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "in-modum-probationis",
@@ -66612,7 +76867,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "in-nudis-finibus-contractus",
@@ -66635,7 +76894,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "in-nudis-terminis",
@@ -66658,7 +76921,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts",
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "in-obligatione",
@@ -66681,7 +76949,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "in-odium",
@@ -66704,7 +76976,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "in-pari-casu",
@@ -66727,7 +77003,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "in-patiendo",
@@ -66750,7 +77030,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "in-patrimonio-principis",
@@ -66773,7 +77057,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Power"
+      ],
+      "famous": false
     },
     {
       "id": "in-pendente",
@@ -66796,7 +77084,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "in-perpetuam",
@@ -66819,7 +77111,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "in-perpetuam-commendam",
@@ -66842,7 +77138,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "in-pessima-fide",
@@ -66872,7 +77172,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "in-petitorio",
@@ -66895,7 +77199,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "in-poenam",
@@ -66918,7 +77226,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "in-potestate-patris",
@@ -66941,7 +77253,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "in-potestate-viri",
@@ -66964,7 +77280,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "in-presentia-dominorum",
@@ -66987,7 +77307,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "in-privato-patrimonio",
@@ -67010,7 +77334,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "in-procinctu",
@@ -67033,7 +77361,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "in-proximo-gradu",
@@ -67056,7 +77388,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "in-publica-custodia",
@@ -67079,7 +77415,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "in-puram-eleemosynam",
@@ -67102,7 +77442,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "in-quantum-locupletiores-facti-sumus-ex-damno-alterius",
@@ -67125,7 +77469,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "in-quantum-lucratus-est",
@@ -67148,7 +77496,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "in-quibus-inficiando-lis-crescit",
@@ -67171,7 +77523,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "in-re-mercatoria",
@@ -67194,7 +77550,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "in-re-propria",
@@ -67217,7 +77577,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "in-rebus-litigiosis",
@@ -67240,7 +77604,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "in-rem-suam",
@@ -67263,7 +77631,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "in-rem-versum",
@@ -67286,7 +77658,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "in-retentis",
@@ -67309,7 +77685,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "in-rigore-juris",
@@ -67332,7 +77712,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "in-rixa",
@@ -67355,7 +77739,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "in-sacris",
@@ -67378,7 +77766,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "in-solidum",
@@ -67401,7 +77793,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "in-solutum",
@@ -67424,7 +77820,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "in-spe",
@@ -67447,7 +77847,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "in-subsidium",
@@ -67470,7 +77874,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "in-suo-genere",
@@ -67493,7 +77901,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "in-suo-ordine",
@@ -67516,7 +77928,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "in-thesi",
@@ -67539,7 +77955,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "in-toto",
@@ -67562,7 +77982,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "in-transitu",
@@ -67585,7 +78009,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "in-tuto",
@@ -67608,7 +78036,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "in-utero",
@@ -67631,7 +78063,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "incerto-patre",
@@ -67654,7 +78090,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "inchoatum",
@@ -67677,7 +78117,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "incidenter",
@@ -67700,7 +78144,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "incrementa",
@@ -67723,7 +78171,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "indebiti-solutio",
@@ -67746,7 +78198,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "induciae-legales",
@@ -67769,7 +78225,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "inest-de-jure",
@@ -67792,7 +78252,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "infamia-facti",
@@ -67815,7 +78279,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "infamia-juris",
@@ -67838,7 +78306,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "infantiae-proximus",
@@ -67861,7 +78333,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "infeudatio",
@@ -67884,7 +78360,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ingenui",
@@ -67907,7 +78387,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "inhaerere-jurisdictioni",
@@ -67930,7 +78414,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts",
+        "Power"
+      ],
+      "famous": false
     },
     {
       "id": "initialia-testimonii",
@@ -67953,7 +78442,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "injuria",
@@ -67976,7 +78469,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "innovata-lite-dependente",
@@ -67999,7 +78496,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "inspectio-corporis",
@@ -68022,7 +78523,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "instantia-perit",
@@ -68045,7 +78550,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "institor",
@@ -68068,7 +78577,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "instrumenta-noviter-reperta",
@@ -68091,7 +78604,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "inter-conjunctas-personas",
@@ -68114,7 +78631,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "inter-eosdem",
@@ -68137,7 +78658,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "inter-naturalia-feudi",
@@ -68160,7 +78685,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "inter-regalia",
@@ -68183,7 +78712,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Power"
+      ],
+      "famous": false
     },
     {
       "id": "inter-rusticos",
@@ -68206,7 +78739,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "inter-virum-et-uxorem",
@@ -68229,7 +78766,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "inter-vivos",
@@ -68252,7 +78793,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "interim-dominus",
@@ -68275,7 +78820,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "intra-familiam",
@@ -68298,7 +78847,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "intra-triduum",
@@ -68321,7 +78874,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "intuitu-matrimonii",
@@ -68344,7 +78901,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "intuitu-mortis",
@@ -68367,7 +78928,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "intus-habet",
@@ -68390,7 +78955,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence",
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "inurit-labem-realem",
@@ -68413,7 +78983,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "invecta-et-illata",
@@ -68436,7 +79010,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "invito-debitore",
@@ -68459,7 +79037,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "invito-superiore",
@@ -68482,7 +79064,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "ipso-jure",
@@ -68505,7 +79091,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ipsum-corpus",
@@ -68528,7 +79118,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "is-qui-dolo-malo-desiit-possidere-pro-possessore-habetur",
@@ -68564,7 +79158,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "is-qui-omnino-desipit",
@@ -68587,7 +79185,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "iter",
@@ -68610,7 +79212,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "jacere-telum-voluntatis-est-ferire-quem-nolueris-fortunae",
@@ -68633,7 +79239,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "jactus-lapilli",
@@ -68656,7 +79266,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "jactus-mercium-navis-levandae-causa",
@@ -68679,7 +79293,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "jactus-retis",
@@ -68702,7 +79320,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "judicatum-solvi",
@@ -68725,7 +79347,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "judices-dati",
@@ -68748,7 +79374,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "judices-pedanei",
@@ -68771,7 +79401,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "jura-fixa",
@@ -68794,7 +79428,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "juramento",
@@ -68817,7 +79455,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "juratores",
@@ -68840,7 +79482,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "jure-accretionis",
@@ -68863,7 +79509,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "jure-devolutionis",
@@ -68886,7 +79536,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "jure-proprio",
@@ -68916,7 +79570,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "jure-sanguinis",
@@ -68939,7 +79597,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "juri-sanguinis-nunquam-praescribitur",
@@ -68962,7 +79624,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Time",
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "juris-divini",
@@ -68985,7 +79652,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "juris-privati",
@@ -69008,7 +79679,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "juris-publici",
@@ -69031,7 +79706,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "jurisdictio-contentiosa",
@@ -69054,7 +79733,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts",
+        "Power"
+      ],
+      "famous": false
     },
     {
       "id": "jurisdictio-in-consentientes",
@@ -69077,7 +79761,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "jurisdictionis-fundandae-causa",
@@ -69100,7 +79788,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts",
+        "Power"
+      ],
+      "famous": false
     },
     {
       "id": "jurisdictionis-voluntariae",
@@ -69130,7 +79823,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts",
+        "Power"
+      ],
+      "famous": false
     },
     {
       "id": "jurisprudentia",
@@ -69153,7 +79851,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "jus",
@@ -69176,7 +79878,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "jus-accrescendi",
@@ -69199,7 +79905,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "jus-ad-rem",
@@ -69222,7 +79932,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "jus-antiquum",
@@ -69245,7 +79959,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "jus-apparentiae",
@@ -69268,7 +79986,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "jus-civile",
@@ -69291,7 +80013,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "jus-coronae",
@@ -69314,7 +80040,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Power",
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "jus-crediti",
@@ -69337,7 +80068,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "jus-devolutum",
@@ -69360,7 +80095,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "jus-dominio-proximum",
@@ -69383,7 +80122,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property",
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "jus-exigendi",
@@ -69406,7 +80150,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "jus-gentium",
@@ -69429,7 +80177,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "jus-gladii",
@@ -69452,7 +80204,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "jus-incorporale",
@@ -69475,7 +80231,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "jus-individuum",
@@ -69498,7 +80258,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "jus-in-re",
@@ -69521,7 +80285,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "jus-mariti",
@@ -69544,7 +80312,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family",
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "jus-nobilius",
@@ -69567,7 +80340,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "jus-non-decrescendi",
@@ -69590,7 +80367,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "jus-novum",
@@ -69613,7 +80394,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "jus-obligationis",
@@ -69636,7 +80421,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "jus-pascendi-pecoris",
@@ -69659,7 +80448,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "jus-persequendi-in-judicio-quod-sibi-debetur",
@@ -69682,7 +80475,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts",
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "jus-pignoris",
@@ -69705,7 +80503,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property",
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "jus-praetorium",
@@ -69728,7 +80531,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "jus-praeventionis",
@@ -69751,7 +80558,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "jus-quaesitum",
@@ -69774,7 +80585,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "jus-quaesitum-tertio",
@@ -69797,7 +80612,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "jus-regale",
@@ -69820,7 +80639,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "jus-relictae",
@@ -69843,7 +80666,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family",
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "jus-representationis",
@@ -69866,7 +80694,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "jus-retinendi-et-insistendi",
@@ -69889,7 +80721,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "jus-sibi-dicere",
@@ -69912,7 +80748,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "jus-tertii",
@@ -69935,7 +80775,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "jus-utendi-fruendi",
@@ -69958,7 +80802,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "justitia",
@@ -69981,7 +80829,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "labes-realis-quae-rei-inhaeret",
@@ -70004,7 +80856,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "laesio-pietatis",
@@ -70027,7 +80883,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "lapsus-bonis",
@@ -70050,7 +80910,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "latori-praesentium",
@@ -70073,7 +80937,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "latu-sensu",
@@ -70096,7 +80964,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "legatum-generis",
@@ -70119,7 +80991,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "legatum-liberationis",
@@ -70142,7 +81018,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "legatum-nominis",
@@ -70165,7 +81045,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts",
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "legatum-per-universitatem",
@@ -70195,7 +81080,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "legatum-quantitatis",
@@ -70218,7 +81107,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "legatum-rei-alienae",
@@ -70241,7 +81134,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "legitima-potestas",
@@ -70264,7 +81161,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Power"
+      ],
+      "famous": false
     },
     {
       "id": "legitima-successio",
@@ -70287,7 +81188,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "legitimo-modo",
@@ -70310,7 +81215,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "legitimum-tempus-restitutionis",
@@ -70333,7 +81242,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Time"
+      ],
+      "famous": false
     },
     {
       "id": "lenocinium",
@@ -70356,7 +81269,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "leonina-societas",
@@ -70379,7 +81296,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "leviora-delicta",
@@ -70402,7 +81323,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "levis-exceptio-excusat-a-spolio",
@@ -70425,7 +81350,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "lex-commissoria",
@@ -70448,7 +81377,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "lex-contractus",
@@ -70471,7 +81404,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "lex-domicilii",
@@ -70501,7 +81438,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "lex-feudi",
@@ -70524,7 +81465,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "lex-fori",
@@ -70547,7 +81492,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "lex-loci-contractus",
@@ -70570,7 +81519,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "lex-rei-sitae",
@@ -70593,7 +81546,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "lex-rhodia-de-jactu",
@@ -70616,7 +81573,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "lex-talionis",
@@ -70639,7 +81600,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "liberatio-nominis",
@@ -70662,7 +81627,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "liberis-nascituris",
@@ -70685,7 +81654,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "libertini",
@@ -70708,7 +81681,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ligia-et-non-ligia",
@@ -70731,7 +81708,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "lis-alibi-pendens",
@@ -70754,7 +81735,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "lis-est-sopita-lis-est-finita",
@@ -70780,7 +81765,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "lis-pendens",
@@ -70803,7 +81792,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": true
     },
     {
       "id": "litem-suam-facere",
@@ -70826,7 +81819,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "litis-ordinatio",
@@ -70849,7 +81846,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "locatio",
@@ -70872,7 +81873,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "locator",
@@ -70895,7 +81900,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "loco-facti-non-praestabilis-vel-non-praestiti-succedit-damnum-et-interesse",
@@ -70918,7 +81927,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "loco-parentis",
@@ -70941,7 +81954,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "loco-rerum-immobilium",
@@ -70964,7 +81981,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "loco-tutoris",
@@ -70987,7 +82008,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "locupletari-cum-damno-alterius",
@@ -71010,7 +82035,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "locus-contractus",
@@ -71033,7 +82062,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "locus-delicti",
@@ -71056,7 +82089,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "locus-poenitentiae",
@@ -71079,7 +82116,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "locus-rei-sitae",
@@ -71102,7 +82143,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "luce-clarius",
@@ -71127,7 +82172,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "lucratus",
@@ -71150,7 +82199,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "lucrum-cessans-aut-damnum-emergens",
@@ -71173,7 +82226,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "magister-navis",
@@ -71196,7 +82253,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "magistratus-majores",
@@ -71219,7 +82280,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "majorennitati-proximus",
@@ -71242,7 +82307,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Time"
+      ],
+      "famous": false
     },
     {
       "id": "malitiis-hominum-non-est-indulgendum",
@@ -71265,7 +82334,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "malum-in-se",
@@ -71288,7 +82361,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "malum-prohibitum",
@@ -71311,7 +82388,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "manifestum",
@@ -71334,7 +82415,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "manu-aliena",
@@ -71357,7 +82442,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "manu-militari",
@@ -71380,7 +82469,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "maritagium",
@@ -71403,7 +82496,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "materna-maternis",
@@ -71426,7 +82523,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property",
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "matrimonium-ipsum",
@@ -71449,7 +82551,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "media-concludendi",
@@ -71472,7 +82578,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "media-sententia",
@@ -71495,7 +82605,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "medio-tempore",
@@ -71518,7 +82632,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "medium-impedimentum",
@@ -71541,7 +82659,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "mendicatorie",
@@ -71564,7 +82686,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "merx-et-pretium",
@@ -71587,7 +82713,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "messis-sementem-sequitur",
@@ -71610,7 +82740,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "metus-causa",
@@ -71633,7 +82767,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "miles",
@@ -71656,7 +82794,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "minor-non-tenetur-placitare-super-hereditate-paterna",
@@ -71679,7 +82821,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "minor-tenetur-in-quantum-locupletior-factus",
@@ -71702,7 +82848,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "mitiores-poenae-nobis-semper-placuere",
@@ -71725,7 +82875,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "moderamen-inculpatae-tutelae",
@@ -71748,7 +82902,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "modica-differentia",
@@ -71771,7 +82929,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "modus-habilis",
@@ -71794,7 +82956,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "modus-transferendi-dominii",
@@ -71817,7 +82983,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "modus-vacandi",
@@ -71840,7 +83010,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "moliturae",
@@ -71863,7 +83037,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "mora",
@@ -71886,7 +83064,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Time"
+      ],
+      "famous": false
     },
     {
       "id": "morandae-solutionis-causa",
@@ -71909,7 +83091,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "morbus-sonticus",
@@ -71932,7 +83118,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "more-burgi",
@@ -71955,7 +83145,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property",
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "morte-donantis-donatio-confirmatur",
@@ -71978,7 +83173,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "morte-mandatoris-periit-mandatum",
@@ -72001,7 +83200,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Power"
+      ],
+      "famous": false
     },
     {
       "id": "mortis-causa",
@@ -72024,7 +83227,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "mortuus-sasit-vivum",
@@ -72047,7 +83254,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "multa-impediunt-matrimonium-contrahendum-quae-non-dirimunt-contractum",
@@ -72070,7 +83281,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "munera-publica",
@@ -72093,7 +83308,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "municipia",
@@ -72116,7 +83335,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "mutua-petitio",
@@ -72139,7 +83362,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "mutuum",
@@ -72162,7 +83389,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "nam-scire-debet-cum-quo-contrahit",
@@ -72197,7 +83428,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "nasciturus",
@@ -72220,7 +83455,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "natis-et-nascituris",
@@ -72243,7 +83482,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "nativi",
@@ -72266,7 +83509,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "naturalia-feudi",
@@ -72289,7 +83536,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "nautae-caupones-stabularii",
@@ -72312,7 +83563,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ne-conjuges-mutuo-amore-se-invicem-spolient",
@@ -72342,7 +83597,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "ne-dominia-rerum-sint-incerta-neve-lites-sint-perpetuae",
@@ -72365,7 +83624,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "ne-urbs-ruinis-deformetur",
@@ -72388,7 +83651,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "nec-cum-sacco-adire-debet",
@@ -72411,7 +83678,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "nec-manifestum",
@@ -72434,7 +83705,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "necessitate-juris",
@@ -72457,7 +83732,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "necessitate-precepti-sed-non-necessitate-medii",
@@ -72480,7 +83759,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "negotiorum-gestor",
@@ -72503,7 +83786,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Power"
+      ],
+      "famous": false
     },
     {
       "id": "nemo-potest-immittere-in-alienum",
@@ -72526,7 +83813,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "nemo-potest-sibi-mutare-causam-possessionis",
@@ -72549,7 +83840,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "nexus",
@@ -72572,7 +83867,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "nexus-realis",
@@ -72595,7 +83894,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "nisi-aliud-convenerit",
@@ -72618,7 +83921,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "nisi-cum-sua-conditione-et-causa",
@@ -72641,7 +83948,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "nobile-officium",
@@ -72664,7 +83975,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "nomen-juris",
@@ -72687,7 +84002,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "nomen-universitatis",
@@ -72710,7 +84029,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "nomina-debitorum",
@@ -72733,7 +84056,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "nominandus",
@@ -72756,7 +84083,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "nominatim",
@@ -72779,7 +84110,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "nomine-albae-firmae",
@@ -72802,7 +84137,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "nomine-damni",
@@ -72825,7 +84164,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "nomine-dotis",
@@ -72848,7 +84191,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "nomine-feudifirmae",
@@ -72871,7 +84218,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "non-compos-mentis",
@@ -72894,7 +84245,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "non-constat",
@@ -72917,7 +84272,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "non-creditur-referenti-nisi-constet-de-relato",
@@ -72940,7 +84299,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "non-entia",
@@ -72963,7 +84326,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "non-memini",
@@ -72986,7 +84353,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "non-officiendi-luminibus-vel-prospectui",
@@ -73009,7 +84380,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "non-pars-substantiae-sive-fundi-sed-accidens",
@@ -73032,7 +84407,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Mistakes",
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "non-repugnantia",
@@ -73055,7 +84435,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "non-utendo",
@@ -73078,7 +84462,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "notabilis-excessus",
@@ -73101,7 +84489,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "nova-causa-obligationis",
@@ -73124,7 +84516,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "nova-debita",
@@ -73147,7 +84543,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "novalia",
@@ -73170,7 +84570,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "novatio",
@@ -73193,7 +84597,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "nuda-patientia",
@@ -73216,7 +84624,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "nudum-officium",
@@ -73239,7 +84651,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Power"
+      ],
+      "famous": false
     },
     {
       "id": "nudum-pactum",
@@ -73262,7 +84678,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "nulla-persona",
@@ -73285,7 +84705,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "nulla-sasina-nulla-terra",
@@ -73308,7 +84732,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "nummi-pupillares",
@@ -73331,7 +84759,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "nunc-valent-et-quantum-valuerunt-tempore-pacis",
@@ -73361,7 +84793,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "nunciatio-novi-operis",
@@ -73384,7 +84820,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "nunquam-concluditur-in-falso",
@@ -73407,7 +84847,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence",
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "nuptiales-tabulae",
@@ -73430,7 +84875,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "ob-contingentiam",
@@ -73453,7 +84902,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ob-defectum-haeredis",
@@ -73476,7 +84929,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "ob-metum-perjurii",
@@ -73499,7 +84956,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "ob-non-solutum-canonem",
@@ -73522,7 +84983,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "ob-pias-causas",
@@ -73545,7 +85010,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ob-reverentiam-personae-et-metum-perjurii",
@@ -73568,7 +85037,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "ob-turpem-causam",
@@ -73591,7 +85064,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "obaeratus",
@@ -73614,7 +85091,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "obiter-dictum",
@@ -73637,7 +85118,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "obligatio-literarum",
@@ -73660,7 +85145,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "obtorto-collo",
@@ -73683,7 +85172,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "officium-virile",
@@ -73706,7 +85199,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Power"
+      ],
+      "famous": false
     },
     {
       "id": "omne-quod-in-se-erat",
@@ -73729,7 +85226,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "omne-verbum-de-ore-fideli-cadit-in-debitum",
@@ -73752,7 +85253,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "omni-exceptione-major",
@@ -73775,7 +85280,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "omnia-grana-crescentia",
@@ -73798,7 +85307,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "omnium-bonorum",
@@ -73821,7 +85334,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "onera-realia",
@@ -73844,7 +85361,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "oneris-ferendi",
@@ -73867,7 +85388,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "onus-probandi",
@@ -73890,7 +85415,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": true
     },
     {
       "id": "ope-et-consilio",
@@ -73913,7 +85442,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ope-exceptionis",
@@ -73936,7 +85469,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "optima-fide",
@@ -73959,7 +85496,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "opus-manufactum",
@@ -73982,7 +85523,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "pactum",
@@ -74005,7 +85550,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "pactum-de-assedatione-facienda-et-ipsa-assedatio-aequiparantur",
@@ -74028,7 +85577,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "pactum-de-non-petendo",
@@ -74051,7 +85604,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "pactum-de-quota-litis",
@@ -74074,7 +85631,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "pactum-de-retrovendendo",
@@ -74097,7 +85658,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "pactum-donationis",
@@ -74120,7 +85685,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "pactum-illicitum",
@@ -74143,7 +85712,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "pactum-legis-commissoriae",
@@ -74166,7 +85739,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "pactum-legis-commissoriae-in-pignoribus",
@@ -74189,7 +85766,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "pactum-liberatorium",
@@ -74212,7 +85793,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "paraphernalia",
@@ -74235,7 +85820,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "parata-executio",
@@ -74258,7 +85847,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "pares-curiae",
@@ -74283,7 +85876,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "pari-passu",
@@ -74306,7 +85903,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "paries-oneri-ferundo-uti-nunc-est-ita-sit",
@@ -74329,7 +85930,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "pars-contractus",
@@ -74352,7 +85957,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "pars-ejusdem-negotii",
@@ -74375,7 +85984,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "pars-judicis",
@@ -74398,7 +86011,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "parte-inaudita",
@@ -74421,7 +86038,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Fairness"
+      ],
+      "famous": false
     },
     {
       "id": "parte-non-comparente",
@@ -74444,7 +86065,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "partes-beneficii",
@@ -74467,7 +86092,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "partes-rei-sunt-favorabiliores",
@@ -74490,7 +86119,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "particeps-fraudis",
@@ -74513,7 +86146,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "pater-patriae",
@@ -74536,7 +86173,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "paterna-paternis",
@@ -74559,7 +86200,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "patrem-sequitur-sua-proles",
@@ -74582,7 +86227,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "patria-potestas",
@@ -74605,7 +86254,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "patronum-faciunt-dos-aedificatio-fundus",
@@ -74628,7 +86281,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "peculium",
@@ -74651,7 +86308,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "pendente-lite",
@@ -74674,7 +86335,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "pendente-processu",
@@ -74697,7 +86362,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "penuria-peritorum",
@@ -74720,7 +86389,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "penuria-testium",
@@ -74743,7 +86416,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "per-aes-et-libram",
@@ -74766,7 +86443,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "per-ambages",
@@ -74789,7 +86470,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "per-aversionem",
@@ -74812,7 +86497,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "per-capita",
@@ -74835,7 +86524,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "per-collationem-bonorum",
@@ -74858,7 +86551,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "per-equipollens",
@@ -74881,7 +86578,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "per-expressum",
@@ -74904,7 +86605,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "per-incuriam",
@@ -74927,7 +86632,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Mistakes"
+      ],
+      "famous": false
     },
     {
       "id": "per-membra-curiae",
@@ -74950,7 +86659,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "per-modum-exceptionis",
@@ -74973,7 +86686,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "per-modum-gratiae",
@@ -74996,7 +86713,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "per-modum-justitiae",
@@ -75019,7 +86740,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "per-modum-simplicis-querelae",
@@ -75042,7 +86767,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "per-rescriptum-principis",
@@ -75065,7 +86794,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "per-saltum",
@@ -75088,7 +86821,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "per-se",
@@ -75111,7 +86848,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "per-subsequens-matrimonium",
@@ -75134,7 +86875,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "per-tacitam-reconventionem",
@@ -75157,7 +86902,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "per-tacitam-relocationem",
@@ -75180,7 +86929,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "per-universitatem",
@@ -75203,7 +86956,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "per-venditionis-donationis-cessionis-vel-commutationis-titulum",
@@ -75226,7 +86983,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "percepti-sed-non-consumpti",
@@ -75249,7 +87010,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "perceptio",
@@ -75272,7 +87037,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "peremptoria-litis-et-causae",
@@ -75295,7 +87064,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "perficere-susceptum-munus",
@@ -75318,7 +87091,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Power"
+      ],
+      "famous": false
     },
     {
       "id": "periculo-petentis",
@@ -75341,7 +87118,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "periculum",
@@ -75364,7 +87145,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "perimere-causam",
@@ -75387,7 +87172,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "persona-dignior",
@@ -75410,7 +87199,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "persona-illustris",
@@ -75433,7 +87226,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "persona-praedilecta",
@@ -75456,7 +87253,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "persona-standi-in-judicio",
@@ -75479,7 +87280,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "personae-miserabiles",
@@ -75502,7 +87307,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "personali-exceptione",
@@ -75525,7 +87334,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "personali-objectione",
@@ -75548,7 +87361,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "pignus",
@@ -75571,7 +87388,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "pignus-praetorium",
@@ -75594,7 +87415,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "placuit-regi-et-concilio-suo",
@@ -75617,7 +87442,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Power"
+      ],
+      "famous": false
     },
     {
       "id": "plebiscitum",
@@ -75640,7 +87469,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "pleno-jure",
@@ -75663,7 +87496,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "plenum-dominium",
@@ -75686,7 +87523,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "pluris-petitio",
@@ -75709,7 +87550,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "plus-enim-valet-quod-agitur-quam-quod-simulate-concipitur",
@@ -75732,7 +87577,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "plus-petendo-tempore",
@@ -75755,7 +87604,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "plus-quam-tolerabile",
@@ -75778,7 +87631,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "poena-ordinaria",
@@ -75801,7 +87658,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "pondere-numero-et-mensura",
@@ -75824,7 +87685,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "popularis",
@@ -75847,7 +87712,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "portionibus-haereditariis",
@@ -75870,7 +87739,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "posse-comitatus",
@@ -75893,7 +87766,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Power",
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "possessio-bona-fide",
@@ -75916,7 +87794,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Fairness",
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "possessio-mala-fide",
@@ -75939,7 +87822,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property",
+        "Fairness"
+      ],
+      "famous": false
     },
     {
       "id": "possidere",
@@ -75962,7 +87850,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "post-contractum-debitum",
@@ -75985,7 +87877,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "post-litem-motam",
@@ -76008,7 +87904,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "post-tantum-tempus",
@@ -76031,7 +87931,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "potestas-gladii",
@@ -76054,7 +87958,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Power"
+      ],
+      "famous": false
     },
     {
       "id": "potestas-maritalis",
@@ -76077,7 +87985,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "praeceptio-haereditatis",
@@ -76100,7 +88012,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "praecipuum",
@@ -76123,7 +88039,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "praedium",
@@ -76146,7 +88066,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "praedium-urbanum",
@@ -76169,7 +88093,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "praematura-diligentia",
@@ -76192,7 +88120,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "praeposita-negotiis-vel-rebus-domesticis",
@@ -76215,7 +88147,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "praepositor",
@@ -76238,7 +88174,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "praepositura",
@@ -76261,7 +88201,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Power"
+      ],
+      "famous": false
     },
     {
       "id": "praepositus-negotiis",
@@ -76284,7 +88228,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "praepositus-negotiis-societatis",
@@ -76307,7 +88255,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "praescriptio-fori",
@@ -76330,7 +88282,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "praescriptis-verbis",
@@ -76353,7 +88309,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "praesentibus-post-proximum-terminum-minime-valituris",
@@ -76376,7 +88336,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "praestatio-culpa-levis",
@@ -76399,7 +88363,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "praeter-dotem",
@@ -76422,7 +88390,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "praevento-termino",
@@ -76445,7 +88417,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "precarium",
@@ -76468,7 +88444,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "preceptum-amissionis-superioritatis",
@@ -76491,7 +88471,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "prescriptio-longissimi-temporis",
@@ -76514,7 +88498,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Time"
+      ],
+      "famous": false
     },
     {
       "id": "presumendum-est-pro-libertate",
@@ -76537,7 +88525,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence",
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "presumptio-hominis-vel-judicis",
@@ -76560,7 +88553,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence",
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "presumptio-juris",
@@ -76583,7 +88581,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "presumptio-juris-et-de-jure",
@@ -76606,7 +88608,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "presumptione",
@@ -76629,7 +88635,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "pretium-affectionis",
@@ -76652,7 +88662,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "pretium-periculi",
@@ -76675,7 +88689,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "primo-fronte",
@@ -76698,7 +88716,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "primo-loco",
@@ -76721,7 +88743,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "primo-venienti",
@@ -76744,7 +88770,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "primus-actus-judicii-est-judicis-approbatorius",
@@ -76767,7 +88797,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure",
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "privae-leges",
@@ -76790,7 +88825,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "pro-bono-publico",
@@ -76813,7 +88852,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "pro-confesso",
@@ -76836,7 +88879,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "pro-forma",
@@ -76859,7 +88906,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "pro-hac-vice",
@@ -76882,7 +88933,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Power"
+      ],
+      "famous": false
     },
     {
       "id": "pro-indiviso",
@@ -76905,7 +88960,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "pro-loco-et-tempore",
@@ -76928,7 +88987,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "pro-mutuum",
@@ -76951,7 +89014,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "pro-non-adjecto",
@@ -76974,7 +89041,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "pro-non-scripto",
@@ -76997,7 +89068,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "pro-omni-alio-onere",
@@ -77020,7 +89095,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "pro-parte",
@@ -77043,7 +89122,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "pro-privato-commodo",
@@ -77066,7 +89149,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "pro-quantitate-haereditatis-et-temporis",
@@ -77089,7 +89176,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "pro-rata",
@@ -77112,7 +89203,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "pro-rata-itineris",
@@ -77135,7 +89230,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "pro-re-nata",
@@ -77158,7 +89257,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "pro-servitio-burgali",
@@ -77181,7 +89284,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "pro-tanto",
@@ -77204,7 +89311,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "pro-tempore",
@@ -77227,7 +89338,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "pro-tribunali",
@@ -77250,7 +89365,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "probabilis-causa-litigandi",
@@ -77273,7 +89392,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "probatio-probata",
@@ -77296,7 +89419,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "procurationes-ad-resignandam-in-favorem",
@@ -77319,7 +89446,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "procuratorio-nomine",
@@ -77342,7 +89473,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "propriis-manibus",
@@ -77365,7 +89500,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "propter-commodum-curiae",
@@ -77388,7 +89527,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "propter-curam-et-culturam",
@@ -77411,7 +89554,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "propter-fragilitatem-sexus",
@@ -77434,7 +89581,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "propter-ingratitudinem",
@@ -77457,7 +89608,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "propter-majorem-securitatem",
@@ -77480,7 +89635,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "propter-negligentiam-haeredis-jus-suum-non-prosequentis",
@@ -77503,7 +89662,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "propter-rem-ipsam-non-habitam",
@@ -77526,7 +89689,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "prorogatio-de-loco-in-locum",
@@ -77549,7 +89716,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts",
+        "Power"
+      ],
+      "famous": false
     },
     {
       "id": "prorogatio-de-tempore-in-tempus",
@@ -77572,7 +89744,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts",
+        "Power"
+      ],
+      "famous": false
     },
     {
       "id": "protestatio-contraria-facto",
@@ -77595,7 +89772,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "provisio-hominis-non-tollit-provisionem-legis",
@@ -77618,7 +89799,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "provisione-hominis",
@@ -77641,7 +89826,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "provisione-legis",
@@ -77664,7 +89853,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "proximus-pubertati",
@@ -77687,7 +89880,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "puberes",
@@ -77710,7 +89907,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "pure",
@@ -77733,7 +89934,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "qua",
@@ -77756,7 +89961,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quadriennium-utile",
@@ -77779,7 +89988,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "quae-cadit-in-virum-constantem",
@@ -77802,7 +90015,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quae-cadunt-in-non-causam",
@@ -77825,7 +90042,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quae-functionem-recipiunt",
@@ -77848,7 +90069,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Power"
+      ],
+      "famous": false
     },
     {
       "id": "quae-non-mente-sed-manu-tenentur",
@@ -77871,7 +90096,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quae-non-recipiunt-functionem",
@@ -77894,7 +90123,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Power"
+      ],
+      "famous": false
     },
     {
       "id": "quae-perimunt-causam",
@@ -77917,7 +90150,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "quae-sapiunt-delictum",
@@ -77940,7 +90177,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "quae-servando-servari-nequeunt",
@@ -77963,7 +90204,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quae-solum-deum-habent-ultorem",
@@ -77986,7 +90231,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "quae-sunt-in-patrimonio-nostro",
@@ -78009,7 +90258,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "quae-temporalia-ad-agendum-sunt-perpetua-ad-excipiendum",
@@ -78032,7 +90285,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "quae-transeunt-per-commercium",
@@ -78055,7 +90312,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quaequidem",
@@ -78078,7 +90339,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quaeritur",
@@ -78101,7 +90366,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quamdiu-sustinuit-istam-furiositatem",
@@ -78124,7 +90393,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quamprimum",
@@ -78147,7 +90420,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quandocunque",
@@ -78170,7 +90447,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quandocunque-defecerit",
@@ -78193,7 +90474,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quantum",
@@ -78216,7 +90501,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quantum-et-quale",
@@ -78239,7 +90528,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quantum-meruit",
@@ -78262,7 +90555,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quarta-trebellianica",
@@ -78285,7 +90582,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "quarum-natura-est-ut-aliae-aliarum-ejusdem-generis-rerum-vice-fungantur",
@@ -78308,7 +90609,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quasi-feudum",
@@ -78331,7 +90636,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "querela-inofficiosi-testamenti",
@@ -78354,7 +90663,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "questio-voluntatis",
@@ -78377,7 +90690,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "qui-consulto-dat-quod-non-debebat-praesumitur-donare",
@@ -78400,7 +90717,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence",
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "qui-justus-esse-debet",
@@ -78423,7 +90745,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "qui-prius-jus-suum-insinuaverit-preferetur",
@@ -78446,7 +90772,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "qui-suum-recipit-licet-a-non-debitore-non-tenetur-restituere",
@@ -78469,7 +90799,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "qui-utuntur-communi-jure-gentium",
@@ -78492,7 +90826,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quia-emptores",
@@ -78515,7 +90853,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quia-ita-lex-scripta-est",
@@ -78538,7 +90880,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quia-succedunt-in-universum-jus-quod-defunctus-habuit",
@@ -78561,7 +90907,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quibus-deficientibus",
@@ -78584,7 +90934,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quibus-non-existentibus",
@@ -78607,7 +90961,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quid-actum-est",
@@ -78630,7 +90988,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quid-juratum-est",
@@ -78653,7 +91015,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "quid-juris",
@@ -78676,7 +91042,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quid-pro-quo",
@@ -78699,7 +91069,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": true
     },
     {
       "id": "quilibet-titulus-excusat-a-spolio",
@@ -78722,7 +91096,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quoad-civilia",
@@ -78745,7 +91123,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quoad-creditoremdebitorem",
@@ -78768,7 +91150,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "quoad-excessum",
@@ -78791,7 +91177,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quoad-fiscum",
@@ -78814,7 +91204,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quoad-maritum",
@@ -78837,7 +91231,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "quoad-mobilia",
@@ -78860,7 +91258,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "quoad-non-executa",
@@ -78883,7 +91285,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quoad-potest",
@@ -78906,7 +91312,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quoad-reliquum",
@@ -78929,7 +91339,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quoad-sacra",
@@ -78952,7 +91366,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quoad-valet-seipsum",
@@ -78975,7 +91393,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quoad-valorem",
@@ -78998,7 +91420,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quod-meum-est-sine-me-alienum-fieri-nequit",
@@ -79021,7 +91447,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "quod-natura-omnia-animalia-docuit",
@@ -79044,7 +91474,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quod-naturaliter-inesse-debet-praesumitur",
@@ -79067,7 +91501,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "quod-non-in-coetu-nec-vociferatione-dicitur-id-infamandi-causa-dictum",
@@ -79090,7 +91528,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quod-salvum-fore-receperint",
@@ -79113,7 +91555,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quod-statim-liquidari-potest-pro-jam-liquido-habetur",
@@ -79136,7 +91582,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quod-tibi-fieri-non-vis-alteri-ne-feceris",
@@ -79159,7 +91609,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quodammodo-jurisdictionis-voluntariae",
@@ -79182,7 +91636,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts",
+        "Power"
+      ],
+      "famous": false
     },
     {
       "id": "quomodo-desiit-possidere",
@@ -79205,7 +91664,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "quorum-bonorum",
@@ -79228,7 +91691,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quorum-usus-consistit-in-abusu",
@@ -79251,7 +91718,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quot-articuli-tot-libelli",
@@ -79274,7 +91745,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "quota",
@@ -79297,7 +91772,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "rapina",
@@ -79320,7 +91799,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "ratio-decidendi",
@@ -79343,7 +91826,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ratio-scientiae",
@@ -79366,7 +91853,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ratione-causae",
@@ -79389,7 +91880,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ratione-contractus",
@@ -79412,7 +91907,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "ratione-delicti",
@@ -79435,7 +91934,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "ratione-domicilii",
@@ -79458,7 +91961,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ratione-incidentiae",
@@ -79481,7 +91988,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ratione-originis",
@@ -79504,7 +92015,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ratione-privilegii",
@@ -79527,7 +92042,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ratione-rei-sitae",
@@ -79550,7 +92069,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "ratione-suspecti-judicis",
@@ -79573,7 +92096,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "re-verbis-literis-consensu",
@@ -79596,7 +92123,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "rebus-ipsis-et-factis",
@@ -79619,7 +92150,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "receptator",
@@ -79642,7 +92177,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "reddendo",
@@ -79665,7 +92204,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "regalem-habens-dignitatem",
@@ -79688,7 +92231,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "regalia",
@@ -79711,7 +92258,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Power",
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "regiam-majestatem",
@@ -79734,7 +92286,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Power"
+      ],
+      "famous": false
     },
     {
       "id": "rei-depositae-proprietas-apud-deponentem-manet-sed-et-possessio",
@@ -79757,7 +92313,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence",
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "rei-interventus",
@@ -79780,7 +92341,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "rei-suae-providus",
@@ -79803,7 +92368,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "rei-vindicatio",
@@ -79826,7 +92395,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "relegatio",
@@ -79849,7 +92422,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "rem-pupilli-salvam-fore",
@@ -79872,7 +92449,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "remediis-praetoriis",
@@ -79895,7 +92476,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "remedium-extraordinarium",
@@ -79918,7 +92503,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "remissio-injuriae",
@@ -79941,7 +92530,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "remotis-testibus",
@@ -79964,7 +92557,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "renovatio",
@@ -79987,7 +92584,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "reo-absente",
@@ -80010,7 +92611,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "reo-praesente",
@@ -80033,7 +92638,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "res-aliena",
@@ -80056,7 +92665,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "res-aliena-scienter-legata",
@@ -80079,7 +92692,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "res-communes",
@@ -80102,7 +92719,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "res-fit-inempta",
@@ -80125,7 +92746,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "res-gesta",
@@ -80148,7 +92773,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "res-judicata",
@@ -80171,7 +92800,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": true
     },
     {
       "id": "res-litigiosa",
@@ -80194,7 +92827,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "res-merae-facultatis",
@@ -80217,7 +92854,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "res-non-est-integra",
@@ -80240,7 +92881,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "res-nullius",
@@ -80263,7 +92908,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "res-publicae",
@@ -80286,7 +92935,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property",
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "res-religiosa",
@@ -80309,7 +92963,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "res-sua",
@@ -80332,7 +92990,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "res-universitatis",
@@ -80355,7 +93017,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "rescripta",
@@ -80378,7 +93044,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "respondentia",
@@ -80401,7 +93071,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "restitutio-in-integrum",
@@ -80424,7 +93098,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "retenta-possessione",
@@ -80447,7 +93125,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "retractus-feudalis",
@@ -80470,7 +93152,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "retro",
@@ -80493,7 +93179,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "rex-statuit-per-commune-concilium",
@@ -80516,7 +93206,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Power"
+      ],
+      "famous": false
     },
     {
       "id": "ripae-muniendae-causa",
@@ -80539,7 +93233,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "rustica-et-urbana",
@@ -80562,7 +93260,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "sacramenta-puberum-sunt-servanda",
@@ -80585,7 +93287,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "salva-substantia",
@@ -80608,7 +93314,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "salvam-fecit-totius-pignoris-causam",
@@ -80631,7 +93341,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "salvo-jure-cujuslibet",
@@ -80654,7 +93368,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "sanae-mentis",
@@ -80677,7 +93395,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "sancire",
@@ -80700,7 +93422,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "sapiens-naturam-delicti",
@@ -80723,7 +93449,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "sciens-et-prudens",
@@ -80746,7 +93476,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "scire-et-scire-debere-aequiparantur-in-jure",
@@ -80769,7 +93503,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "scripto",
@@ -80792,7 +93530,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "scripto-vel-juramento",
@@ -80815,7 +93557,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence",
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "se-defendendo",
@@ -80838,7 +93585,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "secundum-allegata-et-probata",
@@ -80861,7 +93612,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "secundum-bonum-et-aequum",
@@ -80884,7 +93639,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Fairness"
+      ],
+      "famous": false
     },
     {
       "id": "secundum-chartam-conficiendam",
@@ -80907,7 +93666,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "secundum-legem-domicilii-vel-loci-contractus",
@@ -80930,7 +93693,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "secundum-materiam-subjectam",
@@ -80953,7 +93720,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "secundum-tenorem-chartae-confectae",
@@ -80976,7 +93747,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "secundum-vires-hereditatis",
@@ -80999,7 +93774,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "secundum-vires-inventarii",
@@ -81022,7 +93801,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "sede-vacante",
@@ -81045,7 +93828,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "semel-baro-semper-baro",
@@ -81068,7 +93855,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "semel-prelatus-semper-prelatus",
@@ -81091,7 +93882,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "semiplena-probatio",
@@ -81114,7 +93909,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "senatusconsultum",
@@ -81137,7 +93936,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "sententia-contra-minorem-indefensum-lata-nulla-est",
@@ -81160,7 +93963,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "sententia-voluntatis",
@@ -81183,7 +93990,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "separatim",
@@ -81206,7 +94017,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "separatio-tori",
@@ -81229,7 +94044,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "separatum-tenementum",
@@ -81252,7 +94071,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "seriatim",
@@ -81275,7 +94098,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "servitia-solita-et-consueta",
@@ -81298,7 +94125,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "servitii-praestatio",
@@ -81321,7 +94152,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "si-aliquid-sapit",
@@ -81344,7 +94179,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "si-constet-de-persona",
@@ -81380,7 +94219,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "si-deprehendatur",
@@ -81403,7 +94246,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "si-deventum-sit-ad-actum-maleficio-proximum",
@@ -81426,7 +94273,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "si-malitia-suppleat-aetatem",
@@ -81467,7 +94318,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "si-petatur-tantum",
@@ -81490,7 +94345,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "si-sine-liberis-decesserit",
@@ -81513,7 +94372,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "si-sit-incompos-mentis-fatuus-et-naturaliter-idiota",
@@ -81536,7 +94399,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "si-sit-incompos-mentis-prodigus-et-furiosus-viz-qui-nec-tempus-nec-modum-impensarum-habet-sed-bona-dilacerando-profundit",
@@ -81559,7 +94426,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "si-sit-legitimae-aetatis",
@@ -81582,7 +94453,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "sibi-imputet",
@@ -81605,7 +94480,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "sibi-invigilare",
@@ -81628,7 +94507,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "simplex-commendatio-non-obligat",
@@ -81651,7 +94534,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "simul-et-semel",
@@ -81674,7 +94561,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "sine-animo-remanendi",
@@ -81697,7 +94588,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "sine-animo-revertendi",
@@ -81720,7 +94615,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "sine-cura-et-cultura",
@@ -81743,7 +94642,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "sine-decreto",
@@ -81766,7 +94669,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "sine-fraude",
@@ -81789,7 +94696,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Fairness",
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "sine-pacto",
@@ -81812,7 +94724,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "sine-quibus-funus-honeste-duci-non-potest",
@@ -81835,7 +94751,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "sine-quo-non",
@@ -81858,7 +94778,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "sine-vi-aut-dolo",
@@ -81881,7 +94805,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "singuli-in-solidum",
@@ -81904,7 +94832,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "societas",
@@ -81927,7 +94859,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "socii",
@@ -81950,7 +94886,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "socius-criminis",
@@ -81973,7 +94913,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "sola-superviventia",
@@ -81996,7 +94940,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "solatium",
@@ -82019,7 +94967,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "solertia",
@@ -82042,7 +94994,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "solo-animo",
@@ -82065,7 +95021,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "spe-numerandae-pecuniae",
@@ -82088,7 +95048,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "species-facti",
@@ -82111,7 +95075,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "spes-obligationis",
@@ -82134,7 +95102,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "spes-successionis",
@@ -82157,7 +95129,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "spondet-peritiam-artis-et-imperitia-culpae-enumeratur",
@@ -82192,7 +95168,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "sponsalia-de-futuro",
@@ -82215,7 +95195,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts",
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "sponsiones-ludicrae",
@@ -82238,7 +95223,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "sponte",
@@ -82261,7 +95250,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "spreta-authoritate-judicis",
@@ -82284,7 +95277,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Power",
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "spurii",
@@ -82307,7 +95305,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "squalor-carceris",
@@ -82330,7 +95332,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "squalor-morbi",
@@ -82353,7 +95359,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "stante-matrimonio",
@@ -82376,7 +95386,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "status",
@@ -82399,7 +95413,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "stillicidium",
@@ -82422,7 +95440,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "stilus-curiae",
@@ -82445,7 +95467,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure",
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "stipulatio",
@@ -82468,7 +95495,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "stipulatio-sponsalitia",
@@ -82491,7 +95522,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "stricti-juris",
@@ -82521,7 +95556,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "strictissimi-interpretationis",
@@ -82544,7 +95583,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "sua-potestas",
@@ -82567,7 +95610,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Power"
+      ],
+      "famous": false
     },
     {
       "id": "sub-colore-officii",
@@ -82590,7 +95637,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "sub-cura-mariti",
@@ -82613,7 +95664,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "sub-modo",
@@ -82636,7 +95691,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "subfeudum",
@@ -82659,7 +95718,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "subreptione-vel-obreptione",
@@ -82682,7 +95745,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "subsequente-copula",
@@ -82705,7 +95772,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "subsidiarie",
@@ -82728,7 +95799,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "substitutio-exemplaris",
@@ -82751,7 +95826,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "sui-juris",
@@ -82774,7 +95853,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts",
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "suo-periculo",
@@ -82797,7 +95881,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "super-aliquam-partem-fundi",
@@ -82820,7 +95908,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "super-attentatis-aut-innovatis-lite-dependente",
@@ -82843,7 +95935,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "super-eisdem-deductis",
@@ -82866,7 +95962,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "super-jure-naturae-alendi-liberos",
@@ -82889,7 +95989,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "supersedere",
@@ -82912,7 +96016,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "supplendo-vices",
@@ -82935,7 +96043,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "suppressio-veri",
@@ -82958,7 +96070,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "surrogatum",
@@ -82981,7 +96097,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "suum-cuique-tribuere",
@@ -83004,7 +96124,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Fairness"
+      ],
+      "famous": false
     },
     {
       "id": "tacere-per-quadriennium-utile",
@@ -83027,7 +96151,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Time"
+      ],
+      "famous": false
     },
     {
       "id": "talis-qualis",
@@ -83050,7 +96178,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "tam-facti-quam-animi",
@@ -83073,7 +96205,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "tanquam-bonus-vir",
@@ -83096,7 +96232,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "tanquam-dominus",
@@ -83119,7 +96259,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "tanquam-in-libello",
@@ -83142,7 +96286,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "tanquam-interim-dominus",
@@ -83165,7 +96313,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "tanquam-optimum-maximum",
@@ -83188,7 +96340,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "tanquam-praescriptum-quantum-possessum",
@@ -83211,7 +96367,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "tanquam-quilibet",
@@ -83234,7 +96394,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "tantum-et-tale",
@@ -83257,7 +96421,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "temere-jurantes-super-assisam",
@@ -83280,7 +96448,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Evidence"
+      ],
+      "famous": false
     },
     {
       "id": "tempestive",
@@ -83303,7 +96475,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "tempus-continuum",
@@ -83326,7 +96502,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "tempus-utile",
@@ -83349,7 +96529,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "tenendas",
@@ -83372,7 +96556,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "termini-habiles",
@@ -83395,7 +96583,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "termini-sanctorum",
@@ -83418,7 +96610,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "terminus-a-quo",
@@ -83441,7 +96637,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "terminus-ad-quem",
@@ -83464,7 +96664,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "tertia",
@@ -83487,7 +96691,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "tertia-rationabilis",
@@ -83510,7 +96718,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "tertium-quid",
@@ -83533,7 +96745,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "testatio-mentis",
@@ -83556,7 +96772,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "tigni-immittendi",
@@ -83579,7 +96799,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "titius-haeres-esto",
@@ -83602,7 +96826,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "titulo-singulari",
@@ -83625,7 +96853,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "titulo-universali",
@@ -83648,7 +96880,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "titulus-transferendi-dominii",
@@ -83671,7 +96907,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "toties-quoties",
@@ -83694,7 +96934,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "toto-genere",
@@ -83717,7 +96961,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "tractus-futuri-temporis",
@@ -83740,7 +96988,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "traditionibus-et-usucapionibus-non-nudis-pactis-transferuntur-rerum-dominia",
@@ -83763,7 +97015,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property",
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "trado-tibi-ecclesiam",
@@ -83786,7 +97043,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "transeunt-cum-universitate",
@@ -83809,7 +97070,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "triennalis-pacificus-possessor-beneficii-est-inde-securus",
@@ -83832,7 +97097,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "tutor-datur-personae",
@@ -83855,7 +97124,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "tutor-praesumitur-intus-habere-ante-redditas-rationes",
@@ -83878,7 +97151,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "tutor-rem-pupilli-emere-non-potest",
@@ -83901,7 +97178,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family",
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "tutores-ad-lites",
@@ -83924,7 +97206,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "tutores-testamentarii-legitimi-et-dativi",
@@ -83947,7 +97233,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "tutorio-nomine",
@@ -83970,7 +97260,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "tutus-accessus-non-fuit",
@@ -83993,7 +97287,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "typographum",
@@ -84016,7 +97314,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "uberrima-fides",
@@ -84039,7 +97341,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Fairness"
+      ],
+      "famous": true
     },
     {
       "id": "ubi-aberat-animus-foenerandi",
@@ -84062,7 +97368,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ubi-defunctus-habuit-domicilium",
@@ -84085,7 +97395,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ubi-dies-cessit-licet-nondum-venerit",
@@ -84108,7 +97422,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "ubi-dolus-dedit-causam-contractui",
@@ -84138,7 +97456,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Guilt"
+      ],
+      "famous": false
     },
     {
       "id": "ubi-lex-deest-praetor-supplet",
@@ -84161,7 +97483,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ultimo-loco",
@@ -84184,7 +97510,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ultimus-haeres",
@@ -84207,7 +97537,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "ultra-fines-mandati",
@@ -84230,7 +97564,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Power"
+      ],
+      "famous": false
     },
     {
       "id": "ultra-petita",
@@ -84253,7 +97591,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ultra-valorem",
@@ -84276,7 +97618,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ultra-vires",
@@ -84299,7 +97645,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Power"
+      ],
+      "famous": true
     },
     {
       "id": "ultra-vires-compromissi",
@@ -84322,7 +97672,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Power"
+      ],
+      "famous": false
     },
     {
       "id": "ultra-vires-inventarii",
@@ -84345,7 +97699,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Power"
+      ],
+      "famous": false
     },
     {
       "id": "una-cum-multuris-omnium-terrarum-intra-parochiam",
@@ -84368,7 +97726,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "unaquaeque-gleba-servit",
@@ -84391,7 +97753,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "unde-vi",
@@ -84414,7 +97780,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "unico-contextu",
@@ -84437,7 +97807,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "universitas",
@@ -84460,7 +97834,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Time",
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "universum-jus",
@@ -84483,7 +97862,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "unum-quid",
@@ -84506,7 +97889,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "usque-ad-sententiam",
@@ -84529,7 +97916,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Courts"
+      ],
+      "famous": false
     },
     {
       "id": "usucapio",
@@ -84552,7 +97943,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Time",
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "usura",
@@ -84575,7 +97971,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "usura-manifesta",
@@ -84598,7 +97998,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "usura-velata",
@@ -84621,7 +98025,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "usus",
@@ -84644,7 +98052,12 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property",
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ut-sortiantur-effectum",
@@ -84667,7 +98080,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ut-supra",
@@ -84690,7 +98107,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "ut-voluntas-testatoris-sortiatur-effectum",
@@ -84713,7 +98134,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "uti-mos-est-in-feudifirmis",
@@ -84736,7 +98161,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "uti-possidetis",
@@ -84759,7 +98188,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "uti-quisque-rei-suae-legassit-ita-jus-esto",
@@ -84782,7 +98215,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "utiliter-et-equivalenter",
@@ -84805,7 +98242,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "utitur-jure-communi",
@@ -84828,7 +98269,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "utitur-jure-privato",
@@ -84851,7 +98296,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "utitur-jure-suo",
@@ -84874,7 +98323,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "valere-seipsum",
@@ -84897,7 +98350,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "vassalli-ligii",
@@ -84920,7 +98377,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Power"
+      ],
+      "famous": false
     },
     {
       "id": "vassallo-et-quibus-dederit",
@@ -84943,7 +98404,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "vel-faciendo-vel-delinquendo",
@@ -84966,7 +98431,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "venditio-nominis",
@@ -84989,7 +98458,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "verba-jactantia",
@@ -85012,7 +98485,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "verba-solennia",
@@ -85035,7 +98512,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "verba-sunt-interpretanda-contra-proferentem",
@@ -85058,7 +98539,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "verbatim-et-literatim",
@@ -85081,7 +98566,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "verborum-obligatio",
@@ -85104,7 +98593,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Contracts"
+      ],
+      "famous": false
     },
     {
       "id": "verdictum",
@@ -85127,7 +98620,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "vergens-ad-inopiam",
@@ -85150,7 +98647,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "veritas-convicii",
@@ -85173,7 +98674,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "veritas-convicii-an-excusat",
@@ -85196,7 +98701,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "versans-in-illicito",
@@ -85219,7 +98728,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "vestita-viro",
@@ -85242,7 +98755,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     },
     {
       "id": "vestitus-et-mundus-muliebris",
@@ -85265,7 +98782,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "vi-aut-clam-aut-precario",
@@ -85288,7 +98809,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "via",
@@ -85311,7 +98836,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Property"
+      ],
+      "famous": false
     },
     {
       "id": "via-actionis",
@@ -85334,7 +98863,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "via-facti",
@@ -85357,7 +98890,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "via-juris",
@@ -85380,7 +98917,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "vice-versa",
@@ -85403,7 +98944,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "vicecomes",
@@ -85426,7 +98971,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Power"
+      ],
+      "famous": false
     },
     {
       "id": "vicecomitatus",
@@ -85449,7 +98998,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "vicem-fructuum-obtinere",
@@ -85472,7 +99025,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "vide-infra",
@@ -85495,7 +99052,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "vide-supra",
@@ -85518,7 +99079,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "vidi-scivi-et-audivi",
@@ -85541,7 +99106,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "vinculum-personarum-ab-eodem-stipite-descendentium",
@@ -85564,7 +99133,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "vindicatio",
@@ -85587,7 +99160,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Procedure"
+      ],
+      "famous": false
     },
     {
       "id": "viri-feroces",
@@ -85610,7 +99187,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "vis-aut-metus-qui-cadit-in-constantem-virum",
@@ -85633,7 +99214,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "vis-major",
@@ -85656,7 +99241,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Power"
+      ],
+      "famous": true
     },
     {
       "id": "vitium-reale",
@@ -85679,7 +99268,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "viva-voce",
@@ -85702,7 +99295,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "voces-signatae",
@@ -85725,7 +99322,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "voluntas-testatoris",
@@ -85748,7 +99349,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "voluntatis-non-necessitatis",
@@ -85771,7 +99376,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "votum-captandae-mortis-alienae",
@@ -85794,7 +99403,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Rights"
+      ],
+      "famous": false
     },
     {
       "id": "vulgo-quaesiti",
@@ -85817,7 +99430,11 @@ var DATA = {
       "wikidataId": "",
       "tags": [
         "legal"
-      ]
+      ],
+      "themes": [
+        "Family"
+      ],
+      "famous": false
     }
   ]
 };

@@ -9,7 +9,7 @@
 //   1 lemma prefix
 //   2 variant prefix (or exact variant)
 //   3 prefix of a later word in the lemma or a variant
-//   4 English: prefix of a word or phrase in literal, meaning, or short
+//   4 English: prefix of a word or phrase in literal or meaning
 //   5 fuzzy lemma or variant (only when the ranks above found few hits)
 // Ties sort by lemma A-Z.
 
@@ -81,7 +81,7 @@ var ENGLISH_ALIASES = [
 ]
 
 function englishMatch(it, q) {
-    if (wordPrefix(it.literal, q) || wordPrefix(it.meaning, q) || wordPrefix(it.short, q)) return true
+    if (wordPrefix(it.literal, q) || wordPrefix(it.meaning, q)) return true
     for (var i = 0; i < ENGLISH_ALIASES.length; i++) {
         var a = ENGLISH_ALIASES[i]
         if (q.indexOf(a[0]) !== 0) continue
@@ -109,7 +109,6 @@ function buildIndex(entries) {
             variants: vf,
             literal: fold(e.literal),
             meaning: fold(e.meaning),
-            short: fold(e.short),
             line: e.literal ? clip(e.literal, CLIP_CHARS) : clip(e.meaning, CLIP_CHARS)
         }
         if (e.id) byId[e.id] = e
@@ -436,22 +435,20 @@ function entriesContainingWord(entries, word) {
     return out
 }
 
-// Play choices use a real entry's `short` line when enough distinct short
-// lines exist; otherwise they fall back to real `meaning` text. Never invents
-// a distractor. Null (and Play should be hidden) if fewer than 3 distinct
-// usable lines exist in either field.
-function playLine(entry, field) {
-    if (!entry) return ""
-    if (field === "short") return String(entry.short || "").trim()
-    return String(entry.meaning || "").trim()
+// Play choices are real `meaning` lines from the dictionary only: the
+// prompt's meaning plus two other entries' meanings (distinct, non-empty).
+// Never invents a distractor. Null (and Play should be hidden) if fewer
+// than 3 distinct usable meanings exist.
+function playLine(entry) {
+    return String(entry && entry.meaning || "").trim()
 }
 
-function playDistinctCount(entries, field) {
+function playDistinctCount(entries) {
     var seen = {}
     var n = 0
     var list = entries || []
     for (var i = 0; i < list.length; i++) {
-        var t = playLine(list[i], field)
+        var t = playLine(list[i])
         if (t && !seen[t]) {
             seen[t] = true
             n++
@@ -460,37 +457,29 @@ function playDistinctCount(entries, field) {
     return n
 }
 
-function playField(entries) {
-    if (playDistinctCount(entries, "short") >= 3) return "short"
-    if (playDistinctCount(entries, "meaning") >= 3) return "meaning"
-    return ""
-}
-
 function playAvailable(entries) {
-    return playField(entries) !== ""
+    return playDistinctCount(entries) >= 3
 }
 
-// { entry, field, choices: [{ text, correct, id }, ...] }. Exactly one
-// correct, three distinct real lines, rng injectable. Null if the pool is
-// too small.
+// { entry, choices: [{ text, correct, id }, ...] }. Exactly one correct,
+// three distinct real meanings, rng injectable. Null if the pool is too small.
 function playQuestion(entries, rng) {
-    var field = playField(entries)
-    if (!field) return null
+    if (!playAvailable(entries)) return null
     var list = entries || []
     var pool = []
     for (var i = 0; i < list.length; i++) {
-        if (playLine(list[i], field)) pool.push(list[i])
+        if (playLine(list[i])) pool.push(list[i])
     }
     if (pool.length < 3) return null
     var prompt = pickRandom(pool, rng)
     if (!prompt) return null
-    var want = playLine(prompt, field)
+    var want = playLine(prompt)
     if (!want) return null
     var choices = [{ text: want, correct: true, id: prompt.id }]
     var order = _shuffle(pool, rng)
     for (var j = 0; j < order.length && choices.length < 3; j++) {
         if (order[j].id === prompt.id) continue
-        var t = playLine(order[j], field)
+        var t = playLine(order[j])
         if (!t || t === want) continue
         var dup = false
         for (var c = 0; c < choices.length; c++) {
@@ -500,5 +489,5 @@ function playQuestion(entries, rng) {
         choices.push({ text: t, correct: false, id: order[j].id })
     }
     if (choices.length < 3) return null
-    return { entry: prompt, field: field, choices: _shuffle(choices, rng) }
+    return { entry: prompt, choices: _shuffle(choices, rng) }
 }
