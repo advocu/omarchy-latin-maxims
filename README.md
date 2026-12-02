@@ -14,19 +14,24 @@ The widget goes to the right side of the bar.
 
 ## Behaviour
 
-- Search as you type. Latin matches the start of a maxim, a known variant spelling, or any word in it. English words match the literal translation and the meaning, so `burden of proof` finds the Latin for it.
+- Search as you type. Latin matches the start of a maxim, a known variant spelling, or any word in it. English words match the literal translation, the meaning, and the short line when the dictionary has one, so `burden of proof` finds the Latin for it.
 - Long marks and ligatures make no difference: `aequitas`, `æquitas`, and `nisi` without macrons all work. Where a source records another spelling, such as `equitas`, that spelling is searchable too.
 - Small typo forgiveness when nothing else matches.
-- Open a result to see the Latin and its meaning.
-- When the search is empty, the panel shows one maxim of the day and its meaning, chosen from the local date. The same maxim stays all day; it is taken in dictionary order, not hand-picked. Click it or press Enter to open it.
+- The search box stays at the top. Under it, tabs: Home, A-Z, and Play, and, when the dictionary includes them, Themes and Famous.
+- Home shows a short how-to, the maxim of the day (from the local date; the same maxim stays all day), and a Shuffle button for another maxim at random.
+- Themes lists topic chips; A-Z lists by first letter; Famous is a shelf of well-known maxims. Those three only appear when the dictionary carries the matching fields.
+- Play is a short offline quiz: guess the meaning from three choices, then Next. The score lasts only for the session.
+- Open a result to see the Latin, its meaning, and, when present, an "in short" line. Tap a Latin word in the maxim to list other entries that contain it. Copy puts the maxim on the clipboard.
+- Ctrl+Left or Ctrl+Right moves between tabs. Plain Tab still moves to the next bar panel.
 
 | Key | Action |
 | --- | --- |
 | Type | Search |
-| Down / Up | Move through the results |
-| Enter | Open the selected result (from the search line, the first result, or the maxim of the day when the search is empty) |
-| Left, Backspace, or Esc | Back from a result to the list |
+| Down / Up | Move through a list |
+| Enter | Open the selected result (from the search line, the first result, or the maxim of the day on Home) |
+| Left, Backspace, or Esc | Back from a result, or from a word list, to the previous view |
 | Esc | Clear the search; on an empty search, close the panel |
+| Ctrl+Left / Ctrl+Right | Previous or next tab |
 
 ## Privacy
 

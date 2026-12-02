@@ -9,9 +9,10 @@ import "Search.js" as Search
 // Search panel for the bundled Latin maxims. Fully offline: the dictionary is
 // a local JavaScript module loaded on the first open and searched in memory.
 //
-// Keys: type to search; Down or Up moves into the results; Enter opens the
-// detail; Left, Backspace or Esc goes back from the detail. Esc clears the
-// search, and Esc on an empty search closes the panel.
+// Keys: type to search; Down or Up moves through a list; Enter opens the
+// detail; Left, Backspace or Esc goes back. Esc clears the search, and Esc
+// on an empty search closes the panel. Ctrl+Left or Ctrl+Right moves between
+// tabs (plain Tab still switches bar panels).
 Panel {
     id: root
     moduleName: "io.github.advocu.latin-maxims"
@@ -30,7 +31,6 @@ Panel {
     property var store: null
     property var dataImporter: null
     property bool storeFailed: false
-    // When set (tests), used instead of the current local date for the maxim of the day.
     property var clock: null
     property var todayMaxim: null
 
@@ -44,6 +44,29 @@ Panel {
     property int selectedIndex: -1
     property var detail: null
     property int detailFromIndex: -1
+
+    property string tab: "home"
+    property string themeFilter: ""
+    property string azLetter: ""
+    property string lookupWord: ""
+    property var shuffled: null
+    property var playQ: null
+    property int playScore: 0
+    property int playAsked: 0
+    property int playPicked: -1
+    property string copyFlash: ""
+
+    readonly property bool browsing: root.query.trim() === "" && !root.detail && root.lookupWord === ""
+    readonly property bool showThemesTab: root.ready && Search.hasThemes(root.store.entries)
+    readonly property bool showFamousTab: root.ready && Search.hasFamous(root.store.entries, root.store.bundle)
+    readonly property var tabNames: {
+        var t = ["home"]
+        if (root.showThemesTab) t.push("themes")
+        if (root.showFamousTab) t.push("famous")
+        t.push("az")
+        t.push("play")
+        return t
+    }
 
     onOpenedChanged: {
         if (root.opened) {
@@ -72,10 +95,58 @@ Panel {
         return false
     }
 
+    function visibleTabNames() {
+        return root.tabNames
+    }
+
+    function selectTab(name) {
+        var tabs = root.tabNames
+        var ok = false
+        for (var i = 0; i < tabs.length; i++) if (tabs[i] === name) ok = true
+        if (!ok) name = "home"
+        root.tab = name
+        root.detail = null
+        root.lookupWord = ""
+        root.selectedIndex = -1
+        if (name !== "themes") root.themeFilter = ""
+        if (name !== "az") root.azLetter = ""
+        if (name === "play" && !root.playQ) root.startPlay()
+        root.refreshBrowse()
+    }
+
+    function cycleTab(dir) {
+        var tabs = root.tabNames
+        var i = 0
+        for (var k = 0; k < tabs.length; k++) if (tabs[k] === root.tab) i = k
+        var n = tabs.length
+        root.selectTab(tabs[((i + dir) % n + n) % n])
+    }
+
     function runSearch() {
         root.selectedIndex = -1
-        root.results = root.ready ? Search.search(root.store.index, root.query) : []
+        if (root.ready && root.query.trim() !== "") {
+            root.lookupWord = ""
+            root.results = Search.search(root.store.index, root.query)
+        } else {
+            root.refreshBrowse()
+        }
         root.refreshTodayMaxim()
+    }
+
+    function refreshBrowse() {
+        if (!root.ready || root.query.trim() !== "") return
+        if (root.lookupWord !== "") {
+            root.results = Search.asResults(Search.entriesContainingWord(root.store.entries, root.lookupWord))
+            return
+        }
+        if (root.tab === "famous")
+            root.results = Search.asResults(Search.famousEntries(root.store.entries, root.store.bundle))
+        else if (root.tab === "themes" && root.themeFilter)
+            root.results = Search.asResults(Search.entriesWithTheme(root.store.entries, root.themeFilter))
+        else if (root.tab === "az" && root.azLetter)
+            root.results = Search.asResults(Search.entriesWithLetter(root.store.entries, root.azLetter))
+        else
+            root.results = []
     }
 
     function dateNow() {
@@ -113,12 +184,14 @@ Panel {
             root.store = storeHolder
             return
         }
+        storeHolder.bundle = data
         storeHolder.entries = data.entries
         storeHolder.index = Search.buildIndex(data.entries)
         storeHolder.entryCount = data.entries.length
         storeHolder.loadMs = Date.now() - started
         console.info("latin-maxims: indexed " + storeHolder.entryCount + " entries in " + storeHolder.loadMs + " ms")
         root.store = storeHolder
+        if (root.tab !== "home" && root.tabNames.indexOf(root.tab) < 0) root.tab = "home"
         root.runSearch()
         root.refreshTodayMaxim()
     }
@@ -148,8 +221,29 @@ Panel {
         else searchField.forceActiveFocus()
     }
 
+    function openLookup(word) {
+        var w = word || ""
+        if (!w) return
+        root.detail = null
+        root.lookupWord = w
+        if (searchField.text !== "") searchField.text = ""
+        else root.refreshBrowse()
+        root.selectedIndex = -1
+        searchField.forceActiveFocus()
+    }
+
+    function closeLookup() {
+        root.lookupWord = ""
+        root.refreshBrowse()
+        searchField.forceActiveFocus()
+    }
+
     function clearOrClose() {
-        if (root.query.length > 0) {
+        if (root.detail) {
+            root.closeDetail()
+        } else if (root.lookupWord !== "") {
+            root.closeLookup()
+        } else if (root.query.length > 0) {
             searchField.text = ""
             searchField.forceActiveFocus()
         } else {
@@ -157,7 +251,6 @@ Panel {
         }
     }
 
-    // Typing while the list or the detail has focus goes to the search line.
     function typeIntoSearch(text) {
         root.detail = null
         if (text === "\b") searchField.text = searchField.text.substring(0, Math.max(0, searchField.text.length - 1))
@@ -171,14 +264,93 @@ Panel {
         detailFlick.contentY = Math.max(0, Math.min(maxY, detailFlick.contentY + dy * step))
     }
 
+    function handleCtrlTab(event) {
+        if (!(event.modifiers & Qt.ControlModifier)) return false
+        if (event.key === Qt.Key_Left || event.key === Qt.Key_Backtab) {
+            root.cycleTab(-1); event.accepted = true; return true
+        }
+        if (event.key === Qt.Key_Right || event.key === Qt.Key_Tab) {
+            root.cycleTab(1); event.accepted = true; return true
+        }
+        return false
+    }
+
+    function shuffleMaxim() {
+        if (!root.ready) return
+        root.shuffled = Search.pickRandom(root.store.entries)
+    }
+
+    function startPlay() {
+        if (!root.ready) return
+        root.playQ = Search.playQuestion(root.store.entries)
+        root.playPicked = -1
+    }
+
+    function pickPlay(index) {
+        if (!root.playQ || root.playPicked >= 0) return
+        root.playPicked = index
+        root.playAsked = root.playAsked + 1
+        if (root.playQ.choices[index] && root.playQ.choices[index].correct)
+            root.playScore = root.playScore + 1
+    }
+
+    function copyDetail() {
+        if (!root.detail) return
+        var parts = [root.detail.lemma || ""]
+        if (root.detail.short) parts.push(root.detail.short)
+        if (root.detail.meaning) parts.push(root.detail.meaning)
+        clipper.text = parts.join("\n")
+        clipper.selectAll()
+        clipper.copy()
+        root.copyFlash = "Copied"
+        copyTimer.restart()
+    }
+
     Item {
         id: storeHolder
         visible: false
+        property var bundle: null
         property var index: null
         property var entries: null
         property int entryCount: 0
         property real loadMs: 0
         property string error: ""
+    }
+
+    TextEdit {
+        id: clipper
+        width: 1
+        height: 1
+        visible: true
+        opacity: 0
+        readOnly: true
+        textFormat: TextEdit.PlainText
+        wrapMode: TextEdit.NoWrap
+    }
+
+    Timer {
+        id: copyTimer
+        interval: 1200
+        repeat: false
+        onTriggered: root.copyFlash = ""
+    }
+
+    component QuietLabel: Text {
+        width: parent ? parent.width : 0
+        textFormat: Text.PlainText
+        wrapMode: Text.WordWrap
+        color: root.secondaryText
+        font.family: root.fontFamily
+        font.pixelSize: Style.font.caption
+    }
+
+    component BodyText: Text {
+        width: parent ? parent.width : 0
+        textFormat: Text.PlainText
+        wrapMode: Text.WordWrap
+        color: root.bodyText
+        font.family: root.fontFamily
+        font.pixelSize: Style.font.body
     }
 
     KeyboardPanel {
@@ -188,30 +360,36 @@ Panel {
         bar: root.bar
         open: root.opened
         focusTarget: searchField
-        contentWidth: panel.fittedContentWidth(Style.space(460))
+        contentWidth: panel.fittedContentWidth(Style.space(560))
         contentHeight: panel.fittedContentHeight(mainColumn.implicitHeight)
 
         PanelKeyCatcher {
             id: keyCatcher
             anchors.fill: parent
             blocked: searchField.activeFocus || resultsView.activeFocus
-            onCloseRequested: root.detail ? root.closeDetail() : root.clearOrClose()
+            onCloseRequested: root.clearOrClose()
             onTabRequested: function(direction) { root.switchPanel(direction) }
             onMoveRequested: function(dx, dy) {
-                if (!root.detail) return
-                if (dx < 0) root.closeDetail()
-                else if (dy !== 0) root.scrollDetail(dy)
+                if (root.detail) {
+                    if (dx < 0) root.closeDetail()
+                    else if (dy !== 0) root.scrollDetail(dy)
+                }
             }
             onTextKey: function(text, modifiers) {
                 if (modifiers & (Qt.ControlModifier | Qt.AltModifier | Qt.MetaModifier)) return
                 if (text === "\b" && root.detail) root.closeDetail()
                 else if (text.charCodeAt(0) >= 32 || text === "\b") root.typeIntoSearch(text)
             }
+        }
+
+        Item {
+            anchors.fill: parent
+            anchors.margins: Style.space(16)
 
             Column {
                 id: mainColumn
                 width: parent.width
-                spacing: Style.space(10)
+                spacing: Style.space(8)
 
                 TextField {
                     id: searchField
@@ -226,6 +404,7 @@ Panel {
                         root.runSearch()
                     }
                     Keys.onPressed: function(event) {
+                        if (root.handleCtrlTab(event)) return
                         if (event.key === Qt.Key_Escape) {
                             root.clearOrClose()
                             event.accepted = true
@@ -234,7 +413,7 @@ Panel {
                             event.accepted = true
                         } else if (event.key === Qt.Key_Return || event.key === Qt.Key_Enter) {
                             if (root.results.length > 0) root.openDetail(root.results[0].entry, 0)
-                            else if (root.todayMaxim) root.openDetail(root.todayMaxim, -1)
+                            else if (root.todayMaxim && root.tab === "home") root.openDetail(root.todayMaxim, -1)
                             event.accepted = true
                         } else if (event.key === Qt.Key_Tab || event.key === Qt.Key_Backtab) {
                             root.switchPanel(event.key === Qt.Key_Backtab ? -1 : 1)
@@ -243,83 +422,252 @@ Panel {
                     }
                 }
 
-                // ---- Status line: load error, empty prompt, or no matches
-                Text {
+                // ---- Tabs (always under the search box when the dictionary is ready)
+                Row {
+                    id: tabRow
                     width: parent.width
-                    visible: !root.detail && (root.loadError !== "" || root.results.length === 0)
-                    textFormat: Text.PlainText
-                    wrapMode: Text.WordWrap
+                    spacing: Style.space(4)
+                    visible: root.ready && root.loadError === ""
+
+                    Repeater {
+                        model: root.tabNames
+                        delegate: Button {
+                            id: tabBtn
+                            required property var modelData
+                            text: tabBtn.modelData === "az" ? "A-Z" : tabBtn.modelData.charAt(0).toUpperCase() + tabBtn.modelData.slice(1)
+                            bordered: root.tab === tabBtn.modelData
+                            foreground: root.tab === tabBtn.modelData ? root.accentColor : root.textColor
+                            fontFamily: root.fontFamily
+                            onClicked: root.selectTab(tabBtn.modelData)
+                        }
+                    }
+                }
+
+                QuietLabel {
+                    visible: !root.detail && (root.loadError !== "" || (!root.ready && root.loadError === "") || (root.query.trim() !== "" && root.results.length === 0))
                     text: root.loadError !== "" ? root.loadError
                         : !root.ready ? "Loading\u2026"
-                        : root.query.trim() === "" ? "Type a maxim in Latin, or English words such as \u201cburden of proof\u201d."
                         : "No maxims match \u201c" + root.query.trim() + "\u201d."
                     color: root.loadError !== "" ? root.warnColor : root.secondaryText
-                    font.family: root.fontFamily
                     font.pixelSize: Style.font.body
                 }
 
-                // ---- Maxim of the day (empty search only)
-                Item {
-                    id: motd
+                QuietLabel {
+                    visible: root.lookupWord !== "" && !root.detail && root.query.trim() === ""
+                    text: "Lemmas containing \u201c" + root.lookupWord + "\u201d."
+                }
+
+                // ---- Home
+                Column {
+                    id: homeCol
                     width: parent.width
-                    height: visible ? motdColumn.implicitHeight : 0
-                    visible: !root.detail && root.query.trim() === "" && !!root.todayMaxim
+                    spacing: Style.space(6)
+                    visible: root.ready && root.browsing && root.tab === "home"
 
-                    Column {
-                        id: motdColumn
+                    QuietLabel {
+                        text: "Type a maxim in Latin, or English words such as \u201cburden of proof\u201d. Open a result to read the Latin and its meaning. Ctrl+Left or Ctrl+Right moves between the tabs."
+                    }
+
+                    QuietLabel {
+                        visible: !!root.todayMaxim
+                        text: "Maxim of the day"
+                        font.bold: true
+                    }
+
+                    Text {
                         width: parent.width
-                        spacing: Style.space(4)
+                        visible: !!root.todayMaxim
+                        textFormat: Text.PlainText
+                        wrapMode: Text.WordWrap
+                        maximumLineCount: 2
+                        elide: Text.ElideRight
+                        text: root.todayMaxim ? (root.todayMaxim.lemma || "") : ""
+                        color: root.textColor
+                        font.family: root.fontFamily
+                        font.pixelSize: Style.font.body
+                        font.bold: true
+                        font.italic: true
+                    }
 
-                        Text {
-                            width: parent.width
-                            textFormat: Text.PlainText
-                            text: "Maxim of the day"
-                            color: root.secondaryText
-                            font.family: root.fontFamily
-                            font.pixelSize: Style.font.caption
-                            font.bold: true
-                        }
-
-                        Text {
-                            width: parent.width
-                            textFormat: Text.PlainText
-                            wrapMode: Text.WordWrap
-                            maximumLineCount: 2
-                            elide: Text.ElideRight
-                            text: root.todayMaxim ? (root.todayMaxim.lemma || "") : ""
-                            color: root.textColor
-                            font.family: root.fontFamily
-                            font.pixelSize: Style.font.body
-                            font.bold: true
-                            font.italic: true
-                        }
-
-                        Text {
-                            width: parent.width
-                            textFormat: Text.PlainText
-                            wrapMode: Text.WordWrap
-                            maximumLineCount: 4
-                            elide: Text.ElideRight
-                            text: root.todayMaxim ? (root.todayMaxim.meaning || "") : ""
-                            color: root.bodyText
-                            font.family: root.fontFamily
-                            font.pixelSize: Style.font.body
-                        }
+                    BodyText {
+                        visible: !!root.todayMaxim
+                        maximumLineCount: 4
+                        elide: Text.ElideRight
+                        text: root.todayMaxim ? (root.todayMaxim.meaning || "") : ""
                     }
 
                     MouseArea {
-                        anchors.fill: parent
-                        cursorShape: Qt.PointingHandCursor
-                        onClicked: root.openDetail(root.todayMaxim, -1)
+                        width: parent.width
+                        height: root.todayMaxim ? Style.space(8) : 0
+                        onClicked: if (root.todayMaxim) root.openDetail(root.todayMaxim, -1)
+                    }
+
+                    Row {
+                        spacing: Style.space(8)
+                        Button {
+                            text: "Shuffle"
+                            bordered: true
+                            foreground: root.textColor
+                            fontFamily: root.fontFamily
+                            onClicked: root.shuffleMaxim()
+                        }
+                    }
+
+                    Text {
+                        width: parent.width
+                        visible: !!root.shuffled
+                        textFormat: Text.PlainText
+                        wrapMode: Text.WordWrap
+                        text: root.shuffled ? (root.shuffled.lemma || "") : ""
+                        color: root.textColor
+                        font.family: root.fontFamily
+                        font.pixelSize: Style.font.body
+                        font.bold: true
+                        font.italic: true
+                    }
+
+                    BodyText {
+                        visible: !!root.shuffled
+                        maximumLineCount: 4
+                        elide: Text.ElideRight
+                        text: root.shuffled ? (root.shuffled.meaning || "") : ""
+                    }
+
+                    MouseArea {
+                        width: parent.width
+                        height: root.shuffled ? Style.space(8) : 0
+                        onClicked: if (root.shuffled) root.openDetail(root.shuffled, -1)
                     }
                 }
 
-                // ---- Results
+                // ---- Theme chips
+                Flow {
+                    id: themeFlow
+                    width: parent.width
+                    spacing: Style.space(4)
+                    visible: root.ready && root.browsing && root.tab === "themes"
+
+                    Repeater {
+                        model: root.ready ? Search.themeList(root.store.entries) : []
+                        delegate: Button {
+                            id: themeBtn
+                            required property var modelData
+                            text: themeBtn.modelData
+                            bordered: true
+                            foreground: root.themeFilter === themeBtn.modelData ? root.accentColor : root.textColor
+                            fontFamily: root.fontFamily
+                            onClicked: {
+                                root.themeFilter = themeBtn.modelData
+                                root.refreshBrowse()
+                            }
+                        }
+                    }
+                }
+
+                QuietLabel {
+                    visible: root.ready && root.browsing && root.tab === "themes" && root.themeFilter === ""
+                    text: "Choose a theme."
+                }
+
+                // ---- A-Z
+                Flow {
+                    width: parent.width
+                    spacing: Style.space(2)
+                    visible: root.ready && root.browsing && root.tab === "az"
+
+                    Repeater {
+                        model: ["a","b","c","d","e","f","g","h","i","j","k","l","m","n","o","p","q","r","s","t","u","v","w","x","y","z"]
+                        delegate: Button {
+                            id: letterBtn
+                            required property var modelData
+                            property bool has: root.ready && Search.entriesWithLetter(root.store.entries, letterBtn.modelData).length > 0
+                            text: letterBtn.modelData.toUpperCase()
+                            bordered: root.azLetter === letterBtn.modelData
+                            foreground: letterBtn.has ? (root.azLetter === letterBtn.modelData ? root.accentColor : root.textColor) : root.secondaryText
+                            fontFamily: root.fontFamily
+                            onClicked: {
+                                if (!letterBtn.has) return
+                                root.azLetter = letterBtn.modelData
+                                root.refreshBrowse()
+                            }
+                        }
+                    }
+                }
+
+                QuietLabel {
+                    visible: root.ready && root.browsing && root.tab === "az" && root.azLetter === ""
+                    text: "Choose a letter."
+                }
+
+                // ---- Play
+                Column {
+                    id: playCol
+                    width: parent.width
+                    spacing: Style.space(6)
+                    visible: root.ready && root.browsing && root.tab === "play"
+
+                    QuietLabel {
+                        text: root.playQ
+                            ? "What does this mean?" + (root.playAsked > 0 ? "  " + root.playScore + " of " + root.playAsked + " so far." : "")
+                            : "Not enough entries to make a question."
+                    }
+
+                    Text {
+                        width: parent.width
+                        visible: !!(root.playQ && root.playQ.entry)
+                        textFormat: Text.PlainText
+                        wrapMode: Text.WordWrap
+                        text: root.playQ && root.playQ.entry ? (root.playQ.entry.lemma || "") : ""
+                        color: root.textColor
+                        font.family: root.fontFamily
+                        font.pixelSize: Style.font.body
+                        font.bold: true
+                        font.italic: true
+                    }
+
+                    Repeater {
+                        model: root.playQ ? root.playQ.choices : []
+                        delegate: Button {
+                            id: choiceBtn
+                            required property var modelData
+                            required property int index
+                            width: playCol.width
+                            text: choiceBtn.modelData ? String(choiceBtn.modelData.text || "") : ""
+                            bordered: true
+                            foreground: {
+                                if (root.playPicked < 0) return root.textColor
+                                if (choiceBtn.modelData && choiceBtn.modelData.correct) return root.accentColor
+                                if (choiceBtn.index === root.playPicked) return root.warnColor
+                                return root.secondaryText
+                            }
+                            fontFamily: root.fontFamily
+                            onClicked: root.pickPlay(choiceBtn.index)
+                        }
+                    }
+
+                    QuietLabel {
+                        visible: root.playPicked >= 0 && !!root.playQ
+                        text: (root.playQ && root.playQ.choices[root.playPicked] && root.playQ.choices[root.playPicked].correct)
+                            ? "Correct."
+                            : "Not quite."
+                    }
+
+                    Button {
+                        visible: !!root.playQ
+                        text: "Next"
+                        bordered: true
+                        foreground: root.textColor
+                        fontFamily: root.fontFamily
+                        onClicked: root.startPlay()
+                    }
+                }
+
+                // ---- Results (search, famous, theme, A-Z, word lookup)
                 ListView {
                     id: resultsView
                     width: parent.width
-                    visible: !root.detail && root.results.length > 0
-                    height: visible ? Math.min(contentHeight, Style.space(360)) : 0
+                    visible: !root.detail && root.results.length > 0 && (root.query.trim() !== "" || root.lookupWord !== "" || root.tab === "famous" || root.themeFilter !== "" || root.azLetter !== "")
+                    height: visible ? Math.min(contentHeight, Style.space(400)) : 0
                     clip: true
                     boundsBehavior: Flickable.StopAtBounds
                     interactive: contentHeight > height
@@ -329,6 +677,7 @@ Panel {
                     highlightFollowsCurrentItem: false
 
                     Keys.onPressed: function(event) {
+                        if (root.handleCtrlTab(event)) return
                         if (event.key === Qt.Key_Escape) {
                             root.clearOrClose()
                             event.accepted = true
@@ -336,47 +685,47 @@ Panel {
                             if (root.selectedIndex < root.results.length - 1) root.select(root.selectedIndex + 1)
                             event.accepted = true
                         } else if (event.key === Qt.Key_Up) {
-                            root.select(root.selectedIndex - 1)
+                            if (root.selectedIndex <= 0) root.select(-1)
+                            else root.select(root.selectedIndex - 1)
                             event.accepted = true
                         } else if (event.key === Qt.Key_Return || event.key === Qt.Key_Enter) {
                             if (root.selectedIndex >= 0) root.openDetail(root.results[root.selectedIndex].entry, root.selectedIndex)
                             event.accepted = true
-                        } else if (event.key === Qt.Key_Tab || event.key === Qt.Key_Backtab) {
-                            root.switchPanel(event.key === Qt.Key_Backtab ? -1 : 1)
+                        } else if (event.key === Qt.Key_Left || event.key === Qt.Key_Backspace) {
+                            if (root.lookupWord !== "") root.closeLookup()
                             event.accepted = true
-                        } else if (event.key === Qt.Key_Backspace) {
-                            root.typeIntoSearch("\b")
-                            event.accepted = true
-                        } else if (!(event.modifiers & (Qt.ControlModifier | Qt.AltModifier | Qt.MetaModifier))
-                                   && event.text && event.text.length > 0 && event.text.charCodeAt(0) >= 32) {
+                        } else if (event.text && event.text.length === 1 && event.text.charCodeAt(0) >= 32) {
                             root.typeIntoSearch(event.text)
                             event.accepted = true
                         }
                     }
 
-                    delegate: Rectangle {
+                    delegate: Item {
                         id: row
                         required property var modelData
                         required property int index
-                        readonly property bool selected: root.selectedIndex === row.index
                         width: resultsView.width
-                        height: rowColumn.implicitHeight + Style.space(8)
-                        radius: Style.cornerRadius
-                        color: row.selected || rowMouse.containsMouse
-                            ? Style.selectionFillFor(root.textColor, root.accentColor) : "transparent"
+                        height: rowCol.implicitHeight + Style.space(8)
+                        property bool selected: resultsView.activeFocus && root.selectedIndex === row.index
+
+                        Rectangle {
+                            anchors.fill: parent
+                            color: row.selected ? Style.selectionFillFor(root.textColor, root.accentColor) : "transparent"
+                            radius: Style.cornerRadius
+                        }
 
                         Column {
-                            id: rowColumn
+                            id: rowCol
                             x: Style.space(6)
                             y: Style.space(4)
-                            width: row.width - Style.space(12)
+                            width: parent.width - Style.space(12)
                             spacing: Style.space(1)
 
                             Text {
                                 width: parent.width
                                 textFormat: Text.PlainText
-                                elide: Text.ElideRight
-                                text: row.modelData.entry.lemma
+                                wrapMode: Text.WordWrap
+                                text: row.modelData.entry.lemma || ""
                                 color: row.selected ? root.accentColor : root.textColor
                                 font.family: root.fontFamily
                                 font.pixelSize: Style.font.body
@@ -387,8 +736,9 @@ Panel {
                             Text {
                                 width: parent.width
                                 textFormat: Text.PlainText
+                                wrapMode: Text.NoWrap
                                 elide: Text.ElideRight
-                                text: row.modelData.line
+                                text: row.modelData.line || ""
                                 color: root.secondaryText
                                 font.family: root.fontFamily
                                 font.pixelSize: Style.font.bodySmall
@@ -396,9 +746,7 @@ Panel {
                         }
 
                         MouseArea {
-                            id: rowMouse
                             anchors.fill: parent
-                            hoverEnabled: true
                             cursorShape: Qt.PointingHandCursor
                             onClicked: root.openDetail(row.modelData.entry, row.index)
                         }
@@ -437,34 +785,60 @@ Panel {
                                 onClicked: root.closeDetail()
                             }
 
-                            Text {
-                                width: parent.width - backButton.width - parent.spacing
-                                anchors.verticalCenter: backButton.verticalCenter
-                                textFormat: Text.PlainText
-                                wrapMode: Text.WordWrap
-                                text: detailColumn.entry.lemma || ""
-                                color: root.textColor
-                                font.family: root.fontFamily
-                                font.pixelSize: Style.font.title
-                                font.bold: true
-                                font.italic: true
+                            Button {
+                                text: root.copyFlash !== "" ? root.copyFlash : "Copy"
+                                bordered: true
+                                foreground: root.textColor
+                                fontFamily: root.fontFamily
+                                onClicked: root.copyDetail()
                             }
                         }
 
-                        Text {
+                        TextEdit {
+                            id: lemmaEdit
                             width: parent.width
-                            visible: !!(detailColumn.entry.meaning)
-                            textFormat: Text.PlainText
-                            wrapMode: Text.WordWrap
-                            text: detailColumn.entry.meaning || ""
-                            color: root.bodyText
+                            readOnly: true
+                            wrapMode: TextEdit.Wrap
+                            textFormat: TextEdit.PlainText
+                            color: root.textColor
                             font.family: root.fontFamily
-                            font.pixelSize: Style.font.body
+                            font.pixelSize: Style.font.title
+                            font.bold: true
+                            font.italic: true
+                            text: detailColumn.entry.lemma || ""
+                            selectByMouse: false
+                            persistentSelection: false
+                            cursorVisible: false
+                            activeFocusOnPress: false
+
+                            MouseArea {
+                                anchors.fill: parent
+                                cursorShape: Qt.PointingHandCursor
+                                onClicked: function(mouse) {
+                                    var w = Search.wordAt(lemmaEdit.text, lemmaEdit.positionAt(mouse.x, mouse.y))
+                                    if (w) root.openLookup(w)
+                                }
+                            }
+                        }
+
+                        QuietLabel {
+                            visible: !!(detailColumn.entry.short)
+                            text: "In short"
+                            font.bold: true
+                        }
+
+                        BodyText {
+                            visible: !!(detailColumn.entry.short)
+                            text: detailColumn.entry.short || ""
+                        }
+
+                        BodyText {
+                            visible: !!(detailColumn.entry.meaning)
+                            text: detailColumn.entry.meaning || ""
                         }
                     }
                 }
 
-                // ---- Footer
                 Text {
                     width: parent.width
                     textFormat: Text.PlainText

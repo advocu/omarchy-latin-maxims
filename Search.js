@@ -9,7 +9,7 @@
 //   1 lemma prefix
 //   2 variant prefix (or exact variant)
 //   3 prefix of a later word in the lemma or a variant
-//   4 English: prefix of a word or phrase in literal or meaning
+//   4 English: prefix of a word or phrase in literal, meaning, or short
 //   5 fuzzy lemma or variant (only when the ranks above found few hits)
 // Ties sort by lemma A-Z.
 
@@ -81,7 +81,7 @@ var ENGLISH_ALIASES = [
 ]
 
 function englishMatch(it, q) {
-    if (wordPrefix(it.literal, q) || wordPrefix(it.meaning, q)) return true
+    if (wordPrefix(it.literal, q) || wordPrefix(it.meaning, q) || wordPrefix(it.short, q)) return true
     for (var i = 0; i < ENGLISH_ALIASES.length; i++) {
         var a = ENGLISH_ALIASES[i]
         if (q.indexOf(a[0]) !== 0) continue
@@ -109,6 +109,7 @@ function buildIndex(entries) {
             variants: vf,
             literal: fold(e.literal),
             meaning: fold(e.meaning),
+            short: fold(e.short),
             line: e.literal ? clip(e.literal, CLIP_CHARS) : clip(e.meaning, CLIP_CHARS)
         }
         if (e.id) byId[e.id] = e
@@ -282,4 +283,185 @@ function maximOfTheDay(entries, date) {
     if (!isFinite(dayNumber)) return null
     var n = entries.length
     return entries[((dayNumber % n) + n) % n]
+}
+
+function asResults(entries) {
+    var list = entries || []
+    var out = []
+    for (var i = 0; i < list.length; i++) {
+        var e = list[i]
+        out.push({
+            entry: e,
+            rank: 0,
+            line: e.literal ? clip(e.literal, CLIP_CHARS) : clip(e.meaning, CLIP_CHARS)
+        })
+    }
+    return out
+}
+
+function _rand(rng) {
+    var r = typeof rng === "function" ? rng() : Math.random()
+    if (typeof r !== "number" || r < 0 || r >= 1 || !isFinite(r)) r = 0
+    return r
+}
+
+function _shuffle(list, rng) {
+    var a = list.slice()
+    for (var i = a.length - 1; i > 0; i--) {
+        var j = Math.floor(_rand(rng) * (i + 1))
+        var tmp = a[i]
+        a[i] = a[j]
+        a[j] = tmp
+    }
+    return a
+}
+
+// One entry chosen with rng() in [0, 1), like Math.random. Empty-safe.
+function pickRandom(entries, rng) {
+    if (!entries || entries.length === 0) return null
+    var i = Math.min(entries.length - 1, Math.floor(_rand(rng) * entries.length))
+    return entries[i]
+}
+
+function themeList(entries) {
+    var seen = {}
+    var out = []
+    var list = entries || []
+    for (var i = 0; i < list.length; i++) {
+        var ts = list[i] && list[i].themes ? list[i].themes : []
+        for (var j = 0; j < ts.length; j++) {
+            var t = String(ts[j] || "").trim()
+            if (!t || seen[t]) continue
+            seen[t] = true
+            out.push(t)
+        }
+    }
+    out.sort()
+    return out
+}
+
+function hasThemes(entries) {
+    return themeList(entries).length > 0
+}
+
+function entriesWithTheme(entries, theme) {
+    var want = String(theme || "").trim()
+    var out = []
+    if (!want) return out
+    var list = entries || []
+    for (var i = 0; i < list.length; i++) {
+        var ts = list[i] && list[i].themes ? list[i].themes : []
+        for (var j = 0; j < ts.length; j++) {
+            if (String(ts[j] || "").trim() === want) {
+                out.push(list[i])
+                break
+            }
+        }
+    }
+    return out
+}
+
+// Per-entry famous: true, plus an optional top-level data.famous array of ids.
+function famousEntries(entries, data) {
+    var ids = {}
+    var hasList = false
+    if (data && data.famous && data.famous.length) {
+        hasList = true
+        for (var i = 0; i < data.famous.length; i++) ids[data.famous[i]] = true
+    }
+    var out = []
+    var list = entries || []
+    for (var k = 0; k < list.length; k++) {
+        var e = list[k]
+        if (e && (e.famous === true || (hasList && ids[e.id]))) out.push(e)
+    }
+    return out
+}
+
+function hasFamous(entries, data) {
+    return famousEntries(entries, data).length > 0
+}
+
+function lemmaLetter(entry) {
+    var f = fold(entry && entry.lemma)
+    return f.length ? f.charAt(0) : ""
+}
+
+function presentLetters(entries) {
+    var seen = {}
+    var out = []
+    var list = entries || []
+    for (var i = 0; i < list.length; i++) {
+        var L = lemmaLetter(list[i])
+        if (L && L >= "a" && L <= "z" && !seen[L]) {
+            seen[L] = true
+            out.push(L)
+        }
+    }
+    out.sort()
+    return out
+}
+
+function entriesWithLetter(entries, letter) {
+    var L = fold(letter).charAt(0)
+    var out = []
+    if (!L) return out
+    var list = entries || []
+    for (var i = 0; i < list.length; i++) {
+        if (lemmaLetter(list[i]) === L) out.push(list[i])
+    }
+    return out
+}
+
+// Display tokens of a lemma, letters only, in order. Used for word-tap lookup.
+function lemmaWords(lemma) {
+    var s = String(lemma || "")
+    var out = []
+    var re = /[A-Za-zÀ-ɏ]+/g
+    var m
+    while ((m = re.exec(s))) out.push(m[0])
+    return out
+}
+
+function entriesContainingWord(entries, word) {
+    var w = fold(word)
+    var out = []
+    if (!w) return out
+    var list = entries || []
+    for (var i = 0; i < list.length; i++) {
+        var lem = fold(list[i].lemma)
+        if (lem === w || lem.indexOf(w + " ") === 0 || lem.indexOf(" " + w + " ") >= 0 || lem.substring(lem.length - w.length - 1) === " " + w)
+            out.push(list[i])
+    }
+    return out
+}
+
+// { entry, choices: [{ text, correct, id }, ...] } with 3 distinct meanings
+// and exactly one correct. rng is a Math.random-like function. Null if the
+// pool is too small.
+function playQuestion(entries, rng) {
+    var list = entries || []
+    var pool = []
+    for (var i = 0; i < list.length; i++) {
+        if (String(list[i].meaning || "").trim()) pool.push(list[i])
+    }
+    if (pool.length < 3) return null
+    var prompt = pickRandom(pool, rng)
+    if (!prompt) return null
+    var want = String(prompt.meaning).trim()
+    var choices = [{ text: prompt.meaning, correct: true, id: prompt.id }]
+    var order = _shuffle(pool, rng)
+    for (var j = 0; j < order.length && choices.length < 3; j++) {
+        if (order[j].id === prompt.id) continue
+        var t = String(order[j].meaning || "").trim()
+        if (!t || t === want) continue
+        var dup = false
+        for (var c = 0; c < choices.length; c++) {
+            if (String(choices[c].text).trim() === t) dup = true
+        }
+        if (dup) continue
+        choices.push({ text: order[j].meaning, correct: false, id: order[j].id })
+    }
+    if (choices.length < 3) return null
+    return { entry: prompt, choices: _shuffle(choices, rng) }
 }
