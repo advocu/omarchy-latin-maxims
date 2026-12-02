@@ -1,9 +1,11 @@
-# Data credits
+# Credits
 
-**Pending.** The dictionary (`MaximsData.js`) and this file are maintained by the project's data editor and are not in this repository yet.
+The maxims and their meanings in this plugin are compiled from three public-domain books:
 
-This file will list every source edition the entries draw on, with its source id, the scanned copy used, its public-domain or license status, and attribution. Each entry in the dictionary names its sources by those ids.
+- John Bouvier, *A Law Dictionary*, 6th edition (Philadelphia: Childs & Peterson, 1856), the article "Maxim". Scan: [Internet Archive](https://archive.org/details/alawdictionarya01bouvgoog).
+- Henry Campbell Black, *A Law Dictionary*, 2nd edition (St. Paul: West Publishing, 1910), its Latin maxims and phrases. Scan: [Internet Archive](https://archive.org/details/alawdictionaryc00unkngoog).
+- John Trayner, *Latin Phrases and Maxims* (Edinburgh: W. Paterson, 1861). Scan: [Internet Archive](https://archive.org/details/latinphrasesand00traygoog).
 
-## License
+Where a maxim appears in more than one book, the clearest wording is shown, and Black's is preferred when the books are equally clear. Spelling is shown in plain letters.
 
-The MIT license in [LICENSE](LICENSE) covers the plugin code only. The dictionary data's license will be stated here by the data editor. It has not been set yet.
+This is a historical and linguistic reference, not legal advice. The plugin's code and this data file are released under the MIT licence.

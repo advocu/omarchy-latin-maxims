@@ -40,13 +40,22 @@ var FALLBACK = {
     "ȳ": "y", "ý": "y", "ÿ": "y", "ç": "c", "ñ": "n"
 }
 
+// Most shipped strings are already plain ASCII (see decisions.md, "plain
+// spellings only"). Skip normalize and ligature work unless a character
+// needs it.
+var NEEDS_FOLD = /[^a-z0-9 ]/
+var NEEDS_MARKS = /[æœ\u00c0-\u024f\u0300-\u036f\u2018\u2019]/
+
 function fold(s) {
     if (s === undefined || s === null) return ""
-    var t = String(s).toLowerCase().replace(/æ/g, "ae").replace(/œ/g, "oe")
-    if (HAS_NORMALIZE) t = t.normalize("NFD").replace(MARKS, "")
-    else t = t.replace(/[^\u0000-\u007f]/g, function(c) { return FALLBACK[c] || c })
-    t = t.replace(/['\u2019\u2018]/g, "")
-    t = t.replace(/[^a-z0-9]+/g, " ")
+    var t = String(s).toLowerCase()
+    if (NEEDS_MARKS.test(t)) {
+        t = t.replace(/æ/g, "ae").replace(/œ/g, "oe")
+        if (HAS_NORMALIZE) t = t.normalize("NFD").replace(MARKS, "")
+        else t = t.replace(/[^\u0000-\u007f]/g, function(c) { return FALLBACK[c] || c })
+        t = t.replace(/['\u2019\u2018]/g, "")
+    }
+    if (NEEDS_FOLD.test(t)) t = t.replace(/[^a-z0-9]+/g, " ")
     return t.replace(/^ +| +$/g, "")
 }
 
@@ -60,6 +69,25 @@ function clip(s, n) {
 // True when q starts the string or starts a word inside it.
 function wordPrefix(hay, q) {
     return hay.indexOf(q) === 0 || hay.indexOf(" " + q) >= 0
+}
+
+// A few English phrases people will type for a maxim whose source wording
+// does not contain those exact words. Applied only at search time; the
+// stored literal and meaning are unchanged. Each pair is [query, haystack
+// phrase]; the haystack phrase must itself be a word-prefix of the field.
+var ENGLISH_ALIASES = [
+    ["burden of proof", "proof lies"],
+    ["burden of proof", "burden of proving"]
+]
+
+function englishMatch(it, q) {
+    if (wordPrefix(it.literal, q) || wordPrefix(it.meaning, q)) return true
+    for (var i = 0; i < ENGLISH_ALIASES.length; i++) {
+        var a = ENGLISH_ALIASES[i]
+        if (q.indexOf(a[0]) !== 0) continue
+        if (wordPrefix(it.literal, a[1]) || wordPrefix(it.meaning, a[1])) return true
+    }
+    return false
 }
 
 function buildIndex(entries) {
@@ -101,10 +129,44 @@ function latinRank(it, q, oneChar) {
     return -1
 }
 
+// Cheap reject before the DP: a prefix of s of length |q|+k must contain
+// all but at most k of the query's characters. Folded strings are ASCII,
+// so a reused 128-slot table avoids allocating per call. A first-character
+// substitution (xbcde vs zbcde) still passes, which a first-letter window
+// would miss.
+var FREQ = new Array(128)
+var FREQ_GEN = new Array(128)
+var freqStamp = 1
+for (var _f = 0; _f < 128; _f++) { FREQ[_f] = 0; FREQ_GEN[_f] = 0 }
+
+function couldMatch(q, s, k) {
+    if (s.length < q.length - k) return false
+    var n = q.length, m = Math.min(s.length, n + k), i, c
+    var stamp = ++freqStamp
+    if (stamp > 2000000000) {
+        for (i = 0; i < 128; i++) FREQ_GEN[i] = 0
+        stamp = freqStamp = 1
+    }
+    for (i = 0; i < m; i++) {
+        c = s.charCodeAt(i)
+        if (c >= 128) continue
+        if (FREQ_GEN[c] !== stamp) { FREQ_GEN[c] = stamp; FREQ[c] = 0 }
+        FREQ[c]++
+    }
+    var missing = 0
+    for (i = 0; i < n; i++) {
+        c = q.charCodeAt(i)
+        if (c < 128 && FREQ_GEN[c] === stamp && FREQ[c] > 0) FREQ[c]--
+        else if (++missing > k) return false
+    }
+    return true
+}
+
 // Edit distance (with adjacent swaps) between q and the closest prefix of s,
 // so "cvaeat" still finds "caveat emptor"; -1 when it is more than k. Plain DP
 // over at most len(q) + k columns, abandoned once a whole row exceeds k.
 function prefixDistance(q, s, k) {
+    if (!couldMatch(q, s, k)) return -1
     var n = q.length, m = Math.min(s.length, n + k)
     if (m < n - k) return -1
     var before = null, prev = [], cur = [], j
@@ -154,7 +216,7 @@ function search(index, query) {
     for (i = 0; i < items.length; i++) {
         it = items[i]
         r = latinRank(it, q, oneChar)
-        if (r < 0 && !oneChar && (wordPrefix(it.literal, q) || wordPrefix(it.meaning, q))) r = RANK_ENGLISH
+        if (r < 0 && !oneChar && englishMatch(it, q)) r = RANK_ENGLISH
         if (r >= 0) {
             hits.push({ item: it, rank: r, dist: 0 })
             seen[i] = true

@@ -2,9 +2,7 @@
 
 A bar widget for the Omarchy shell. Click the icon, type a Latin maxim or a few English words, and read what it says.
 
-Latin Maxims is a historical and linguistic reference. It is not legal advice.
-
-> **Status: pre-release.** The dictionary file `MaximsData.js` is not in this repository yet. Until it lands, the panel opens and shows "The dictionary file (MaximsData.js) is missing from this install."
+Latin Maxims is a historical and linguistic reference, not legal advice.
 
 ## What it does
 
@@ -45,4 +43,4 @@ This disables the plugin and deletes its folder under `~/.config/omarchy/plugins
 
 ## Sources and license
 
-The plugin code is MIT licensed; see [LICENSE](LICENSE). The dictionary data is licensed separately, and its sources and license are listed in [DATA-CREDITS.md](DATA-CREDITS.md). The data license is still pending.
+The plugin code and the compiled dictionary are MIT licensed; see [LICENSE](LICENSE). The 3,348 entries are a compilation of three public-domain books, listed in [DATA-CREDITS.md](DATA-CREDITS.md).
