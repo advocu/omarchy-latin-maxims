@@ -647,8 +647,9 @@ Panel {
                 // One flat column. Every gap between blocks (intro, heading,
                 // each maxim, Shuffle, credits) is the same value: gapBlock, or
                 // the same larger value for all of them when the slot is taller
-                // than the content (capped at gapBlockMax). A shorter slot keeps
-                // gapBlock and scrolls inside the clip.
+                // than the content (capped at gapBlockMax). On a short slot the
+                // gap may shrink as far as gapPara so every block stays fully
+                // visible at rest, instead of leaving a line sliced at the edge.
                 Flickable {
                     id: homeFlick
                     objectName: "homeFlick"
@@ -681,11 +682,16 @@ Panel {
                     readonly property int homeGap: {
                         var gaps = Math.max(1, homeFlick.homeBlockCount - 1)
                         var fit = Math.floor((homeFlick.height - homeFlick.homeBlockHeight) / gaps)
-                        return Math.max(root.gapBlock, Math.min(root.gapBlockMax, fit))
+                        if (fit >= root.gapBlock)
+                            return Math.min(root.gapBlockMax, fit)
+                        // Short slot: shrink toward gapPara so Shuffle and the
+                        // credits stay fully inside the slot without scrolling.
+                        return Math.max(root.gapPara, Math.min(root.gapBlock, fit))
                     }
 
                     Column {
                         id: homeCol
+                        objectName: "homeCol"
                         width: homeFlick.width
                         spacing: homeFlick.homeGap
 
