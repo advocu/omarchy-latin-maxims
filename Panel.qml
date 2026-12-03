@@ -410,10 +410,74 @@ Panel {
     onTodayCountChanged: if (root.opened) root.refreshTodayMaxim()
 
     function scrollListToEnd() {
-        if (resultsView.visible) resultsView.positionViewAtEnd()
-        else if (playFlick.visible) playFlick.contentY = Math.max(0, playFlick.contentHeight - playFlick.height)
+        if (resultsView.visible) {
+            resultsView.positionViewAtEnd()
+            var maxY = Math.max(0, resultsView.contentHeight - resultsView.height)
+            if (resultsView.contentY < maxY - 1) resultsView.contentY = maxY
+        } else if (playFlick.visible) playFlick.contentY = Math.max(0, playFlick.contentHeight - playFlick.height)
         else if (detailFlick.visible) detailFlick.contentY = Math.max(0, detailFlick.contentHeight - detailFlick.height)
         else if (homeFlick.visible) homeFlick.contentY = Math.max(0, homeFlick.contentHeight - homeFlick.height)
+    }
+
+    // topClip,bottomClip,aboveFooter,aboveSlot,itemH,count for the last list row.
+    function lastRowClip() {
+        if (!resultsView.visible || resultsView.count < 1) return ""
+        var item = resultsView.itemAtIndex(resultsView.count - 1)
+        if (!item) return "missing"
+        var vpTop = resultsView.mapToItem(inner, 0, 0)
+        var vpBottom = resultsView.mapToItem(inner, 0, resultsView.height)
+        var itemTop = item.mapToItem(inner, 0, 0)
+        var itemBottom = item.mapToItem(inner, 0, item.height)
+        var slotBottom = bodySlot.mapToItem(inner, 0, bodySlot.height)
+        var creditTop = creditLine.mapToItem(inner, 0, 0)
+        var topClip = Math.max(0, Math.round(vpTop.y - itemTop.y))
+        var bottomClip = Math.max(0, Math.round(itemBottom.y - vpBottom.y))
+        var aboveFooter = Math.round(creditTop.y - itemBottom.y)
+        var aboveSlot = Math.round(slotBottom.y - itemBottom.y)
+        return [topClip, bottomClip, aboveFooter, aboveSlot, Math.round(item.height), resultsView.count].join(",")
+    }
+
+    // For the bottom-most row that intersects the viewport now:
+    // how many pixels of it are clipped, and how far the visible edge sits above the footer.
+    function visibleBottomRowClip() {
+        if (!resultsView.visible) return ""
+        var vpTop = resultsView.mapToItem(inner, 0, 0)
+        var vpBottom = resultsView.mapToItem(inner, 0, resultsView.height)
+        var creditTop = creditLine.mapToItem(inner, 0, 0)
+        var best = null
+        var kids = resultsView.contentItem.children
+        for (var i = 0; i < kids.length; i++) {
+            var c = kids[i]
+            if (!c || c.height < 2) continue
+            var top = c.mapToItem(inner, 0, 0)
+            var bot = c.mapToItem(inner, 0, c.height)
+            if (bot.y <= vpTop.y + 1 || top.y >= vpBottom.y - 1) continue
+            if (!best || bot.y > best.bot) best = { bot: bot.y, h: c.height }
+        }
+        if (!best) return "none"
+        var bottomClip = Math.max(0, Math.round(best.bot - vpBottom.y))
+        var visibleBot = Math.min(best.bot, vpBottom.y)
+        var aboveFooter = Math.round(creditTop.y - visibleBot)
+        return [bottomClip, aboveFooter, Math.round(best.h)].join(",")
+    }
+
+    // chromeH,bodyY,bodyH,slotH,lemmaSize,meaningSize,belowChrome,bottomGap
+    function detailPlacement() {
+        if (!detailPage || !detailPage.visible || !detailColumn) return ""
+        var chromeH = detailChrome.height
+        var bodyY = detailColumn.mapToItem(bodySlot, 0, 0).y
+        var bodyH = detailColumn.height
+        var slotH = bodySlot.height
+        var lemmaSize = lemmaEdit.font.pixelSize
+        var meaningSize = 0
+        var kids = detailColumn.children
+        for (var i = 0; i < kids.length; i++) {
+            var c = kids[i]
+            if (c && c !== lemmaEdit && c.visible && c.font) meaningSize = c.font.pixelSize
+        }
+        var belowChrome = Math.round(bodyY - chromeH)
+        var bottomGap = Math.round(slotH - (bodyY + bodyH))
+        return [Math.round(chromeH), Math.round(bodyY), Math.round(bodyH), Math.round(slotH), lemmaSize, meaningSize, belowChrome, bottomGap].join(",")
     }
 
     // How many pixels the active viewport's bottom sits above bodySlot's
@@ -1169,83 +1233,99 @@ Panel {
                 }
 
                 // ---- Detail
-                Flickable {
-                    id: detailFlick
+                // Back/Copy stay pinned at the top of the slot, like the
+                // Themes header. The lemma (fontHero) and meaning
+                // (fontHeroMeaning) form a block that is vertically centered
+                // in the remaining space, with at least gapBlock under the
+                // buttons. A long entry starts at that minimum and scrolls.
+                Item {
+                    id: detailPage
                     anchors.fill: parent
                     visible: !!root.detail
-                    contentWidth: width
-                    contentHeight: detailColumn.implicitHeight
-                    clip: true
-                    boundsBehavior: Flickable.StopAtBounds
-                    interactive: contentHeight > height
 
-                    Column {
-                        id: detailColumn
-                        width: detailFlick.width
-                        spacing: root.gapLine
+                    Row {
+                        id: detailChrome
+                        width: parent.width
+                        spacing: Style.space(8)
 
-                        readonly property var entry: root.detail || ({})
-
-                        Row {
-                            width: parent.width
-                            spacing: Style.space(8)
-
-                            Button {
-                                id: backButton
-                                text: "Back"
-                                bordered: true
-                                foreground: root.textColor
-                                fontFamily: root.fontFamily
-                                fontSize: root.fontControl
-                                onClicked: root.closeDetail()
-                            }
-
-                            Button {
-                                text: root.copyFlash !== "" ? root.copyFlash : "Copy"
-                                bordered: true
-                                foreground: root.textColor
-                                fontFamily: root.fontFamily
-                                fontSize: root.fontControl
-                                onClicked: root.copyDetail()
-                            }
+                        Button {
+                            id: backButton
+                            text: "Back"
+                            bordered: true
+                            foreground: root.textColor
+                            fontFamily: root.fontFamily
+                            fontSize: root.fontControl
+                            onClicked: root.closeDetail()
                         }
 
-                        Item {
-                            width: 1
-                            height: root.gapBlock - root.gapLine
+                        Button {
+                            text: root.copyFlash !== "" ? root.copyFlash : "Copy"
+                            bordered: true
+                            foreground: root.textColor
+                            fontFamily: root.fontFamily
+                            fontSize: root.fontControl
+                            onClicked: root.copyDetail()
                         }
+                    }
 
-                        TextEdit {
-                            id: lemmaEdit
-                            width: parent.width
-                            readOnly: true
-                            wrapMode: TextEdit.Wrap
-                            textFormat: TextEdit.PlainText
-                            color: root.textColor
-                            font.family: root.fontFamily
-                            font.pixelSize: root.fontHero
-                            font.bold: true
-                            font.italic: true
-                            text: detailColumn.entry.lemma || ""
-                            selectByMouse: false
-                            persistentSelection: false
-                            cursorVisible: false
-                            activeFocusOnPress: false
+                    Flickable {
+                        id: detailFlick
+                        anchors.top: detailChrome.bottom
+                        anchors.topMargin: root.gapBlock
+                        anchors.left: parent.left
+                        anchors.right: parent.right
+                        anchors.bottom: parent.bottom
+                        contentWidth: width
+                        contentHeight: Math.max(height, detailColumn.implicitHeight)
+                        clip: true
+                        boundsBehavior: Flickable.StopAtBounds
+                        interactive: contentHeight > height
 
-                            MouseArea {
-                                anchors.fill: parent
-                                cursorShape: Qt.PointingHandCursor
-                                onClicked: function(mouse) {
-                                    var w = Search.wordAt(lemmaEdit.text, lemmaEdit.positionAt(mouse.x, mouse.y))
-                                    if (w) root.openLookup(w)
+                        Column {
+                            id: detailColumn
+                            width: detailFlick.width
+                            spacing: root.gapLine
+                            y: {
+                                var h = implicitHeight
+                                var room = detailFlick.height
+                                if (room <= h) return 0
+                                return Math.floor((room - h) / 2)
+                            }
+
+                            readonly property var entry: root.detail || ({})
+
+                            TextEdit {
+                                id: lemmaEdit
+                                width: parent.width
+                                readOnly: true
+                                wrapMode: TextEdit.Wrap
+                                textFormat: TextEdit.PlainText
+                                color: root.textColor
+                                font.family: root.fontFamily
+                                font.pixelSize: root.fontHero
+                                font.bold: true
+                                font.italic: true
+                                text: detailColumn.entry.lemma || ""
+                                selectByMouse: false
+                                persistentSelection: false
+                                cursorVisible: false
+                                activeFocusOnPress: false
+
+                                MouseArea {
+                                    anchors.fill: parent
+                                    cursorShape: Qt.PointingHandCursor
+                                    onClicked: function(mouse) {
+                                        var w = Search.wordAt(lemmaEdit.text, lemmaEdit.positionAt(mouse.x, mouse.y))
+                                        if (w) root.openLookup(w)
+                                    }
                                 }
                             }
-                        }
 
-                        BodyText {
-                            visible: !!(detailColumn.entry.meaning)
-                            font.pixelSize: root.fontHeroMeaning
-                            text: detailColumn.entry.meaning || ""
+                            BodyText {
+                                visible: !!(detailColumn.entry.meaning)
+                                font.pixelSize: root.fontHeroMeaning
+                                text: detailColumn.entry.meaning || ""
+                            }
                         }
                     }
                 }
