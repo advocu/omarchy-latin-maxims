@@ -447,6 +447,17 @@ Panel {
         return gaps.join(",")
     }
 
+    // Pixels the Quiz Next button's bottom sits above bodySlot's bottom.
+    // On a tall panel the quiz column is stretched so this should be a
+    // small gap (Next near the footer). Negative means overflow.
+    function quizNextBottomGap() {
+        if (!bodySlot || !quizNextBtn || !quizNextBtn.visible) return 0
+        var slotBottom = bodySlot.mapToItem(inner, 0, bodySlot.height)
+        var nextBottom = quizNextBtn.mapToItem(inner, 0, quizNextBtn.height)
+        if (!slotBottom || !nextBottom) return 0
+        return slotBottom.y - nextBottom.y
+    }
+
     KeyboardPanel {
         id: panel
         anchorItem: root.anchorItem
@@ -632,7 +643,7 @@ Panel {
                                 }
 
                                 QuietLabel {
-                                    text: "This is a Latin maxim dictionary: 3,348 Latin maxims and phrases with their English meanings, taken from three old law dictionaries. A proper law dictionary also covers English legal terms, doctrines and definitions. This one covers only the Latin."
+                                    text: "Small Latin sentences, big ideas. Find one by its Latin or by an English word, read what it means, and try the Quiz. A full law dictionary covers everything. This one covers only the Latin maxims."
                                 }
 
                                 QuietLabel {
@@ -808,91 +819,139 @@ Panel {
                 }
 
                 // ---- Quiz
+                // The quiz block fills bodySlot: leftover height is split
+                // equally between the prompt, maxim, choices, and Next so
+                // the lower half is not empty. Type and choice padding are
+                // a step larger. If the minimum content is taller than the
+                // slot, the clipped Flickable scrolls.
                 Flickable {
                     id: playFlick
                     anchors.fill: parent
                     visible: root.ready && root.browsing && root.tab === "quiz"
-                    contentHeight: playCol.implicitHeight
+                    contentWidth: width
+                    contentHeight: quizPage.height
                     clip: true
                     boundsBehavior: Flickable.StopAtBounds
                     interactive: contentHeight > height
-                    Column {
-                    id: playCol
-                    width: parent.width
-                    spacing: Style.space(10)
 
-                    QuietLabel {
-                        text: root.playQ
-                            ? "What does this mean?" + (root.playAsked > 0 ? "  " + root.playScore + " of " + root.playAsked + " so far." : "")
-                            : "Not enough entries to make a question."
+                    readonly property int quizRowsHeight: {
+                        var h = 0
+                        if (!playCol) return 0
+                        var kids = playCol.children
+                        for (var i = 0; i < kids.length; i++) {
+                            var c = kids[i]
+                            if (c && c.visible && c.height > 1)
+                                h += c.height
+                        }
+                        return h
+                    }
+                    readonly property int quizBlockCount: {
+                        var n = 0
+                        if (!playCol) return 0
+                        var kids = playCol.children
+                        for (var i = 0; i < kids.length; i++) {
+                            var c = kids[i]
+                            if (c && c.visible && c.height > 1)
+                                n++
+                        }
+                        return n
+                    }
+                    readonly property int quizLeftover: playFlick.height - playFlick.quizRowsHeight
+                    readonly property int quizGap: {
+                        var n = playFlick.quizBlockCount
+                        if (n < 2) return 0
+                        if (playFlick.quizLeftover > 0)
+                            return Math.floor(playFlick.quizLeftover / (n - 1))
+                        return 0
                     }
 
-                    Text {
-                        width: parent.width
-                        visible: !!(root.playQ && root.playQ.entry)
-                        textFormat: Text.PlainText
-                        wrapMode: Text.WordWrap
-                        text: root.playQ && root.playQ.entry ? (root.playQ.entry.lemma || "") : ""
-                        color: root.textColor
-                        font.family: root.fontFamily
-                        font.pixelSize: Style.font.heading
-                        font.bold: true
-                        font.italic: true
-                    }
+                    Item {
+                        id: quizPage
+                        width: playFlick.width
+                        height: Math.max(playFlick.height, playFlick.quizRowsHeight + playFlick.quizGap * Math.max(0, playFlick.quizBlockCount - 1))
 
-                    Repeater {
-                        model: root.playQ ? root.playQ.choices : []
-                        delegate: Rectangle {
-                            id: choiceBtn
-                            required property var modelData
-                            required property int index
-                            width: playCol.width
-                            implicitHeight: choiceText.implicitHeight + Style.space(16)
-                            color: "transparent"
-                            border.width: 1
-                            border.color: choiceText.color
-                            radius: Style.cornerRadius
+                        Column {
+                            id: playCol
+                            width: parent.width
+                            height: parent.height
+                            spacing: playFlick.quizGap
+
+                            QuietLabel {
+                                font.pixelSize: Style.font.heading
+                                text: root.playQ
+                                    ? "What does this mean?" + (root.playAsked > 0 ? "  " + root.playScore + " of " + root.playAsked + " so far." : "")
+                                    : "Not enough entries to make a question."
+                            }
+
                             Text {
-                                id: choiceText
-                                anchors.left: parent.left
-                                anchors.right: parent.right
-                                anchors.top: parent.top
-                                anchors.margins: Style.space(8)
+                                width: parent.width
+                                visible: !!(root.playQ && root.playQ.entry)
                                 textFormat: Text.PlainText
                                 wrapMode: Text.WordWrap
-                                text: choiceBtn.modelData ? String(choiceBtn.modelData.text || "") : ""
-                                color: {
-                                    if (root.playPicked < 0) return root.textColor
-                                    if (choiceBtn.modelData && choiceBtn.modelData.correct) return root.accentColor
-                                    if (choiceBtn.index === root.playPicked) return root.warnColor
-                                    return root.secondaryText
-                                }
+                                text: root.playQ && root.playQ.entry ? (root.playQ.entry.lemma || "") : ""
+                                color: root.textColor
                                 font.family: root.fontFamily
-                                font.pixelSize: Style.font.title
+                                font.pixelSize: Style.font.display
+                                font.bold: true
+                                font.italic: true
                             }
-                            MouseArea {
-                                anchors.fill: parent
-                                onClicked: root.pickPlay(choiceBtn.index)
+
+                            Repeater {
+                                model: root.playQ ? root.playQ.choices : []
+                                delegate: Rectangle {
+                                    id: choiceBtn
+                                    required property var modelData
+                                    required property int index
+                                    width: playCol.width
+                                    implicitHeight: choiceText.implicitHeight + Style.space(28)
+                                    color: "transparent"
+                                    border.width: 1
+                                    border.color: choiceText.color
+                                    radius: Style.cornerRadius
+                                    Text {
+                                        id: choiceText
+                                        anchors.left: parent.left
+                                        anchors.right: parent.right
+                                        anchors.top: parent.top
+                                        anchors.margins: Style.space(12)
+                                        textFormat: Text.PlainText
+                                        wrapMode: Text.WordWrap
+                                        text: choiceBtn.modelData ? String(choiceBtn.modelData.text || "") : ""
+                                        color: {
+                                            if (root.playPicked < 0) return root.textColor
+                                            if (choiceBtn.modelData && choiceBtn.modelData.correct) return root.accentColor
+                                            if (choiceBtn.index === root.playPicked) return root.warnColor
+                                            return root.secondaryText
+                                        }
+                                        font.family: root.fontFamily
+                                        font.pixelSize: Style.font.heading
+                                    }
+                                    MouseArea {
+                                        anchors.fill: parent
+                                        onClicked: root.pickPlay(choiceBtn.index)
+                                    }
+                                }
+                            }
+
+                            QuietLabel {
+                                visible: root.playPicked >= 0 && !!root.playQ
+                                font.pixelSize: Style.font.title
+                                text: (root.playQ && root.playQ.choices[root.playPicked] && root.playQ.choices[root.playPicked].correct)
+                                    ? "Correct."
+                                    : "Not quite."
+                            }
+
+                            Button {
+                                id: quizNextBtn
+                                visible: !!root.playQ
+                                text: "Next"
+                                bordered: true
+                                foreground: root.textColor
+                                fontFamily: root.fontFamily
+                                fontSize: Style.font.heading
+                                onClicked: root.startPlay()
                             }
                         }
-                    }
-
-                    QuietLabel {
-                        visible: root.playPicked >= 0 && !!root.playQ
-                        text: (root.playQ && root.playQ.choices[root.playPicked] && root.playQ.choices[root.playPicked].correct)
-                            ? "Correct."
-                            : "Not quite."
-                    }
-
-                    Button {
-                        visible: !!root.playQ
-                        text: "Next"
-                        bordered: true
-                        foreground: root.textColor
-                        fontFamily: root.fontFamily
-                        fontSize: Style.font.title
-                        onClicked: root.startPlay()
-                    }
                     }
                 }
 
