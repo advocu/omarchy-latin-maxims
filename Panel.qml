@@ -414,6 +414,39 @@ Panel {
         return slotBottom.y - credBottom.y
     }
 
+    // Vertical gaps between the Home label, each maxim row, and Shuffle,
+    // mapped in homePage coordinates. Used by the harness to check the
+    // leftover is spread between the rows, not piled into two bands.
+    function homeContentGaps() {
+        var origin = homePage
+        if (!origin) return ""
+        function box(item) {
+            if (!item || !item.visible) return null
+            var p = item.mapToItem(origin, 0, 0)
+            if (!p) return null
+            return { y: p.y, h: item.height }
+        }
+        var pts = []
+        var labelBox = box(homeMotdLabel)
+        if (labelBox) pts.push(labelBox)
+        if (homeMotd) {
+            var kids = homeMotd.children
+            for (var i = 0; i < kids.length; i++) {
+                var c = kids[i]
+                if (c && c.visible && c.height > 1 && c.modelData !== undefined)
+                    pts.push(box(c))
+            }
+        }
+        var shuffleBox = box(homeShuffleRow)
+        if (shuffleBox) pts.push(shuffleBox)
+        var gaps = []
+        for (var k = 0; k < pts.length - 1; k++) {
+            if (!pts[k] || !pts[k + 1]) continue
+            gaps.push(pts[k + 1].y - (pts[k].y + pts[k].h))
+        }
+        return gaps.join(",")
+    }
+
     KeyboardPanel {
         id: panel
         anchorItem: root.anchorItem
@@ -537,9 +570,10 @@ Panel {
 
                 // ---- Home
                 // The page fills bodySlot: header at the top, credits/Shuffle
-                // at the bottom, leftover height shared by two spacers so the
-                // lower half is not empty. If the minimum content is taller
-                // than the slot (short screens), the Flickable scrolls.
+                // at the bottom, leftover height split equally between the
+                // maxim rows. A normal small gap sits after the label and
+                // before Shuffle. If the minimum content is taller than the
+                // slot (short screens), the Flickable scrolls.
                 Flickable {
                     id: homeFlick
                     anchors.fill: parent
@@ -550,27 +584,43 @@ Panel {
                     contentHeight: homePage.height
                     interactive: contentHeight > height
 
+                    readonly property int homeMinGap: Style.space(8)
+                    readonly property int homeRowsHeight: {
+                        var h = 0
+                        if (!homeMotd) return 0
+                        var kids = homeMotd.children
+                        for (var i = 0; i < kids.length; i++) {
+                            var c = kids[i]
+                            if (c && c.visible && c.height > 1 && c.modelData !== undefined)
+                                h += c.height
+                        }
+                        return h
+                    }
                     readonly property int homeLeftover: {
-                        var used = homeHeader.implicitHeight + homeMotd.implicitHeight + homeFoot.implicitHeight
+                        var used = homeHeader.implicitHeight + homeFoot.implicitHeight + homeFlick.homeMinGap * 2 + homeFlick.homeRowsHeight
                         return homeFlick.height - used
                     }
-                    // Use all leftover to fill; never add a minimum spacer
-                    // that would push credits past the slot (short screens
-                    // get a 0 gap and may scroll instead).
-                    readonly property int homeGap: homeFlick.homeLeftover > 0
-                        ? Math.floor(homeFlick.homeLeftover / 2)
-                        : 0
+                    // Leftover is shared by the gaps between consecutive
+                    // maxim rows only. Do not add a minimum row gap that
+                    // would push credits past the slot.
+                    readonly property int homeRowGap: {
+                        var n = root.todayMaxims ? root.todayMaxims.length : 0
+                        if (n < 2) return 0
+                        if (homeFlick.homeLeftover > 0)
+                            return Math.floor(homeFlick.homeLeftover / (n - 1))
+                        return 0
+                    }
 
                     Item {
                         id: homePage
                         width: homeFlick.width
-                        height: Math.max(homeFlick.height, homeHeader.implicitHeight + homeMotd.implicitHeight + homeFoot.implicitHeight + homeFlick.homeGap * 2)
+                        height: Math.max(homeFlick.height, homeHeader.implicitHeight + homeFoot.implicitHeight + homeFlick.homeMinGap * 2 + homeFlick.homeRowsHeight + homeFlick.homeRowGap * Math.max(0, (root.todayMaxims ? root.todayMaxims.length : 0) - 1))
 
                         Column {
                             id: homeStack
                             width: parent.width
                             height: parent.height
-                            spacing: 0
+                            spacing: homeFlick.homeMinGap
 
                             Column {
                                 id: homeHeader
@@ -586,21 +636,17 @@ Panel {
                                 }
 
                                 QuietLabel {
+                                    id: homeMotdLabel
                                     visible: root.todayMaxims && root.todayMaxims.length > 0
                                     text: "Maxims of the day"
                                     font.bold: true
                                 }
                             }
 
-                            Item {
-                                width: 1
-                                height: homeFlick.homeGap
-                            }
-
                             Column {
                                 id: homeMotd
                                 width: parent.width
-                                spacing: Style.space(14)
+                                spacing: homeFlick.homeRowGap
 
                                 Repeater {
                                     model: root.todayMaxims
@@ -640,17 +686,13 @@ Panel {
                                 }
                             }
 
-                            Item {
-                                width: 1
-                                height: homeFlick.homeGap
-                            }
-
                             Column {
                                 id: homeFoot
                                 width: parent.width
                                 spacing: Style.space(8)
 
                                 Row {
+                                    id: homeShuffleRow
                                     spacing: Style.space(8)
                                     Button {
                                         text: "Shuffle"
