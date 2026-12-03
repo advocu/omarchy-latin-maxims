@@ -387,13 +387,18 @@ Panel {
     readonly property int gapBlockMax: Style.space(56)
     readonly property int gapChrome: Style.space(12)
     // Type (the shell's own Style.font tokens): hero = section heading and
-    // the lemmas of the day, quiz prompt and detail; list = rows in lists;
-    // note = how-to text; fine = credits and footer; tile = theme names.
+    // the lemmas of the day and the quiz prompt; detail lemma is twice
+    // display (scaled down on a short slot); list = rows in lists;
+    // intro = the Home how-to paragraphs; fine = credits and footer;
+    // tile = theme names.
     readonly property int fontHero: root.compact ? Style.font.heading : Style.font.display
     readonly property int fontHeroMeaning: root.compact ? Style.font.title : Style.font.heading
+    readonly property int fontDetailLemma: root.compact ? Math.round(Style.font.display * 1.5) : (Style.font.display * 2)
+    readonly property int fontDetailMeaning: Style.font.display
     readonly property int fontLemma: Style.font.heading
     readonly property int fontMeaning: Style.font.title
     readonly property int fontControl: Style.font.title
+    readonly property int fontIntro: Style.font.title
     readonly property int fontNote: Style.font.body
     readonly property int fontFine: Style.font.bodySmall
     readonly property int fontTile: root.compact ? Style.font.heading : Style.font.display
@@ -417,84 +422,6 @@ Panel {
         } else if (playFlick.visible) playFlick.contentY = Math.max(0, playFlick.contentHeight - playFlick.height)
         else if (detailFlick.visible) detailFlick.contentY = Math.max(0, detailFlick.contentHeight - detailFlick.height)
         else if (homeFlick.visible) homeFlick.contentY = Math.max(0, homeFlick.contentHeight - homeFlick.height)
-    }
-
-    // topClip,bottomClip,aboveFooter,aboveSlot,itemH,count for the last list row.
-    function lastRowClip() {
-        if (!resultsView.visible || resultsView.count < 1) return ""
-        var item = resultsView.itemAtIndex(resultsView.count - 1)
-        if (!item) return "missing"
-        var vpTop = resultsView.mapToItem(inner, 0, 0)
-        var vpBottom = resultsView.mapToItem(inner, 0, resultsView.height)
-        var itemTop = item.mapToItem(inner, 0, 0)
-        var itemBottom = item.mapToItem(inner, 0, item.height)
-        var slotBottom = bodySlot.mapToItem(inner, 0, bodySlot.height)
-        var creditTop = creditLine.mapToItem(inner, 0, 0)
-        var topClip = Math.max(0, Math.round(vpTop.y - itemTop.y))
-        var bottomClip = Math.max(0, Math.round(itemBottom.y - vpBottom.y))
-        var aboveFooter = Math.round(creditTop.y - itemBottom.y)
-        var aboveSlot = Math.round(slotBottom.y - itemBottom.y)
-        return [topClip, bottomClip, aboveFooter, aboveSlot, Math.round(item.height), resultsView.count].join(",")
-    }
-
-    // For the bottom-most row that intersects the viewport now:
-    // how many pixels of it are clipped, and how far the visible edge sits above the footer.
-    function visibleBottomRowClip() {
-        if (!resultsView.visible) return ""
-        var vpTop = resultsView.mapToItem(inner, 0, 0)
-        var vpBottom = resultsView.mapToItem(inner, 0, resultsView.height)
-        var creditTop = creditLine.mapToItem(inner, 0, 0)
-        var best = null
-        var kids = resultsView.contentItem.children
-        for (var i = 0; i < kids.length; i++) {
-            var c = kids[i]
-            if (!c || c.height < 2) continue
-            var top = c.mapToItem(inner, 0, 0)
-            var bot = c.mapToItem(inner, 0, c.height)
-            if (bot.y <= vpTop.y + 1 || top.y >= vpBottom.y - 1) continue
-            if (!best || bot.y > best.bot) best = { bot: bot.y, h: c.height }
-        }
-        if (!best) return "none"
-        var bottomClip = Math.max(0, Math.round(best.bot - vpBottom.y))
-        var visibleBot = Math.min(best.bot, vpBottom.y)
-        var aboveFooter = Math.round(creditTop.y - visibleBot)
-        return [bottomClip, aboveFooter, Math.round(best.h)].join(",")
-    }
-
-    // chromeH,bodyY,bodyH,slotH,lemmaSize,meaningSize,belowChrome,bottomGap
-    function detailPlacement() {
-        if (!detailPage || !detailPage.visible || !detailColumn) return ""
-        var chromeH = detailChrome.height
-        var bodyY = detailColumn.mapToItem(bodySlot, 0, 0).y
-        var bodyH = detailColumn.height
-        var slotH = bodySlot.height
-        var lemmaSize = lemmaEdit.font.pixelSize
-        var meaningSize = 0
-        var kids = detailColumn.children
-        for (var i = 0; i < kids.length; i++) {
-            var c = kids[i]
-            if (c && c !== lemmaEdit && c.visible && c.font) meaningSize = c.font.pixelSize
-        }
-        var belowChrome = Math.round(bodyY - chromeH)
-        var bottomGap = Math.round(slotH - (bodyY + bodyH))
-        return [Math.round(chromeH), Math.round(bodyY), Math.round(bodyH), Math.round(slotH), lemmaSize, meaningSize, belowChrome, bottomGap].join(",")
-    }
-
-    // How many pixels the active viewport's bottom sits above bodySlot's
-    // bottom. Zero or positive means the list ends inside the inner area,
-    // above the footer and the panel border.
-    function viewportBottomGap() {
-        if (!bodySlot) return 0
-        var slotBottom = bodySlot.mapToItem(inner, 0, bodySlot.height)
-        var vp = null
-        if (resultsView.visible) vp = resultsView
-        else if (playFlick.visible) vp = playFlick
-        else if (detailFlick.visible) vp = detailFlick
-        else if (homeFlick.visible) vp = homeFlick
-        else if (themeGrid.visible) vp = themeGrid
-        if (!vp || !slotBottom) return 0
-        var vpBottom = vp.mapToItem(inner, 0, vp.height)
-        return slotBottom.y - vpBottom.y
     }
 
     function homeSlotHeight() {
@@ -708,6 +635,7 @@ Panel {
             // the panel's inner area so list rows cannot paint past the border.
             Item {
                 id: bodySlot
+                objectName: "bodySlot"
                 anchors.top: topChrome.bottom
                 anchors.bottom: creditLine.top
                 anchors.topMargin: root.gapChrome
@@ -723,6 +651,7 @@ Panel {
                 // gapBlock and scrolls inside the clip.
                 Flickable {
                     id: homeFlick
+                    objectName: "homeFlick"
                     anchors.fill: parent
                     visible: root.ready && root.browsing && root.tab === "home"
                     clip: true
@@ -766,12 +695,14 @@ Panel {
                             spacing: root.gapPara
 
                             QuietLabel {
-                                font.pixelSize: root.fontNote
+                                font.pixelSize: root.fontIntro
+                                color: root.bodyText
                                 text: "Type a maxim in Latin, or English words such as \u201cburden of proof\u201d. Open a result to read the Latin and its meaning. Ctrl+Left or Ctrl+Right moves between the tabs."
                             }
 
                             QuietLabel {
-                                font.pixelSize: root.fontNote
+                                font.pixelSize: root.fontIntro
+                                color: root.bodyText
                                 text: "Small Latin sentences, big ideas. Find one by its Latin or by an English word, read what it means, and try the Quiz. A full law dictionary covers everything. This one covers only the Latin maxims."
                             }
                         }
@@ -1009,51 +940,32 @@ Panel {
                 }
 
                 // ---- Quiz
-                // Gaps between blocks are always gapBlock. When the slot is
-                // taller than the content, the three answer cards share the
-                // leftover height equally (their text stays centred).
+                // Cards are natural height (text + modest equal padding).
+                // Gaps between blocks stay at gapBlock. When the slot is
+                // taller than the group, the whole group is vertically
+                // centered; the boxes themselves are not stretched.
                 Flickable {
                     id: playFlick
+                    objectName: "playFlick"
                     anchors.fill: parent
                     visible: root.ready && root.browsing && root.tab === "quiz"
                     contentWidth: width
-                    contentHeight: playCol.implicitHeight
+                    contentHeight: Math.max(height, playCol.implicitHeight)
                     clip: true
                     boundsBehavior: Flickable.StopAtBounds
                     interactive: contentHeight > height
 
-                    readonly property int quizBlockCount: {
-                        var n = 0
-                        var kids = playCol.children
-                        for (var i = 0; i < kids.length; i++) {
-                            var c = kids[i]
-                            if (!c || !c.visible) continue
-                            if (c.natural !== undefined || c.height > 1) n++
-                        }
-                        return n
-                    }
-                    readonly property int quizNatural: {
-                        var h = 0
-                        var kids = playCol.children
-                        for (var i = 0; i < kids.length; i++) {
-                            var c = kids[i]
-                            if (!c || !c.visible) continue
-                            if (c.natural !== undefined) h += c.natural
-                            else if (c.height > 1) h += c.height
-                        }
-                        return h
-                    }
-                    readonly property int quizCards: root.playQ ? root.playQ.choices.length : 0
-                    readonly property int cardExtra: {
-                        if (playFlick.quizCards < 1) return 0
-                        var room = playFlick.height - playFlick.quizNatural - Math.max(0, playFlick.quizBlockCount - 1) * root.gapBlock
-                        return Math.max(0, Math.min(Style.space(120), Math.floor(room / playFlick.quizCards)))
-                    }
-
                     Column {
                         id: playCol
+                    objectName: "playCol"
                         width: playFlick.width
                         spacing: root.gapBlock
+                        y: {
+                            var h = implicitHeight
+                            var room = playFlick.height
+                            if (room <= h) return 0
+                            return Math.floor((room - h) / 2)
+                        }
 
                         QuietLabel {
                             font.pixelSize: root.fontHeroMeaning
@@ -1083,7 +995,7 @@ Panel {
                                 required property int index
                                 readonly property int natural: choiceText.implicitHeight + Style.space(28)
                                 width: playCol.width
-                                height: choiceBtn.natural + playFlick.cardExtra
+                                height: choiceBtn.natural
                                 color: "transparent"
                                 border.width: 1
                                 border.color: choiceText.color
@@ -1139,6 +1051,7 @@ Panel {
                 // rows is gapBlock (2 x rowPad of padding + the list spacing).
                 ListView {
                     id: resultsView
+                    objectName: "resultsView"
                     readonly property int rowPad: Style.space(8)
                     width: parent.width
                     anchors.top: themeHeader.visible ? themeHeader.bottom : (azFlow.visible ? azFlow.bottom : parent.top)
@@ -1234,17 +1147,19 @@ Panel {
 
                 // ---- Detail
                 // Back/Copy stay pinned at the top of the slot, like the
-                // Themes header. The lemma (fontHero) and meaning
-                // (fontHeroMeaning) form a block that is vertically centered
+                // Themes header. The lemma (fontDetailLemma, twice display)
+                // and meaning (fontDetailMeaning) form a block centered
                 // in the remaining space, with at least gapBlock under the
                 // buttons. A long entry starts at that minimum and scrolls.
                 Item {
                     id: detailPage
+                    objectName: "detailPage"
                     anchors.fill: parent
                     visible: !!root.detail
 
                     Row {
                         id: detailChrome
+                    objectName: "detailChrome"
                         width: parent.width
                         spacing: Style.space(8)
 
@@ -1283,6 +1198,7 @@ Panel {
 
                         Column {
                             id: detailColumn
+                        objectName: "detailColumn"
                             width: detailFlick.width
                             spacing: root.gapLine
                             y: {
@@ -1296,13 +1212,14 @@ Panel {
 
                             TextEdit {
                                 id: lemmaEdit
+                                objectName: "lemmaEdit"
                                 width: parent.width
                                 readOnly: true
                                 wrapMode: TextEdit.Wrap
                                 textFormat: TextEdit.PlainText
                                 color: root.textColor
                                 font.family: root.fontFamily
-                                font.pixelSize: root.fontHero
+                                font.pixelSize: root.fontDetailLemma
                                 font.bold: true
                                 font.italic: true
                                 text: detailColumn.entry.lemma || ""
@@ -1323,7 +1240,7 @@ Panel {
 
                             BodyText {
                                 visible: !!(detailColumn.entry.meaning)
-                                font.pixelSize: root.fontHeroMeaning
+                                font.pixelSize: root.fontDetailMeaning
                                 text: detailColumn.entry.meaning || ""
                             }
                         }
@@ -1334,6 +1251,7 @@ Panel {
 
             Text {
                 id: creditLine
+                objectName: "creditLine"
                 anchors.bottom: parent.bottom
                 width: parent.width
                 textFormat: Text.PlainText
