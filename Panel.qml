@@ -399,6 +399,21 @@ Panel {
         return slotBottom.y - vpBottom.y
     }
 
+    function homeSlotHeight() {
+        return bodySlot ? bodySlot.height : 0
+    }
+
+    // Pixels the Home credits line's bottom sits above bodySlot's bottom.
+    // On a tall panel the Home column is stretched so this should be a
+    // small gap (credits near the footer). Negative means overflow.
+    function homeCreditsBottomGap() {
+        if (!bodySlot || !homeCredits || !homeCredits.visible) return 0
+        var slotBottom = bodySlot.mapToItem(inner, 0, bodySlot.height)
+        var credBottom = homeCredits.mapToItem(inner, 0, homeCredits.height)
+        if (!slotBottom || !credBottom) return 0
+        return slotBottom.y - credBottom.y
+    }
+
     KeyboardPanel {
         id: panel
         anchorItem: root.anchorItem
@@ -521,6 +536,10 @@ Panel {
                 clip: true
 
                 // ---- Home
+                // The page fills bodySlot: header at the top, credits/Shuffle
+                // at the bottom, leftover height shared by two spacers so the
+                // lower half is not empty. If the minimum content is taller
+                // than the slot (short screens), the Flickable scrolls.
                 Flickable {
                     id: homeFlick
                     anchors.fill: parent
@@ -528,105 +547,153 @@ Panel {
                     clip: true
                     boundsBehavior: Flickable.StopAtBounds
                     contentWidth: width
-                    contentHeight: homeCol.implicitHeight
+                    contentHeight: homePage.height
                     interactive: contentHeight > height
-                    Column {
-                    id: homeCol
-                    width: parent.width
-                    spacing: Style.space(10)
 
-                    QuietLabel {
-                        text: "Type a maxim in Latin, or English words such as \u201cburden of proof\u201d. Open a result to read the Latin and its meaning. Ctrl+Left or Ctrl+Right moves between the tabs."
+                    readonly property int homeLeftover: {
+                        var used = homeHeader.implicitHeight + homeMotd.implicitHeight + homeFoot.implicitHeight
+                        return homeFlick.height - used
                     }
+                    // Use all leftover to fill; never add a minimum spacer
+                    // that would push credits past the slot (short screens
+                    // get a 0 gap and may scroll instead).
+                    readonly property int homeGap: homeFlick.homeLeftover > 0
+                        ? Math.floor(homeFlick.homeLeftover / 2)
+                        : 0
 
-                    QuietLabel {
-                        text: "This is a Latin maxim dictionary: 3,348 Latin maxims and phrases with their English meanings, taken from three old law dictionaries. A proper law dictionary also covers English legal terms, doctrines and definitions. This one covers only the Latin."
-                    }
+                    Item {
+                        id: homePage
+                        width: homeFlick.width
+                        height: Math.max(homeFlick.height, homeHeader.implicitHeight + homeMotd.implicitHeight + homeFoot.implicitHeight + homeFlick.homeGap * 2)
 
-                    QuietLabel {
-                        visible: root.todayMaxims && root.todayMaxims.length > 0
-                        text: "Maxims of the day"
-                        font.bold: true
-                    }
+                        Column {
+                            id: homeStack
+                            width: parent.width
+                            height: parent.height
+                            spacing: 0
 
-                    Repeater {
-                        model: root.todayMaxims
-                        delegate: Item {
-                            id: motdRow
-                            required property var modelData
-                            width: homeCol.width
-                            height: motdCol.implicitHeight
                             Column {
-                                id: motdCol
+                                id: homeHeader
                                 width: parent.width
-                                spacing: Style.space(2)
+                                spacing: Style.space(8)
+
+                                QuietLabel {
+                                    text: "Type a maxim in Latin, or English words such as \u201cburden of proof\u201d. Open a result to read the Latin and its meaning. Ctrl+Left or Ctrl+Right moves between the tabs."
+                                }
+
+                                QuietLabel {
+                                    text: "This is a Latin maxim dictionary: 3,348 Latin maxims and phrases with their English meanings, taken from three old law dictionaries. A proper law dictionary also covers English legal terms, doctrines and definitions. This one covers only the Latin."
+                                }
+
+                                QuietLabel {
+                                    visible: root.todayMaxims && root.todayMaxims.length > 0
+                                    text: "Maxims of the day"
+                                    font.bold: true
+                                }
+                            }
+
+                            Item {
+                                width: 1
+                                height: homeFlick.homeGap
+                            }
+
+                            Column {
+                                id: homeMotd
+                                width: parent.width
+                                spacing: Style.space(14)
+
+                                Repeater {
+                                    model: root.todayMaxims
+                                    delegate: Item {
+                                        id: motdRow
+                                        required property var modelData
+                                        width: homeMotd.width
+                                        height: motdCol.implicitHeight + Style.space(6)
+                                        Column {
+                                            id: motdCol
+                                            width: parent.width
+                                            spacing: Style.space(4)
+                                            Text {
+                                                width: parent.width
+                                                textFormat: Text.PlainText
+                                                wrapMode: Text.WordWrap
+                                                maximumLineCount: 2
+                                                elide: Text.ElideRight
+                                                text: motdRow.modelData ? (motdRow.modelData.lemma || "") : ""
+                                                color: root.textColor
+                                                font.family: root.fontFamily
+                                                font.pixelSize: Style.font.heading
+                                                font.bold: true
+                                                font.italic: true
+                                            }
+                                            BodyText {
+                                                maximumLineCount: 4
+                                                elide: Text.ElideRight
+                                                text: motdRow.modelData ? (motdRow.modelData.meaning || "") : ""
+                                            }
+                                        }
+                                        MouseArea {
+                                            anchors.fill: parent
+                                            onClicked: if (motdRow.modelData) root.openDetail(motdRow.modelData, -1)
+                                        }
+                                    }
+                                }
+                            }
+
+                            Item {
+                                width: 1
+                                height: homeFlick.homeGap
+                            }
+
+                            Column {
+                                id: homeFoot
+                                width: parent.width
+                                spacing: Style.space(8)
+
+                                Row {
+                                    spacing: Style.space(8)
+                                    Button {
+                                        text: "Shuffle"
+                                        bordered: true
+                                        foreground: root.textColor
+                                        fontFamily: root.fontFamily
+                                        fontSize: Style.font.title
+                                        onClicked: root.shuffleMaxim()
+                                    }
+                                }
+
                                 Text {
                                     width: parent.width
+                                    visible: !!root.shuffled
                                     textFormat: Text.PlainText
                                     wrapMode: Text.WordWrap
-                                    maximumLineCount: 2
-                                    elide: Text.ElideRight
-                                    text: motdRow.modelData ? (motdRow.modelData.lemma || "") : ""
+                                    text: root.shuffled ? (root.shuffled.lemma || "") : ""
                                     color: root.textColor
                                     font.family: root.fontFamily
                                     font.pixelSize: Style.font.heading
                                     font.bold: true
                                     font.italic: true
                                 }
+
                                 BodyText {
+                                    visible: !!root.shuffled
                                     maximumLineCount: 4
                                     elide: Text.ElideRight
-                                    text: motdRow.modelData ? (motdRow.modelData.meaning || "") : ""
+                                    text: root.shuffled ? (root.shuffled.meaning || "") : ""
+                                }
+
+                                MouseArea {
+                                    width: parent.width
+                                    height: root.shuffled ? Style.space(8) : 0
+                                    onClicked: if (root.shuffled) root.openDetail(root.shuffled, -1)
+                                }
+
+                                QuietLabel {
+                                    id: homeCredits
+                                    text: "The maxims are from Bouvier, A Law Dictionary (1856); Black, A Law Dictionary (1910); and Trayner, Latin Phrases and Maxims (1861)."
                                 }
                             }
-                            MouseArea {
-                                anchors.fill: parent
-                                onClicked: if (motdRow.modelData) root.openDetail(motdRow.modelData, -1)
-                            }
                         }
-                    }
-
-                    Row {
-                        spacing: Style.space(8)
-                        Button {
-                            text: "Shuffle"
-                            bordered: true
-                            foreground: root.textColor
-                            fontFamily: root.fontFamily
-                            fontSize: Style.font.title
-                            onClicked: root.shuffleMaxim()
-                        }
-                    }
-
-                    Text {
-                        width: parent.width
-                        visible: !!root.shuffled
-                        textFormat: Text.PlainText
-                        wrapMode: Text.WordWrap
-                        text: root.shuffled ? (root.shuffled.lemma || "") : ""
-                        color: root.textColor
-                        font.family: root.fontFamily
-                        font.pixelSize: Style.font.heading
-                        font.bold: true
-                        font.italic: true
-                    }
-
-                    BodyText {
-                        visible: !!root.shuffled
-                        maximumLineCount: 4
-                        elide: Text.ElideRight
-                        text: root.shuffled ? (root.shuffled.meaning || "") : ""
-                    }
-
-                    MouseArea {
-                        width: parent.width
-                        height: root.shuffled ? Style.space(8) : 0
-                        onClicked: if (root.shuffled) root.openDetail(root.shuffled, -1)
-                    }
-
-                    QuietLabel {
-                        text: "The maxims are from Bouvier, A Law Dictionary (1856); Black, A Law Dictionary (1910); and Trayner, Latin Phrases and Maxims (1861)."
-                    }
                     }
                 }
 
