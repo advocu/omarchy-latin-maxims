@@ -19,7 +19,7 @@ The widget goes to the right side of the bar.
 - Small typo forgiveness when nothing else matches.
 - The search box stays at the top. Under it, tabs: Home, A-Z, and Quiz, and, when the dictionary includes them, Themes and Famous.
 - Home shows a short how-to, a short note that this covers only the Latin maxims, several maxims of the day (from the local date, consecutive entries starting at that day's maxim; the same set stays all day), a Shuffle button for another maxim at random, and a short credit to the three dictionaries.
-- Themes lists topic chips; A-Z lists by first letter; Famous is a shelf of well-known maxims. Those three only appear when the dictionary carries the matching fields.
+- Themes opens on a grid of every topic (click one to list its maxims, Back or Esc returns to the grid); A-Z lists by first letter; Famous is a shelf of well-known maxims. Those three only appear when the dictionary carries the matching fields.
 - Quiz is a short offline quiz: the maxim is shown, and you pick the right meaning from three choices taken from other entries in the dictionary. Next goes to another question. The score lasts only for the session. Quiz is hidden if the dictionary has too few distinct meanings to make a question.
 - Open a result to see the Latin and its meaning. Tap a Latin word in the maxim to list other entries that contain it. Copy puts the maxim on the clipboard.
 - Ctrl+Left or Ctrl+Right moves between tabs. Plain Tab still moves to the next bar panel.
