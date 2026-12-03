@@ -33,6 +33,7 @@ Panel {
     property bool storeFailed: false
     property var clock: null
     property var todayMaxim: null
+    property var todayMaxims: []
 
     readonly property bool ready: !!(root.store && root.store.index)
     readonly property string loadError: root.storeFailed
@@ -65,7 +66,7 @@ Panel {
         if (root.showThemesTab) t.push("themes")
         if (root.showFamousTab) t.push("famous")
         t.push("az")
-        if (root.showPlayTab) t.push("play")
+        if (root.showPlayTab) t.push("quiz")
         return t
     }
 
@@ -111,7 +112,7 @@ Panel {
         root.selectedIndex = -1
         if (name !== "themes") root.themeFilter = ""
         if (name !== "az") root.azLetter = ""
-        if (name === "play" && !root.playQ) root.startPlay()
+        if (name === "quiz" && !root.playQ) root.startPlay()
         root.refreshBrowse()
     }
 
@@ -155,9 +156,14 @@ Panel {
     }
 
     function refreshTodayMaxim() {
-        root.todayMaxim = (root.ready && root.store && root.store.entries && root.query.trim() === "")
-            ? Search.maximOfTheDay(root.store.entries, root.dateNow())
-            : null
+        if (!(root.ready && root.store && root.store.entries && root.query.trim() === "")) {
+            root.todayMaxim = null
+            root.todayMaxims = []
+            return
+        }
+        var list = Search.maximsOfTheDay(root.store.entries, root.dateNow(), root.todayCount)
+        root.todayMaxims = list
+        root.todayMaxim = list.length ? list[0] : null
     }
 
     function requestStore() {
@@ -358,25 +364,40 @@ Panel {
     // shell exposes (availableCardWidth / availableCardHeight).
     readonly property int desiredWidth: Style.space(1120)
     readonly property int desiredInnerHeight: Style.space(880)
-    readonly property int desiredBodyHeight: Style.space(800)
-    readonly property int bodyMaxHeight: {
-        var avail = panel.availableCardHeight
-        var inset = panel.verticalContentInset || 0
-        var pad = Style.space(20) * 2
-        var chrome = (searchField.implicitHeight || 0) + (tabRow.visible ? tabRow.implicitHeight : 0) + (creditLine.implicitHeight || 0) + Style.space(12) * 3
-        var want = root.desiredBodyHeight
-        var inner = avail > 0 ? (avail - inset - pad - chrome) : want
-        return Math.max(Style.space(160), Math.min(want, Math.floor(inner)))
+    // 5 maxims fill the 1120x880 body; fewer on a short screen so they stay readable.
+    readonly property int todayCount: {
+        var h = bodySlot.height
+        if (h >= Style.space(640)) return 5
+        if (h >= Style.space(480)) return 4
+        return 3
     }
-    readonly property int browseChromeHeight: {
-        var h = 0
-        if (themeFlow.visible) h += themeFlow.height + Style.space(12)
-        if (azFlow.visible) h += azFlow.height + Style.space(12)
-        return h
-    }
-    readonly property int listHeight: Math.max(0, root.bodyMaxHeight - root.browseChromeHeight)
     readonly property int panelContentWidth: panel.contentWidth
     readonly property int panelContentHeight: panel.contentHeight
+
+    onTodayCountChanged: if (root.opened) root.refreshTodayMaxim()
+
+    function scrollListToEnd() {
+        if (resultsView.visible) resultsView.positionViewAtEnd()
+        else if (playFlick.visible) playFlick.contentY = Math.max(0, playFlick.contentHeight - playFlick.height)
+        else if (detailFlick.visible) detailFlick.contentY = Math.max(0, detailFlick.contentHeight - detailFlick.height)
+        else if (homeFlick.visible) homeFlick.contentY = Math.max(0, homeFlick.contentHeight - homeFlick.height)
+    }
+
+    // How many pixels the active viewport's bottom sits above bodySlot's
+    // bottom. Zero or positive means the list ends inside the inner area,
+    // above the footer and the panel border.
+    function viewportBottomGap() {
+        if (!bodySlot) return 0
+        var slotBottom = bodySlot.mapToItem(inner, 0, bodySlot.height)
+        var vp = null
+        if (resultsView.visible) vp = resultsView
+        else if (playFlick.visible) vp = playFlick
+        else if (detailFlick.visible) vp = detailFlick
+        else if (homeFlick.visible) vp = homeFlick
+        if (!vp || !slotBottom) return 0
+        var vpBottom = vp.mapToItem(inner, 0, vp.height)
+        return slotBottom.y - vpBottom.y
+    }
 
     KeyboardPanel {
         id: panel
@@ -408,11 +429,14 @@ Panel {
         }
 
         Item {
+            id: inner
             anchors.fill: parent
             anchors.margins: Style.space(20)
+            clip: true
 
             Column {
-                id: mainColumn
+                id: topChrome
+                anchors.top: parent.top
                 width: parent.width
                 spacing: Style.space(12)
 
@@ -483,50 +507,83 @@ Panel {
                     visible: root.lookupWord !== "" && !root.detail && root.query.trim() === ""
                     text: "Lemmas containing \u201c" + root.lookupWord + "\u201d."
                 }
+            }
+
+            // Body sits between the chrome and the footer and is clipped to
+            // the panel's inner area so list rows cannot paint past the border.
+            Item {
+                id: bodySlot
+                anchors.top: topChrome.bottom
+                anchors.bottom: creditLine.top
+                anchors.topMargin: Style.space(12)
+                anchors.bottomMargin: Style.space(12)
+                width: parent.width
+                clip: true
 
                 // ---- Home
-                Column {
+                Flickable {
+                    id: homeFlick
+                    anchors.fill: parent
+                    visible: root.ready && root.browsing && root.tab === "home"
+                    clip: true
+                    boundsBehavior: Flickable.StopAtBounds
+                    contentWidth: width
+                    contentHeight: homeCol.implicitHeight
+                    interactive: contentHeight > height
+                    Column {
                     id: homeCol
                     width: parent.width
                     spacing: Style.space(10)
-                    visible: root.ready && root.browsing && root.tab === "home"
 
                     QuietLabel {
                         text: "Type a maxim in Latin, or English words such as \u201cburden of proof\u201d. Open a result to read the Latin and its meaning. Ctrl+Left or Ctrl+Right moves between the tabs."
                     }
 
                     QuietLabel {
-                        visible: !!root.todayMaxim
-                        text: "Maxim of the day"
+                        text: "This is a Latin maxim dictionary: 3,348 Latin maxims and phrases with their English meanings, taken from three old law dictionaries. A proper law dictionary also covers English legal terms, doctrines and definitions. This one covers only the Latin."
+                    }
+
+                    QuietLabel {
+                        visible: root.todayMaxims && root.todayMaxims.length > 0
+                        text: "Maxims of the day"
                         font.bold: true
                     }
 
-                    Text {
-                        width: parent.width
-                        visible: !!root.todayMaxim
-                        textFormat: Text.PlainText
-                        wrapMode: Text.WordWrap
-                        maximumLineCount: 2
-                        elide: Text.ElideRight
-                        text: root.todayMaxim ? (root.todayMaxim.lemma || "") : ""
-                        color: root.textColor
-                        font.family: root.fontFamily
-                        font.pixelSize: Style.font.heading
-                        font.bold: true
-                        font.italic: true
-                    }
-
-                    BodyText {
-                        visible: !!root.todayMaxim
-                        maximumLineCount: 4
-                        elide: Text.ElideRight
-                        text: root.todayMaxim ? (root.todayMaxim.meaning || "") : ""
-                    }
-
-                    MouseArea {
-                        width: parent.width
-                        height: root.todayMaxim ? Style.space(8) : 0
-                        onClicked: if (root.todayMaxim) root.openDetail(root.todayMaxim, -1)
+                    Repeater {
+                        model: root.todayMaxims
+                        delegate: Item {
+                            id: motdRow
+                            required property var modelData
+                            width: homeCol.width
+                            height: motdCol.implicitHeight
+                            Column {
+                                id: motdCol
+                                width: parent.width
+                                spacing: Style.space(2)
+                                Text {
+                                    width: parent.width
+                                    textFormat: Text.PlainText
+                                    wrapMode: Text.WordWrap
+                                    maximumLineCount: 2
+                                    elide: Text.ElideRight
+                                    text: motdRow.modelData ? (motdRow.modelData.lemma || "") : ""
+                                    color: root.textColor
+                                    font.family: root.fontFamily
+                                    font.pixelSize: Style.font.heading
+                                    font.bold: true
+                                    font.italic: true
+                                }
+                                BodyText {
+                                    maximumLineCount: 4
+                                    elide: Text.ElideRight
+                                    text: motdRow.modelData ? (motdRow.modelData.meaning || "") : ""
+                                }
+                            }
+                            MouseArea {
+                                anchors.fill: parent
+                                onClicked: if (motdRow.modelData) root.openDetail(motdRow.modelData, -1)
+                            }
+                        }
                     }
 
                     Row {
@@ -566,11 +623,17 @@ Panel {
                         height: root.shuffled ? Style.space(8) : 0
                         onClicked: if (root.shuffled) root.openDetail(root.shuffled, -1)
                     }
+
+                    QuietLabel {
+                        text: "The maxims are from Bouvier, A Law Dictionary (1856); Black, A Law Dictionary (1910); and Trayner, Latin Phrases and Maxims (1861)."
+                    }
+                    }
                 }
 
                 // ---- Theme chips
                 Flow {
                     id: themeFlow
+                    anchors.top: parent.top
                     width: parent.width
                     spacing: Style.space(8)
                     visible: root.ready && root.browsing && root.tab === "themes"
@@ -594,6 +657,8 @@ Panel {
                 }
 
                 QuietLabel {
+                    anchors.top: themeFlow.bottom
+                    anchors.topMargin: Style.space(8)
                     visible: root.ready && root.browsing && root.tab === "themes" && root.themeFilter === ""
                     text: "Choose a theme."
                 }
@@ -601,6 +666,7 @@ Panel {
                 // ---- A-Z
                 Flow {
                     id: azFlow
+                    anchors.top: parent.top
                     width: parent.width
                     spacing: Style.space(8)
                     visible: root.ready && root.browsing && root.tab === "az"
@@ -626,16 +692,17 @@ Panel {
                 }
 
                 QuietLabel {
+                    anchors.top: azFlow.bottom
+                    anchors.topMargin: Style.space(8)
                     visible: root.ready && root.browsing && root.tab === "az" && root.azLetter === ""
                     text: "Choose a letter."
                 }
 
-                // ---- Play
+                // ---- Quiz
                 Flickable {
                     id: playFlick
-                    width: parent.width
-                    visible: root.ready && root.browsing && root.tab === "play"
-                    height: visible ? Math.min(playCol.implicitHeight, root.bodyMaxHeight) : 0
+                    anchors.fill: parent
+                    visible: root.ready && root.browsing && root.tab === "quiz"
                     contentHeight: playCol.implicitHeight
                     clip: true
                     boundsBehavior: Flickable.StopAtBounds
@@ -724,8 +791,10 @@ Panel {
                 ListView {
                     id: resultsView
                     width: parent.width
+                    anchors.top: themeFlow.visible ? themeFlow.bottom : (azFlow.visible ? azFlow.bottom : parent.top)
+                    anchors.topMargin: (themeFlow.visible || azFlow.visible) ? Style.space(8) : 0
+                    anchors.bottom: parent.bottom
                     visible: !root.detail && root.results.length > 0 && (root.query.trim() !== "" || root.lookupWord !== "" || root.tab === "famous" || root.themeFilter !== "" || root.azLetter !== "")
-                    height: visible ? Math.min(contentHeight, root.listHeight) : 0
                     clip: true
                     cacheBuffer: Style.space(800)
                     boundsBehavior: Flickable.StopAtBounds
@@ -815,9 +884,8 @@ Panel {
                 // ---- Detail
                 Flickable {
                     id: detailFlick
-                    width: parent.width
+                    anchors.fill: parent
                     visible: !!root.detail
-                    height: visible ? Math.min(detailColumn.implicitHeight, root.bodyMaxHeight) : 0
                     contentWidth: width
                     contentHeight: detailColumn.implicitHeight
                     clip: true
@@ -889,18 +957,20 @@ Panel {
                     }
                 }
 
-                Text {
-                    id: creditLine
-                    width: parent.width
-                    textFormat: Text.PlainText
-                    wrapMode: Text.WordWrap
-                    text: (root.ready ? root.store.entryCount + " maxims, offline. " : "")
-                        + "A historical and linguistic reference, not legal advice."
-                    color: root.secondaryText
-                    font.family: root.fontFamily
-                    font.pixelSize: Style.font.bodySmall
-                    font.italic: true
-                }
+            }
+
+            Text {
+                id: creditLine
+                anchors.bottom: parent.bottom
+                width: parent.width
+                textFormat: Text.PlainText
+                wrapMode: Text.WordWrap
+                text: (root.ready ? root.store.entryCount + " maxims, offline. " : "")
+                    + "A historical and linguistic reference, not legal advice."
+                color: root.secondaryText
+                font.family: root.fontFamily
+                font.pixelSize: Style.font.bodySmall
+                font.italic: true
             }
         }
     }

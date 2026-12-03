@@ -17,10 +17,10 @@ The widget goes to the right side of the bar.
 - Search as you type. Latin matches the start of a maxim, a known variant spelling, or any word in it. English words match a word or phrase in the literal translation or the meaning, so `burden of proof` finds the Latin for it.
 - Long marks and ligatures make no difference: `aequitas`, `æquitas`, and `nisi` without macrons all work. Where a source records another spelling, such as `equitas`, that spelling is searchable too.
 - Small typo forgiveness when nothing else matches.
-- The search box stays at the top. Under it, tabs: Home, A-Z, and Play, and, when the dictionary includes them, Themes and Famous.
-- Home shows a short how-to, the maxim of the day (from the local date; the same maxim stays all day), and a Shuffle button for another maxim at random.
+- The search box stays at the top. Under it, tabs: Home, A-Z, and Quiz, and, when the dictionary includes them, Themes and Famous.
+- Home shows a short how-to, a note that this is a Latin maxim dictionary of 3,348 entries (not a full English law dictionary), several maxims of the day (from the local date, consecutive entries starting at that day's maxim; the same set stays all day), a Shuffle button for another maxim at random, and a short credit to the three dictionaries.
 - Themes lists topic chips; A-Z lists by first letter; Famous is a shelf of well-known maxims. Those three only appear when the dictionary carries the matching fields.
-- Play is a short offline quiz: the maxim is shown, and you pick the right meaning from three choices taken from other entries in the dictionary. Next goes to another question. The score lasts only for the session. Play is hidden if the dictionary has too few distinct meanings to make a question.
+- Quiz is a short offline quiz: the maxim is shown, and you pick the right meaning from three choices taken from other entries in the dictionary. Next goes to another question. The score lasts only for the session. Quiz is hidden if the dictionary has too few distinct meanings to make a question.
 - Open a result to see the Latin and its meaning. Tap a Latin word in the maxim to list other entries that contain it. Copy puts the maxim on the clipboard.
 - Ctrl+Left or Ctrl+Right moves between tabs. Plain Tab still moves to the next bar panel.
 

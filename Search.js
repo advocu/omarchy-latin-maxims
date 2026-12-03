@@ -274,14 +274,33 @@ function sourceLine(entry) {
 // count taken from the date's local year, month, and day fields (not the
 // UTC clock), so the same calendar day always yields the same index.
 // Entry order is the array order as stored; nothing is filtered or reordered.
-function maximOfTheDay(entries, date) {
-    if (!entries || entries.length === 0) return null
+function maximOfTheDayIndex(entries, date) {
+    if (!entries || entries.length === 0) return -1
     var d = date || new Date()
     if (typeof d.getFullYear !== "function") d = new Date(d)
     var dayNumber = Math.floor(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / 86400000)
-    if (!isFinite(dayNumber)) return null
+    if (!isFinite(dayNumber)) return -1
     var n = entries.length
-    return entries[((dayNumber % n) + n) % n]
+    return ((dayNumber % n) + n) % n
+}
+
+function maximOfTheDay(entries, date) {
+    var i = maximOfTheDayIndex(entries, date)
+    return i < 0 ? null : entries[i]
+}
+
+// count consecutive entries starting at maximOfTheDay, wrapping around
+// the file order. Same calendar day and count always yield the same list.
+function maximsOfTheDay(entries, date, count) {
+    var list = entries || []
+    var start = maximOfTheDayIndex(list, date)
+    if (start < 0) return []
+    var c = Math.floor(Number(count))
+    if (!isFinite(c) || c < 1) c = 1
+    if (c > list.length) c = list.length
+    var out = []
+    for (var k = 0; k < c; k++) out.push(list[(start + k) % list.length])
+    return out
 }
 
 function asResults(entries) {
