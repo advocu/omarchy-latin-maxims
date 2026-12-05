@@ -420,6 +420,20 @@ function presentLetters(entries) {
     return out
 }
 
+// Set of first letters (a-z) that have at least one lemma, read from the
+// index's folded lemmas in one pass. Same answer as
+// entriesWithLetter(entries, L).length > 0 for every L, without folding
+// every lemma again per letter.
+function letterSet(index) {
+    var out = {}
+    var items = index && index.items ? index.items : []
+    for (var i = 0; i < items.length; i++) {
+        var L = items[i].lemma.charAt(0)
+        if (L >= "a" && L <= "z") out[L] = true
+    }
+    return out
+}
+
 function entriesWithLetter(entries, letter) {
     var L = fold(letter).charAt(0)
     var out = []

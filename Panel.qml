@@ -253,6 +253,7 @@ Panel {
         storeHolder.bundle = data
         storeHolder.entries = data.entries
         storeHolder.index = Search.buildIndex(data.entries)
+        storeHolder.letters = Search.letterSet(storeHolder.index)
         storeHolder.entryCount = data.entries.length
         storeHolder.loadMs = Date.now() - started
         console.info("latin-maxims: indexed " + storeHolder.entryCount + " entries in " + storeHolder.loadMs + " ms")
@@ -386,6 +387,7 @@ Panel {
         property var bundle: null
         property var index: null
         property var entries: null
+        property var letters: ({})
         property int entryCount: 0
         property real loadMs: 0
         property string error: ""
@@ -984,7 +986,9 @@ Panel {
                         delegate: Button {
                             id: letterBtn
                             required property var modelData
-                            property bool has: root.ready && Search.entriesWithLetter(root.store.entries, letterBtn.modelData).length > 0
+                            // One lookup per letter in a set built with the index. A full
+                            // scan per letter here cost ~250 ms on the first open (G9).
+                            property bool has: root.ready && root.store.letters[letterBtn.modelData] === true
                             text: letterBtn.modelData.toUpperCase()
                             bordered: root.azLetter === letterBtn.modelData
                             foreground: letterBtn.has ? (root.azLetter === letterBtn.modelData ? root.accentColor : root.textColor) : root.secondaryText
