@@ -4,6 +4,8 @@ A bar widget for the Omarchy shell. Click the icon, type a Latin maxim or a few 
 
 Latin Maxims is a historical and linguistic reference, not legal advice.
 
+![Latin Maxims panel: the English words "from the beginning" find Ab initio and related maxims](screenshots/search.png)
+
 ## Install
 
 ```sh
@@ -16,6 +18,9 @@ The widget goes to the right side of the bar.
 
 - Search as you type. Latin matches the start of a maxim, a known variant spelling, or any word in it. English words match a word or phrase in the literal translation or the meaning, so `burden of proof` finds the Latin for it.
 - Long marks and ligatures make no difference: `aequitas`, `æquitas`, and `nisi` without macrons all work. Where a source records another spelling, such as `equitas`, that spelling is searchable too.
+
+  ![Typing aequitas lists the maxims that begin with it](screenshots/aequitas.png)
+
 - Small typo forgiveness when nothing else matches.
 - The search box stays at the top. Under it, tabs: Home, A-Z, and Quiz, and, when the dictionary includes them, Themes and Famous.
 - Home shows a short how-to, a short note that this covers only the Latin maxims, several maxims of the day (from the local date, consecutive entries starting at that day's maxim; the same set stays all day), a Shuffle button for another maxim at random, and a short credit to the three dictionaries.
