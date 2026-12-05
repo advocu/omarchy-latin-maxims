@@ -72,9 +72,19 @@ Panel {
 
     // G9 one-shot: time from the first open to the first frame where the
     // Home (or results) list is bound and has items. Later opens log nothing.
+    // Start also covers a host that creates the panel already open (a Loader
+    // made active with opened already true, so onOpenedChanged sees no edge).
+    // End prefers frameSwapped, but if that signal never arrives — as on a
+    // Quickshell PanelWindow, or when Window.window is the bar rather than
+    // the popout that paints the list — logs at the first bound count > 0.
     property bool g9ColdLogged: false
     property var g9ColdStartMs: 0
     property bool g9AwaitingFrame: false
+
+    function g9MarkStart() {
+        if (!root.g9ColdLogged && !root.g9ColdStartMs)
+            root.g9ColdStartMs = Date.now()
+    }
 
     function g9LogColdBind() {
         if (root.g9ColdLogged || !root.g9ColdStartMs) return
@@ -84,24 +94,37 @@ Panel {
     }
 
     function g9OnListBound() {
-        if (root.g9ColdLogged || !root.g9ColdStartMs || root.g9AwaitingFrame) return
-        // Prefer the next window frame so the end mark is the first frame
-        // the list is bound with items. Fall back if no window is attached.
-        if (root.Window.window) root.g9AwaitingFrame = true
-        else root.g9LogColdBind()
+        if (root.g9ColdLogged || !root.g9ColdStartMs) return
+        if (!root.g9AwaitingFrame && root.Window.window) {
+            // Arm frameSwapped if a window is attached, and fall back on the
+            // next event-loop turn if that signal never arrives. No Timer.
+            root.g9AwaitingFrame = true
+            Qt.callLater(function() { root.g9LogColdBind() })
+            return
+        }
+        if (!root.g9AwaitingFrame)
+            root.g9LogColdBind()
+    }
+
+    function g9OnOpened() {
+        root.g9MarkStart()
+        root.requestStore()
+        root.refreshTodayMaxim()
+        if ((homeMotdRepeater && homeMotdRepeater.count > 0) || (resultsView && resultsView.count > 0))
+            root.g9OnListBound()
     }
 
     onOpenedChanged: {
         if (root.opened) {
-            if (!root.g9ColdLogged && !root.g9ColdStartMs)
-                root.g9ColdStartMs = Date.now()
-            root.requestStore()
-            root.refreshTodayMaxim()
-            if ((homeMotdRepeater && homeMotdRepeater.count > 0) || (resultsView && resultsView.count > 0))
-                root.g9OnListBound()
+            root.g9OnOpened()
         } else {
             root.selectedIndex = -1
         }
+    }
+
+    Component.onCompleted: {
+        if (root.opened)
+            root.g9OnOpened()
     }
 
     Connections {
@@ -113,6 +136,10 @@ Panel {
     onClockChanged: root.refreshTodayMaxim()
 
     function open() {
+        // Record start before requestStore so a list bind during the load
+        // cannot beat the start timestamp (open() runs while opened is still false).
+        if (!root.opened)
+            root.g9MarkStart()
         root.requestStore()
         root.controller.show()
     }
