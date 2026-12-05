@@ -70,13 +70,44 @@ Panel {
         return t
     }
 
+    // G9 one-shot: time from the first open to the first frame where the
+    // Home (or results) list is bound and has items. Later opens log nothing.
+    property bool g9ColdLogged: false
+    property var g9ColdStartMs: 0
+    property bool g9AwaitingFrame: false
+
+    function g9LogColdBind() {
+        if (root.g9ColdLogged || !root.g9ColdStartMs) return
+        root.g9ColdLogged = true
+        root.g9AwaitingFrame = false
+        console.log("latin-maxims g9 cold_bind_ms=" + Math.round(Date.now() - root.g9ColdStartMs))
+    }
+
+    function g9OnListBound() {
+        if (root.g9ColdLogged || !root.g9ColdStartMs || root.g9AwaitingFrame) return
+        // Prefer the next window frame so the end mark is the first frame
+        // the list is bound with items. Fall back if no window is attached.
+        if (root.Window.window) root.g9AwaitingFrame = true
+        else root.g9LogColdBind()
+    }
+
     onOpenedChanged: {
         if (root.opened) {
+            if (!root.g9ColdLogged && !root.g9ColdStartMs)
+                root.g9ColdStartMs = Date.now()
             root.requestStore()
             root.refreshTodayMaxim()
+            if ((homeMotdRepeater && homeMotdRepeater.count > 0) || (resultsView && resultsView.count > 0))
+                root.g9OnListBound()
         } else {
             root.selectedIndex = -1
         }
+    }
+
+    Connections {
+        target: root.Window.window
+        enabled: root.g9AwaitingFrame
+        function onFrameSwapped() { root.g9LogColdBind() }
     }
 
     onClockChanged: root.refreshTodayMaxim()
@@ -726,7 +757,10 @@ Panel {
                         }
 
                         Repeater {
+                            id: homeMotdRepeater
                             model: root.todayMaxims
+                            onCountChanged: if (count > 0) root.g9OnListBound()
+                            Component.onCompleted: if (count > 0) root.g9OnListBound()
                             delegate: Item {
                                 id: motdRow
                                 required property var modelData
@@ -1058,6 +1092,7 @@ Panel {
                 ListView {
                     id: resultsView
                     objectName: "resultsView"
+                    onCountChanged: if (count > 0) root.g9OnListBound()
                     readonly property int rowPad: Style.space(8)
                     width: parent.width
                     anchors.top: themeHeader.visible ? themeHeader.bottom : (azFlow.visible ? azFlow.bottom : parent.top)
